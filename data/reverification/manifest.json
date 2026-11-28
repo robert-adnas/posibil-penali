@@ -101676,6 +101676,66 @@
       "risk_score": 0,
       "risk_flags": [],
       "similar_names": []
+    },
+    {
+      "id": "RV-4665",
+      "baseline_index": 4664,
+      "name": "Steliean Chirilă",
+      "party": "PDL",
+      "position": "Fost primar al orașului Broșteni, Suceava; PDL în mandatul 2008–2012",
+      "position_type": "mayor",
+      "legal_status": "convicted",
+      "verified_at": "2026-11-28",
+      "source_urls": [
+        "https://hudoc.echr.coe.int/app/conversion/pdf/?id=001-212741&library=ECHR",
+        "https://www.dna.ro/comunicat.xhtml?id=8574",
+        "https://www.oar-bucuresti.ro/anunturi/2010/04/01/c/42772fisa.pdf",
+        "https://www.portal-info.ro/primarii/primaria-brosteni-suceava.html"
+      ],
+      "baseline_snapshot_hash": "4479fbf8b3203209f87e6abd4a425f4bace9d2dea07b59a65f356b639a388420",
+      "risk_score": 0,
+      "risk_flags": [],
+      "similar_names": []
+    },
+    {
+      "id": "RV-4666",
+      "baseline_index": 4665,
+      "name": "Mihai Stepănescu",
+      "party": "PSD",
+      "position": "Fost primar al municipiului Reșița; revenit în PSD și candidat USL în 2012",
+      "position_type": "mayor",
+      "legal_status": "convicted",
+      "verified_at": "2026-11-28",
+      "source_urls": [
+        "https://www.dna.ro/comunicat.xhtml?id=7712",
+        "https://expressdebanat.ro/mihai-stepanescu-s-a-intors-oficial-in-psd/",
+        "https://ziare.com/stiri-timisoara/stiri-actualitate/news-alert-mihai-stepanescu-a-iesit-din-puscarie-eliberat-conditionat-7100235"
+      ],
+      "baseline_snapshot_hash": "497bf2c99ff5beaf64fbbe850bba09392ae9e61be259ce7f309da663e64564b5",
+      "risk_score": 0,
+      "risk_flags": [],
+      "similar_names": []
+    },
+    {
+      "id": "RV-4667",
+      "baseline_index": 4666,
+      "name": "Ionesie Ghiorghioni",
+      "party": "PNL",
+      "position": "Fost deputat și vicepreședinte al Consiliului Județean Caraș-Severin; fost prim-vicepreședinte PNL județean; decedat în 2020",
+      "position_type": "deputy",
+      "legal_status": "convicted",
+      "verified_at": "2026-11-28",
+      "source_urls": [
+        "https://www.dna.ro/comunicat.xhtml?id=7208",
+        "https://www.dna.ro/comunicat.xhtml?id=7439",
+        "https://arhiva.reper24.ro/schimbari-la-sefia-pnl-caras-severin-ghiorghioni-si-borduz-inlocuiti-din-functie/",
+        "https://arhiva.reper24.ro/fostul-vicepresedinte-al-consiliului-judetean-caras-severin-ionesie-ghiorghioni-scapa-de-inchisoare/",
+        "https://stirileprotv.ro/stiri/actualitate/ionesie-ghiorghioni-fost-vicepresedinte-al-cj-caras-severin-internat-cu-covid-19-a-murit-la-spital.html"
+      ],
+      "baseline_snapshot_hash": "fb43d79acede33f8e3661231fc819eff7aec152ef5f275a7657c868ff4c18fff",
+      "risk_score": 0,
+      "risk_flags": [],
+      "similar_names": []
     }
   ]
 }

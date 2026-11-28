@@ -25500,6 +25500,131 @@ const AUTOMATED_AUG_02_2026_MORE_PEOPLE_RECORDS =
 
 export const politicianAdditions = [
 {
+    "name": "Steliean Chirilă",
+    "party": "PDL",
+    "position": "Fost primar al orașului Broșteni, Suceava; PDL în mandatul 2008–2012",
+    "position_type": "mayor",
+    "geography": {
+      "county": "Suceava",
+      "locality": "Broșteni",
+      "basis": "office"
+    },
+    "crime": "Abuz în serviciu — condamnare definitivă",
+    "status": "convicted",
+    "sentence": "3 ani închisoare cu executare",
+    "sentence_years": 3,
+    "conviction_year": 2017,
+    "verified_at": "2026-11-28",
+    "details": "Înalta Curte de Casație și Justiție l-a condamnat definitiv pe Steliean Chirilă, fost primar al orașului Broșteni, prin decizia 407 din 23 noiembrie 2017, la trei ani de închisoare cu executare pentru abuz în serviciu. Copia fișei judiciare pentru dosarul 576/39/2012, publicată de Atacul.ro, confirmă înlăturarea suspendării acordate în primă instanță. Documentația municipală din 22 martie 2010 confirmă identitatea primarului, iar istoricul Portal-info documentează PDL pentru mandatul 2008–2012. CEDO a radiat cererea 23732/18 prin decizia din 23 septembrie 2021, comunicată la 14 octombrie 2021, după lipsa răspunsului reclamantului; această soluție nu reprezintă o achitare sau anularea condamnării. Soluțiile penale sunt documentate prin comunicatele oficiale DNA; hotărârile integrale nu au fost consultate. Căutările până la 28 noiembrie 2026 nu au identificat o hotărâre ulterioară care să infirme condamnarea. Profilul consemnează situația istorică și nu afirmă o interdicție actuală.",
+    "sources": [
+      {
+        "label": "DNA — decizia definitivă 407/2017",
+        "url": "https://www.dna.ro/comunicat.xhtml?id=8574",
+        "description": "Confirmă nominal primarul Broșteni, abuzul în serviciu și pedeapsa de trei ani.",
+        "kind": "official"
+      },
+      {
+        "label": "Documentație a Primăriei Broșteni, găzduită de OAR București",
+        "url": "https://www.oar-bucuresti.ro/anunturi/2010/04/01/c/42772fisa.pdf",
+        "description": "Paginile 1–2 identifică primarul Chirilă Steliean la 22 martie 2010."
+      },
+      {
+        "label": "Portal-info — istoric primari",
+        "url": "https://www.portal-info.ro/primarii/primaria-brosteni-suceava.html",
+        "description": "Documentează mandatul 2008–2012 și afilierea PDL."
+      },
+      {
+        "label": "CEDO — cererea 23732/18",
+        "url": "https://hudoc.echr.coe.int/app/conversion/pdf/?id=001-212741&library=ECHR",
+        "description": "Decizia radierii cererii din 23 septembrie 2021, fără constatare pe fond.",
+        "kind": "official"
+      }
+    ]
+  },
+  {
+    "name": "Mihai Stepănescu",
+    "party": "PSD",
+    "position": "Fost primar al municipiului Reșița; revenit în PSD și candidat USL în 2012",
+    "position_type": "mayor",
+    "geography": {
+      "county": "Caraș-Severin",
+      "locality": "Reșița",
+      "basis": "office"
+    },
+    "crime": "Luare de mită în formă continuată — condamnare definitivă",
+    "status": "convicted",
+    "sentence": "3 ani închisoare cu executare; eliberat condiționat în decembrie 2017",
+    "sentence_years": 3,
+    "conviction_year": 2016,
+    "verified_at": "2026-11-28",
+    "details": "Curtea de Apel Timișoara l-a condamnat definitiv pe Mihai Stepănescu, primar al Reșiței la data faptei, prin decizia 873 din 15 iulie 2016, la trei ani de închisoare cu executare pentru luare de mită în formă continuată. DNA consemnează confiscarea a 45.000 lei și restituirea către denunțător a altor 27.000 lei. Relatarea Express de Banat din 30 martie 2012 confirmă revenirea în PSD după mandatul ca independent și candidatura USL; afilierea PSD nu este atribuită automat mandatului anterior. Relatarea din 29 decembrie 2017, distribuită de Ziare.com din Express de Banat, consemnează eliberarea condiționată dispusă de Tribunalul Timiș, care nu anulează condamnarea. Soluțiile penale sunt documentate prin comunicatele oficiale DNA; hotărârile integrale nu au fost consultate. Căutările până la 28 noiembrie 2026 nu au identificat o hotărâre ulterioară care să infirme condamnarea. Profilul consemnează situația istorică și nu afirmă o interdicție actuală.",
+    "sources": [
+      {
+        "label": "DNA — decizia definitivă 873/2016",
+        "url": "https://www.dna.ro/comunicat.xhtml?id=7712",
+        "description": "Confirmă nominal primarul Reșiței, pedeapsa și confiscarea.",
+        "kind": "official"
+      },
+      {
+        "label": "Express de Banat — revenirea în PSD, 30 martie 2012",
+        "url": "https://expressdebanat.ro/mihai-stepanescu-s-a-intors-oficial-in-psd/",
+        "description": "Coroborează identitatea primarului și afilierea PSD documentată în 2012."
+      },
+      {
+        "label": "Ziare.com / Express de Banat — eliberare condiționată",
+        "url": "https://ziare.com/stiri-timisoara/stiri-actualitate/news-alert-mihai-stepanescu-a-iesit-din-puscarie-eliberat-conditionat-7100235",
+        "description": "Relatarea din 29 decembrie 2017 documentează eliberarea condiționată."
+      }
+    ]
+  },
+  {
+    "name": "Ionesie Ghiorghioni",
+    "party": "PNL",
+    "position": "Fost deputat și vicepreședinte al Consiliului Județean Caraș-Severin; fost prim-vicepreședinte PNL județean; decedat în 2020",
+    "position_type": "deputy",
+    "geography": {
+      "county": "Caraș-Severin",
+      "locality": "",
+      "basis": "office"
+    },
+    "crime": "Trafic de influență și folosirea influenței politice — condamnări definitive",
+    "status": "convicted",
+    "sentence": "Pedepse contopite la 6 ani și 6 luni; eliberat condiționat în decembrie 2018",
+    "sentence_years": 6.5,
+    "conviction_year": 2016,
+    "verified_at": "2026-11-28",
+    "details": "Ionesie Ghiorghioni a fost condamnat definitiv de Curtea de Apel Timișoara prin decizia 213 din 18 februarie 2016 la patru ani și șase luni de închisoare pentru trafic de influență în formă continuată. Separat, decizia 666 din 25 mai 2016 a stabilit trei ani și patru luni de închisoare și amendă de 27.000 lei pentru folosirea influenței politice, influențarea declarațiilor, fals intelectual și uz de fals. Minuta reprodusă de Reper24 consemnează pedeapsa contopită de șase ani și șase luni prin sentința Tribunalului Timiș 397/2017 și eliberarea condiționată din decembrie 2018; nu se însumează mecanic pedepsele celor două dosare. Afilierea PNL este documentată prin comunicatul de partid reprodus de Reper24 în august 2015, când a fost înlocuit din conducerea filialei. Știrile ProTV coroborează mandatul de deputat 2004–2008 și decesul la 1 octombrie 2020. Soluțiile penale sunt documentate prin comunicatele oficiale DNA; hotărârile integrale nu au fost consultate. Căutările până la 28 noiembrie 2026 nu au identificat o hotărâre ulterioară care să infirme condamnarea. Profilul consemnează situația istorică și nu afirmă o interdicție actuală.",
+    "sources": [
+      {
+        "label": "DNA — decizia 213/18.02.2016",
+        "url": "https://www.dna.ro/comunicat.xhtml?id=7208",
+        "description": "Confirmă vicepreședintele CJ și condamnarea pentru trafic de influență.",
+        "kind": "official"
+      },
+      {
+        "label": "DNA — decizia 666/25.05.2016",
+        "url": "https://www.dna.ro/comunicat.xhtml?id=7439",
+        "description": "Confirmă condamnarea separată și amenda.",
+        "kind": "official"
+      },
+      {
+        "label": "Reper24 — contopire și eliberare condiționată",
+        "url": "https://arhiva.reper24.ro/fostul-vicepresedinte-al-consiliului-judetean-caras-severin-ionesie-ghiorghioni-scapa-de-inchisoare/",
+        "description": "Reproduce minuta referitoare la sentința 397/2017 și eliberarea condiționată."
+      },
+      {
+        "label": "Reper24 — comunicat PNL, august 2015",
+        "url": "https://arhiva.reper24.ro/schimbari-la-sefia-pnl-caras-severin-ghiorghioni-si-borduz-inlocuiti-din-functie/",
+        "description": "Documentează funcția istorică de prim-vicepreședinte al PNL Caraș-Severin."
+      },
+      {
+        "label": "Știrile ProTV — deces și identitate",
+        "url": "https://stirileprotv.ro/stiri/actualitate/ionesie-ghiorghioni-fost-vicepresedinte-al-cj-caras-severin-internat-cu-covid-19-a-murit-la-spital.html",
+        "description": "Articolul din 2 octombrie 2020 confirmă decesul din ziua precedentă și mandatul de deputat."
+      }
+    ]
+  },
+{
     "name": "Gheorghe Ancuța",
     "party": "PNL",
     "position": "Fost primar al comunei Sirețel, Iași; candidat PNL la primărie în 2024",

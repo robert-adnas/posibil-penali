@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-27",
+  "updated_at": "2026-11-28",
   "reviews": [
     {
       "profile_id": "RV-0001",
@@ -80276,6 +80276,54 @@
       ],
       "note": "Fost primar Rogova, consilier 2023 confirmat oficial, identitate și cauză coroborate prin Adevărul. DNA confirmă 278/2018, originalul integral neconsultat. ADU alianță candidatura 2024, fără apartenență PMP dedusă și fără interdicție actuală afirmată.",
       "reviewed_snapshot_hash": "8020e11b042c0a83165924a2e92f95329bf592c22c860fcfe05825c37c26e366"
+    },
+    {
+      "profile_id": "RV-4665",
+      "original_name": "Steliean Chirilă",
+      "current_name": "Steliean Chirilă",
+      "decision": "confirmed",
+      "identity": "confirmed",
+      "legal_status": "confirmed",
+      "scope": "political",
+      "reviewed_at": "2026-11-28",
+      "reviewer": "Codex — verificare automată",
+      "evidence": [
+        "https://www.dna.ro/comunicat.xhtml?id=8574"
+      ],
+      "note": "Identitate politică și surse independente verificate; soluții istorice DNA, originalele integrale neconsultate. Evoluțiile ulterioare și afilierile datate sunt explicate în profil; fără interdicție actuală afirmată. Variante de nume și set editorial complet controlate.",
+      "reviewed_snapshot_hash": "4479fbf8b3203209f87e6abd4a425f4bace9d2dea07b59a65f356b639a388420"
+    },
+    {
+      "profile_id": "RV-4666",
+      "original_name": "Mihai Stepănescu",
+      "current_name": "Mihai Stepănescu",
+      "decision": "confirmed",
+      "identity": "confirmed",
+      "legal_status": "confirmed",
+      "scope": "political",
+      "reviewed_at": "2026-11-28",
+      "reviewer": "Codex — verificare automată",
+      "evidence": [
+        "https://www.dna.ro/comunicat.xhtml?id=7712"
+      ],
+      "note": "Identitate politică și surse independente verificate; soluții istorice DNA, originalele integrale neconsultate. Evoluțiile ulterioare și afilierile datate sunt explicate în profil; fără interdicție actuală afirmată. Variante de nume și set editorial complet controlate.",
+      "reviewed_snapshot_hash": "497bf2c99ff5beaf64fbbe850bba09392ae9e61be259ce7f309da663e64564b5"
+    },
+    {
+      "profile_id": "RV-4667",
+      "original_name": "Ionesie Ghiorghioni",
+      "current_name": "Ionesie Ghiorghioni",
+      "decision": "confirmed",
+      "identity": "confirmed",
+      "legal_status": "confirmed",
+      "scope": "political",
+      "reviewed_at": "2026-11-28",
+      "reviewer": "Codex — verificare automată",
+      "evidence": [
+        "https://www.dna.ro/comunicat.xhtml?id=7208"
+      ],
+      "note": "Identitate politică și surse independente verificate; soluții istorice DNA, originalele integrale neconsultate. Evoluțiile ulterioare și afilierile datate sunt explicate în profil; fără interdicție actuală afirmată. Variante de nume și set editorial complet controlate.",
+      "reviewed_snapshot_hash": "fb43d79acede33f8e3661231fc819eff7aec152ef5f275a7657c868ff4c18fff"
     }
   ]
 }
