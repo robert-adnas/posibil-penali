@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28",
+  "updated_at": "2026-11-29",
   "reviews": [
     {
       "profile_id": "RV-0001",
@@ -80324,6 +80324,25 @@
       ],
       "note": "Identitate politică și surse independente verificate; soluții istorice DNA, originalele integrale neconsultate. Evoluțiile ulterioare și afilierile datate sunt explicate în profil; fără interdicție actuală afirmată. Variante de nume și set editorial complet controlate.",
       "reviewed_snapshot_hash": "fb43d79acede33f8e3661231fc819eff7aec152ef5f275a7657c868ff4c18fff"
+    },
+    {
+      "profile_id": "RV-4668",
+      "original_name": "Adrian Constantin Torma",
+      "current_name": "Adrian Constantin Torma",
+      "decision": "confirmed",
+      "identity": "confirmed",
+      "legal_status": "confirmed",
+      "scope": "political",
+      "reviewed_at": "2026-11-29",
+      "reviewer": "Codex — verificare automată",
+      "evidence": [
+        "https://www.scj.ro/1093/Detalii-jurisprudenta?customQuery%5B0%5D.Key=id&customQuery%5B0%5D.Value=229290",
+        "https://cs.prefectura.mai.gov.ro/aplicarea-unei-sanctiuni-disciplinare-de-diminuare-a-indemnizatiei-cu-10-pe-o-perioada-de-6-luni-primarului-orasului-moldova-noua/",
+        "https://primariamoldovanoua.ro/wp-content/uploads/2024/05/HOTARAREA-NR.-11-29.04.2024-CANDIDATURA-PRIMAR-TORMA-ADRIAN.pdf",
+        "https://www.libertatea.ro/stiri/decizia-cjue-din-cazul-unui-primar-psd-care-i-ar-putea-salva-mandatul-lui-dominic-fritz-este-valabila-si-actuala-j27e5sj"
+      ],
+      "note": "Verificare automată: hotărârea ÎCCJ anonimizată citită direct, identitate coroborată nominal prin prefectură și presă independentă, candidatura PSD2024 verificată vizual în PDF electoral. Conflict administrativ definitiv, fără condamnare penală. Diferența341/3411 este explicită. Dosarul civil ulterior1352/115/2025 are soluție neverificată; nu se afirmă situația actuală a mandatului sau interdicții în curs.",
+      "reviewed_snapshot_hash": "413dc37f6af0b60ded09ede99a4f226557b015d2817804ca7f5e8fdf60b3d0cc"
     }
   ]
 }

@@ -101736,6 +101736,27 @@
       "risk_score": 0,
       "risk_flags": [],
       "similar_names": []
+    },
+    {
+      "id": "RV-4668",
+      "baseline_index": 4667,
+      "name": "Adrian Constantin Torma",
+      "party": "PSD",
+      "position": "Primar al orașului Moldova Nouă în mandatul 2016–2020; candidat PSD la primărie în 2024",
+      "position_type": "mayor",
+      "legal_status": "integrity",
+      "verified_at": "2026-11-29",
+      "source_urls": [
+        "https://primariamoldovanoua.ro/wp-content/uploads/2024/05/HOTARAREA-NR.-11-29.04.2024-CANDIDATURA-PRIMAR-TORMA-ADRIAN.pdf",
+        "https://www.scj.ro/1093/Detalii-jurisprudenta?customQuery%5B0%5D.Key=id&customQuery%5B0%5D.Value=229290",
+        "https://cs.prefectura.mai.gov.ro/aplicarea-unei-sanctiuni-disciplinare-de-diminuare-a-indemnizatiei-cu-10-pe-o-perioada-de-6-luni-primarului-orasului-moldova-noua/",
+        "https://portal.just.ro/115/Documents/21-01-2026-%20Liste%20sedinte%20Sectia%20II%20Civila.pdf",
+        "https://www.libertatea.ro/stiri/decizia-cjue-din-cazul-unui-primar-psd-care-i-ar-putea-salva-mandatul-lui-dominic-fritz-este-valabila-si-actuala-j27e5sj"
+      ],
+      "baseline_snapshot_hash": "413dc37f6af0b60ded09ede99a4f226557b015d2817804ca7f5e8fdf60b3d0cc",
+      "risk_score": 0,
+      "risk_flags": [],
+      "similar_names": []
     }
   ]
 }

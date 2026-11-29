@@ -25500,6 +25500,24 @@ const AUTOMATED_AUG_02_2026_MORE_PEOPLE_RECORDS =
 
 export const politicianAdditions = [
 {
+  "name": "Adrian Constantin Torma",
+  "party": "PSD",
+  "position": "Primar al orașului Moldova Nouă în mandatul 2016–2020; candidat PSD la primărie în 2024",
+  "position_type": "mayor",
+  "geography": {"county": "Caraș-Severin", "locality": "Moldova Nouă", "basis": "office"},
+  "crime": "Conflict de interese administrativ",
+  "status": "integrity",
+  "details": "Constatarea ANI din raportul nr. 41763/G/II/25.11.2019 privind un conflict de interese administrativ a fost confirmată definitiv la 12 iunie 2025. Hotărârea ÎCCJ publicată în baza de jurisprudență, nr. 3411/2025, respinge recursul împotriva sentinței nr. 606/18.10.2023 a Curții de Apel Timișoara. Textul anonimizat descrie încheierea contractului de comodat nr. 124/14.12.2016 pentru folosința gratuită a unor spații municipale de către o asociație în care soția primarului era membră fondatoare și vicepreședintă. Legătura dintre hotărârea anonimizată și persoana evaluată este susținută de comunicatul nominal al Prefecturii Caraș-Severin și de relatarea independentă despre aceeași cauză C-40/21. Prefectura a anunțat în decembrie 2025 diminuarea indemnizației cu 10% pentru șase luni prin Ordinul nr. 283/12.12.2025; comunicatul redă numărul deciziei ÎCCJ ca 341, diferit de numărul 3411 din hotărârea publicată. Este o constatare administrativă, nu o condamnare penală. Apartenența PSD este documentată prin candidatura din 2024. Separat, lista oficială de ședință din 21 ianuarie 2026 consemnează dosarul civil nr. 1352/115/2025, ANI împotriva lui Torma și a UAT Moldova Nouă; soluția ulterioară a acestui dosar nu a fost verificată. Profilul nu stabilește situația actuală a mandatului sau existența unei interdicții electorale în curs.",
+  "verified_at": "2026-11-29",
+  "sources": [
+    {"label":"ÎCCJ — Decizia nr. 3411/12.06.2025", "kind":"official", "url":"https://www.scj.ro/1093/Detalii-jurisprudenta?customQuery%5B0%5D.Key=id&customQuery%5B0%5D.Value=229290", "description":"Hotărârea anonimizată descrie contractul din 2016 și respinge definitiv recursul împotriva sentinței nr. 606/2023. Identitatea este coroborată separat."},
+    {"label":"Prefectura Caraș-Severin — sancțiunea disciplinară", "kind":"official", "url":"https://cs.prefectura.mai.gov.ro/aplicarea-unei-sanctiuni-disciplinare-de-diminuare-a-indemnizatiei-cu-10-pe-o-perioada-de-6-luni-primarului-orasului-moldova-noua/", "description":"Comunicat nominal din 15.12.2025: raport ANI, confirmare definitivă și sancțiune. Redă numărul deciziei ÎCCJ ca 341, în timp ce baza ÎCCJ publică 3411."},
+    {"label":"Biroul Electoral Moldova Nouă — candidatura PSD 2024", "kind":"official", "url":"https://primariamoldovanoua.ro/wp-content/uploads/2024/05/HOTARAREA-NR.-11-29.04.2024-CANDIDATURA-PRIMAR-TORMA-ADRIAN.pdf", "description":"Hotărârea nr. 11/29.04.2024, pagina 1, identifică numele complet și candidatura PSD la funcția de primar."},
+    {"label":"Libertatea — identificarea cazului și procedura CJUE", "url":"https://www.libertatea.ro/stiri/decizia-cjue-din-cazul-unui-primar-psd-care-i-ar-putea-salva-mandatul-lui-dominic-fritz-este-valabila-si-actuala-j27e5sj", "description":"Relatare din 8.09.2026 care leagă nominal primarul de contractul pentru asociația soției, raportul ANI din 2019 și cauza C-40/21. Opiniile avocatului sunt prezentate ca atare."},
+    {"label":"Tribunalul Caraș-Severin — lista de ședință 21.01.2026", "kind":"official", "url":"https://portal.just.ro/115/Documents/21-01-2026-%20Liste%20sedinte%20Sectia%20II%20Civila.pdf", "description":"Consemnează nominal dosarul civil distinct 1352/115/2025. Lista nu dovedește soluția ulterioară sau situația actuală a mandatului."}
+  ]
+},
+{
     "name": "Steliean Chirilă",
     "party": "PDL",
     "position": "Fost primar al orașului Broșteni, Suceava; PDL în mandatul 2008–2012",
