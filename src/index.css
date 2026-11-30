@@ -1831,6 +1831,60 @@ html:has(.party-picker-dialog[open]) {
   gap: 0.875rem;
 }
 
+.party-ranking-details,
+.party-ranking-details > .party-ranking-list {
+  margin-top: 1rem;
+}
+
+.party-ranking-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  min-height: 44px;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--color-rule-light);
+  border-radius: 0.25rem;
+  color: var(--color-ink-light);
+  font-size: 13px;
+  font-weight: 600;
+  list-style: none;
+  cursor: pointer;
+}
+
+.party-ranking-toggle::-webkit-details-marker {
+  display: none;
+}
+
+.party-ranking-toggle:hover {
+  background-color: var(--color-parchment-dark);
+  border-color: var(--color-rule);
+}
+
+.party-ranking-toggle:focus-visible {
+  outline: 2px solid var(--color-ink);
+  outline-offset: -2px;
+}
+
+.party-ranking-toggle-count {
+  color: var(--color-ink-faint);
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+
+.party-ranking-toggle-icon {
+  flex-shrink: 0;
+}
+
+.party-ranking-details[open] .party-ranking-toggle-icon {
+  transform: rotate(180deg);
+}
+
+.party-ranking-details[open] .party-ranking-toggle-collapsed,
+.party-ranking-details:not([open]) .party-ranking-toggle-expanded {
+  display: none;
+}
+
 .party-ranking-item {
   transition: opacity 0.3s ease;
 }
