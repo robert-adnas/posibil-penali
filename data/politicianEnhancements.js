@@ -25500,6 +25500,129 @@ const AUTOMATED_AUG_02_2026_MORE_PEOPLE_RECORDS =
 
 export const politicianAdditions = [
 {
+    "name": "Reșit Taner",
+    "party": "PSD",
+    "position": "Viceprimar al comunei Tuzla la data faptelor din dosar; ulterior primar",
+    "position_type": "mayor",
+    "geography": {
+      "county": "Constanța",
+      "locality": "Tuzla",
+      "basis": "office"
+    },
+    "crime": "Șantaj — achitare definitivă",
+    "status": "acquitted",
+    "details": "Achitat definitiv pentru șantaj prin decizia penală nr. 141 din 1 februarie 2018 a Curții de Apel Constanța, în dosarul nr. 6409/118/2015. Comunicatul DNA precizează că fapta imputată nu există. Nu este o condamnare: pedeapsa de doi ani cu suspendare din același comunicat îl privește pe coinculpatul Radu Ștefan, nu pe Reșit Taner. DNA îl identifică drept viceprimar al comunei Tuzla, iar relatarea independentă despre achitare îl identifică drept primarul aceleiași comune. Registrul oficial al aleșilor locali îl înscrie în categoria 2023 cu partidul PSD; această afiliere este datată, fără a stabili apartenența actuală. Originalul integral al deciziei de achitare nu a fost consultat; soluția este documentată prin comunicatul oficial DNA și minuta reprodusă în presă.",
+    "verified_at": "2026-11-30",
+    "sources": [
+      {
+        "label": "DNA — achitarea definitivă a lui Reșit Taner",
+        "kind": "official",
+        "url": "https://www.dna.ro/comunicat.xhtml?id=8733",
+        "description": "Decizia nr.141/01.02.2018: achitare pentru șantaj, fapta nu există. Condamnarea coinculpatului este distinctă."
+      },
+      {
+        "label": "Primăria Tuzla — registrul aleșilor locali",
+        "kind": "official",
+        "url": "https://old.primaria-tuzla.ro/index.php/informatii-interes-public/declaratii-de-avere-si-de-interese/2-alesi-locali",
+        "description": "Îl identifică pe Reșit Taner în categoria 2023, cu afilierea PSD."
+      },
+      {
+        "label": "Dezvăluiri — achitarea primarului Tuzla",
+        "url": "https://www.dezvaluiri.ro/primarul-comunei-tuzla-resit-taner-achitat-de-curtea-de-apel-constanta-sentinta-este-definitiva/",
+        "description": "Coroborează identitatea politică și reproduce minuta din dosarul 6409/118/2015. Reproducere de presă, nu originalul hotărârii."
+      }
+    ]
+  },
+  {
+    "name": "Marian Sărăcilă",
+    "party": "UNPR",
+    "position": "Fost viceprimar și consilier local al comunei Tuzla; afiliere UNPR documentată în 2011",
+    "position_type": "local_official",
+    "geography": {
+      "county": "Constanța",
+      "locality": "Tuzla",
+      "basis": "office"
+    },
+    "crime": "Fraudă cu fonduri europene",
+    "status": "convicted",
+    "sentence": "1 an de închisoare cu suspendare; termen de încercare de 3 ani",
+    "sentence_years": 1,
+    "conviction_year": 2021,
+    "details": "Curtea de Apel Constanța l-a condamnat definitiv prin decizia penală nr. 872 din 19 noiembrie 2021 la un an de închisoare cu suspendarea executării, pe durata unui termen de încercare de trei ani, pentru participație improprie la folosirea sau prezentarea cu rea-credință de documente ori declarații false, inexacte sau incomplete pentru obținerea pe nedrept de fonduri europene, în formă continuată. Comunicatul DNA îl identifică drept administrator al SC Vasy Company 97 SRL la data faptelor și consemnează despăgubiri civile în solidar cu firma: 16.806,70 lei pentru campania 2007, 20.537,46 lei pentru 2008 și 24.074,09 lei pentru 2009, plus accesorii. Relatarea independentă despre aceeași soluție îl identifică drept fost viceprimar al Tuzlei, iar registrul municipal îl include între aleșii locali în categoria 2022. Hotărârea ulterioară nr.888/P/25.11.2022, publicată de DNA, descrie casarea și rejudecarea numai a individualizării pedepsei coinculpatului Ștefan Stanciu; acea procedură nu trebuie atribuită lui Sărăcilă. Afilierea UNPR este strict istorică: comunicatul PNL Constanța din 2.10.2011, reprodus în presă, consemnează trecerea sa de la PNL la UNPR. Nu se afirmă un partid actual sau o interdicție în curs. Originalul integral al deciziei din 2021 nu a fost consultat; soluția rezultă din comunicatul oficial DNA.",
+    "verified_at": "2026-11-30",
+    "sources": [
+      {
+        "label": "DNA — condamnarea definitivă din 2021",
+        "kind": "official",
+        "url": "https://www.dna.ro/comunicat.xhtml?id=10781",
+        "description": "Pedeapsa individuală, suspendarea și despăgubirile pentru cele trei campanii APIA."
+      },
+      {
+        "label": "DNA — hotărârea de rejudecare din 2022",
+        "kind": "official",
+        "url": "https://www.dna.ro/comunicat.xhtml?id=11687",
+        "description": "Text anonimizat privind exclusiv reindividualizarea pedepsei coinculpatului Stanciu Ștefan, după casarea parțială."
+      },
+      {
+        "label": "Primăria Tuzla — aleși locali 2022",
+        "kind": "official",
+        "url": "https://old.primaria-tuzla.ro/index.php/informatii-interes-public/declaratii-de-avere-si-de-interese/2-alesi-locali",
+        "description": "Registrul îl include nominal pe Sărăcilă Marian în categoria 2022; nu indică partidul pentru acest rând."
+      },
+      {
+        "label": "FocusPress — fostul viceprimar și soluția definitivă",
+        "url": "https://focuspress.ro/marian-saracila-fostul-viceprimar-al-comunei-tuzla-condamnat-definitiv-pentru-fraude-cu-fonduri-europene/",
+        "description": "Relatarea din 19.11.2021 coroborează funcția politică și același dosar. Suma parțială din articol este completată în profil după comunicatul DNA."
+      },
+      {
+        "label": "PNL Constanța — comunicatul din 2.10.2011, reprodus de Ziua",
+        "url": "https://www.ziuaconstanta.ro/informatii/pnl/pnl-constanta-duminica-02-octombrie-2011-344445.html",
+        "description": "Comunicat de partid găzduit de presă: trecerea consilierului Marian Sărăcilă de la PNL la UNPR, fără afirmație despre apartenența actuală."
+      }
+    ]
+  },
+  {
+    "name": "Ciprian Ciubotă",
+    "party": "Independent",
+    "position": "Fost viceprimar al comunei Borca; candidat independent la primărie în 2012",
+    "position_type": "local_official",
+    "geography": {
+      "county": "Neamț",
+      "locality": "Borca",
+      "basis": "office"
+    },
+    "crime": "Fraudă cu fonduri europene",
+    "status": "convicted",
+    "sentence": "2 ani de închisoare cu suspendare; termen de supraveghere de 2 ani",
+    "sentence_years": 2,
+    "conviction_year": 2017,
+    "details": "Curtea de Apel Bacău l-a condamnat definitiv prin decizia penală nr.1112 din 16 octombrie 2017 la doi ani de închisoare cu suspendarea executării și un termen de supraveghere de doi ani, pentru folosirea sau prezentarea cu rea-credință de documente ori declarații false, inexacte sau incomplete care au avut ca rezultat obținerea pe nedrept de fonduri europene. DNA îl identifică drept viceprimar al comunei Borca la data faptei. Au fost stabilite 60 de zile de muncă în folosul comunității și o obligație civilă în solidar cu Vasile Aleca și UAT Borca de 1.826.833,74 lei, sprijin financiar încasat nelegal în 2010, plus accesorii fiscale. Relatarea independentă din 17 octombrie 2017 confirmă funcțiile distincte ale celor doi și majorarea pedepsei la doi ani cu suspendare. Raportul BEC pentru alegerile din 10 iunie 2012, reprodus de presă, îl înscrie drept candidat independent la Primăria Borca; eticheta Independent se referă la acea candidatură. Copia anonimizată a deciziei ÎCCJ nr.138/5.03.2019 privește contestația comunei asupra executării accesoriilor civile, nu anularea condamnării penale. Originalele integrale ale hotărârilor din 2017 nu au fost consultate; soluția penală este documentată prin comunicatul DNA. Nu se afirmă o interdicție electorală actuală.",
+    "verified_at": "2026-11-30",
+    "sources": [
+      {
+        "label": "DNA — decizia definitivă nr.1112/2017",
+        "kind": "official",
+        "url": "https://www.dna.ro/comunicat.xhtml?id=8505",
+        "description": "Identifică viceprimarul, pedeapsa cu suspendare, supravegherea și obligația civilă solidară."
+      },
+      {
+        "label": "Mesagerul de Neamț — soluția definitivă și foștii aleși",
+        "url": "https://mesagerulneamt.ro/2017/10/apia-impinge-primaria-borca-spre-faliment/",
+        "description": "Relatare din 17.10.2017 care leagă nominal fostul viceprimar de aceeași condamnare. Intenția declarată de a cere revizuirea nu dovedește admiterea unei căi de atac."
+      },
+      {
+        "label": "BEC — rezultate primari 2012, copie de presă",
+        "url": "https://www.antena3.ro/pictures/documents/194-P_lista_vve_moc.pdf#page=376",
+        "description": "Pagina 376 verificată vizual: Ciubotă Ciprian, candidat independent la Borca. Document BEC găzduit de presă."
+      },
+      {
+        "label": "ÎCCJ nr.138/2019 — reproducere anonimizată",
+        "url": "https://precedentia.md/search/case/1467006/iccj-sectia-penala-decizia-nr-1382019/",
+        "description": "Procedură ulterioară privind executarea accesoriilor civile solicitate comunei; nu înlocuiește soluția penală din comunicatul DNA."
+      }
+    ]
+  },
+{
   "name": "Adrian Constantin Torma",
   "party": "PSD",
   "position": "Primar al orașului Moldova Nouă în mandatul 2016–2020; candidat PSD la primărie în 2024",

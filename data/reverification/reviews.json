@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "reviews": [
     {
       "profile_id": "RV-0001",
@@ -80343,6 +80343,61 @@
       ],
       "note": "Verificare automată: hotărârea ÎCCJ anonimizată citită direct, identitate coroborată nominal prin prefectură și presă independentă, candidatura PSD2024 verificată vizual în PDF electoral. Conflict administrativ definitiv, fără condamnare penală. Diferența341/3411 este explicită. Dosarul civil ulterior1352/115/2025 are soluție neverificată; nu se afirmă situația actuală a mandatului sau interdicții în curs.",
       "reviewed_snapshot_hash": "413dc37f6af0b60ded09ede99a4f226557b015d2817804ca7f5e8fdf60b3d0cc"
+    },
+    {
+      "profile_id": "RV-4669",
+      "original_name": "Reșit Taner",
+      "current_name": "Reșit Taner",
+      "decision": "confirmed",
+      "identity": "confirmed",
+      "legal_status": "confirmed",
+      "scope": "political",
+      "reviewed_at": "2026-11-30",
+      "reviewer": "Codex — verificare automată",
+      "evidence": [
+        "https://www.dna.ro/comunicat.xhtml?id=8733",
+        "https://old.primaria-tuzla.ro/index.php/informatii-interes-public/declaratii-de-avere-si-de-interese/2-alesi-locali",
+        "https://www.dezvaluiri.ro/primarul-comunei-tuzla-resit-taner-achitat-de-curtea-de-apel-constanta-sentinta-este-definitiva/"
+      ],
+      "note": "Achitare definitivă pentru fapta care nu există, distinctă de condamnarea coinculpatului. DNA citit direct, registru municipal PSD2023, minută reprodusă în presă; originalul integral neconsultat. Identitate, variante de nume și evoluții ulterioare controlate.",
+      "reviewed_snapshot_hash": "edd9f86934a305d3b983c47f5e3e29baca54b352b2ab8a798be6a729eba655fc"
+    },
+    {
+      "profile_id": "RV-4670",
+      "original_name": "Marian Sărăcilă",
+      "current_name": "Marian Sărăcilă",
+      "decision": "confirmed",
+      "identity": "confirmed",
+      "legal_status": "confirmed",
+      "scope": "political",
+      "reviewed_at": "2026-11-30",
+      "reviewer": "Codex — verificare automată",
+      "evidence": [
+        "https://www.dna.ro/comunicat.xhtml?id=10781",
+        "https://www.dna.ro/comunicat.xhtml?id=11687",
+        "https://focuspress.ro/marian-saracila-fostul-viceprimar-al-comunei-tuzla-condamnat-definitiv-pentru-fraude-cu-fonduri-europene/",
+        "https://www.ziuaconstanta.ro/informatii/pnl/pnl-constanta-duminica-02-octombrie-2011-344445.html"
+      ],
+      "note": "DNA nominal și textul rejudecării citite direct; casarea privește exclusiv coinculpatul Stanciu. Funcția coroborată prin registrul municipal și relatarea independentă FocusPress. UNPR2011 datat, fără partid actual afirmat. Originalul integral2021 neconsultat.",
+      "reviewed_snapshot_hash": "77da2785a36ce3f60aadc019089c3fdaa33ec8281a25d9a78f1d99cedb53d1ee"
+    },
+    {
+      "profile_id": "RV-4671",
+      "original_name": "Ciprian Ciubotă",
+      "current_name": "Ciprian Ciubotă",
+      "decision": "confirmed",
+      "identity": "confirmed",
+      "legal_status": "confirmed",
+      "scope": "political",
+      "reviewed_at": "2026-11-30",
+      "reviewer": "Codex — verificare automată",
+      "evidence": [
+        "https://www.dna.ro/comunicat.xhtml?id=8505",
+        "https://mesagerulneamt.ro/2017/10/apia-impinge-primaria-borca-spre-faliment/",
+        "https://www.antena3.ro/pictures/documents/194-P_lista_vve_moc.pdf#page=376"
+      ],
+      "note": "DNA citit direct, identitate politică explicită și coroborare independentă Mesagerul. BEC2012 copie de presă pagina376 verificată vizual, candidat independent. Procedura2019 privind accesoriile civile este distinctă; nu afirmă anularea condamnării. Fără interdicție actuală. Originalele2017 neconsultate.",
+      "reviewed_snapshot_hash": "c6e741ab3319776090535c51a706f597c976d091b590191aec3a53d3dd9d7815"
     }
   ]
 }
