@@ -25500,6 +25500,24 @@ const AUTOMATED_AUG_02_2026_MORE_PEOPLE_RECORDS =
 
 export const politicianAdditions = [
 {
+  "name": "Petru Marius Danciu",
+  "party": "PNL",
+  "position": "Fost consilier județean PNL în Consiliul Județean Bacău (23 iulie 2008–30 septembrie 2009)",
+  "position_type": "local_official",
+  "geography": {"county": "Bacău", "basis": "office"},
+  "crime": "Incompatibilitate administrativă definitivă",
+  "status": "integrity",
+  "details": "ANI a constatat la 26 iunie 2009 incompatibilitatea dintre funcția de consilier județean Bacău și calitățile de administrator și membru în Consiliul de Administrație al SC Compania de Apă Bacău SA. Potrivit comunicatului oficial ANI din 19 octombrie 2009, actul a rămas definitiv la 16 iulie 2009 prin necontestare în termen, iar prin Hotărârea nr. 156 din 30 septembrie 2009 Consiliul Județean a luat act de încetarea de drept a mandatului și a declarat locul vacant. Procesul-verbal oficial din 14 noiembrie 2009 consemnează aprobarea unanimă a respingerii plângerii prealabile împotriva acestei hotărâri; aceasta este o procedură administrativă distinctă de contestarea actului ANI. Registrul județean îl înscrie drept Danciu Marius Petru, PNL, pentru perioada 23 iulie 2008–30 septembrie 2009; ambele ordini ale prenumelor apar în același proces-verbal. Relatarea Deșteptarea din 29 septembrie 2009 coroborează funcția, partidul și cumulul de funcții. Este o constatare administrativă, fără condamnare penală sau pedeapsă cu închisoarea afirmată. Căutarea evoluțiilor ulterioare nu a identificat o hotărâre care să schimbe această situație; nu se afirmă o interdicție actuală. Actul integral de constatare ANI nu a fost consultat; finalitatea rezultă din comunicatul oficial nominal.",
+  "verified_at": "2026-12-01",
+  "sources": [
+    {"label": "ANI — act definitiv prin necontestare", "kind": "official", "url": "https://old.integritate.eu/Comunicate.aspx?Action=1&M=NewsV2&NewsId=96&PID=20&currentPage=304", "description": "Comunicat din 19 octombrie 2009: constatarea din 26 iunie, finalitatea la 16 iulie și încetarea mandatului prin H156/30.09.2009."},
+    {"label": "Consiliul Județean Bacău — registrul consilierilor", "kind": "official", "url": "https://portal.csjbacau.ro/dm_cj/portalweb.nsf/AllByUNID/lista-consilierilor-judeteni-in-perioada-20042024-00026c3e", "description": "Danciu Marius Petru, PNL, mandat 23.07.2008–30.09.2009."},
+    {"label": "Consiliul Județean Bacău — proces-verbal din 14 noiembrie 2009", "kind": "official", "url": "https://portal.csjbacau.ro/dm_cj/portalweb.nsf/AllByUNID/171DC680947B45C3C2258684003EB0BC/%24FILE/1092_Proces-verbal-14-noiembrie-2009.pdf#page=4", "description": "Paginile 1, 3 și 4: variantele numelui și aprobarea respingerii plângerii prealabile împotriva H156/2009."},
+    {"label": "Deșteptarea — Marius Danciu pleacă din CJ", "url": "https://www.desteptarea.ro/marius-danciu-pleaca-din-cj/", "description": "Relatare independentă din 29 septembrie 2009 despre consilierul județean PNL și aceeași incompatibilitate; intenția declarată de contestare nu dovedește depunerea unei acțiuni."}
+  ]
+},
+
+{
     "name": "Reșit Taner",
     "party": "PSD",
     "position": "Viceprimar al comunei Tuzla la data faptelor din dosar; ulterior primar",

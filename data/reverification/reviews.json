@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-01",
   "reviews": [
     {
       "profile_id": "RV-0001",
@@ -80398,6 +80398,25 @@
       ],
       "note": "DNA citit direct, identitate politică explicită și coroborare independentă Mesagerul. BEC2012 copie de presă pagina376 verificată vizual, candidat independent. Procedura2019 privind accesoriile civile este distinctă; nu afirmă anularea condamnării. Fără interdicție actuală. Originalele2017 neconsultate.",
       "reviewed_snapshot_hash": "c6e741ab3319776090535c51a706f597c976d091b590191aec3a53d3dd9d7815"
+    },
+    {
+      "profile_id": "RV-4672",
+      "original_name": "Petru Marius Danciu",
+      "current_name": "Petru Marius Danciu",
+      "decision": "confirmed",
+      "identity": "confirmed",
+      "legal_status": "confirmed",
+      "scope": "political",
+      "reviewed_at": "2026-12-01",
+      "reviewer": "Codex — verificare automată",
+      "evidence": [
+        "https://old.integritate.eu/Comunicate.aspx?Action=1&M=NewsV2&NewsId=96&PID=20&currentPage=304",
+        "https://portal.csjbacau.ro/dm_cj/portalweb.nsf/AllByUNID/lista-consilierilor-judeteni-in-perioada-20042024-00026c3e",
+        "https://portal.csjbacau.ro/dm_cj/portalweb.nsf/AllByUNID/171DC680947B45C3C2258684003EB0BC/%24FILE/1092_Proces-verbal-14-noiembrie-2009.pdf#page=4",
+        "https://www.desteptarea.ro/marius-danciu-pleaca-din-cj/"
+      ],
+      "note": "Comunicatul ANI citit direct: definitiv prin necontestare, nu condamnare penală. Registrul județean și procesul-verbal oficial paginile 1/3/4 rezolvă inversarea prenumelor și confirmă mandatul/PNL istoric. Deșteptarea coroborează identitatea independent. Respingerea plângerii împotriva H156 este distinctă de actul ANI. Nu s-a identificat o soluție ulterioară contrară; originalul integral al constatării neconsultat.",
+      "reviewed_snapshot_hash": "b9106a826bd7907e7293111e262d191e5a9e600cd5efc16bac9b8cc48d1992c0"
     }
   ]
 }

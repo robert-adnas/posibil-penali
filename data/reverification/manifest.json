@@ -101819,6 +101819,26 @@
         "independent_affiliation"
       ],
       "similar_names": []
+    },
+    {
+      "id": "RV-4672",
+      "baseline_index": 4671,
+      "name": "Petru Marius Danciu",
+      "party": "PNL",
+      "position": "Fost consilier județean PNL în Consiliul Județean Bacău (23 iulie 2008–30 septembrie 2009)",
+      "position_type": "local_official",
+      "legal_status": "integrity",
+      "verified_at": "2026-12-01",
+      "source_urls": [
+        "https://old.integritate.eu/Comunicate.aspx?Action=1&M=NewsV2&NewsId=96&PID=20&currentPage=304",
+        "https://portal.csjbacau.ro/dm_cj/portalweb.nsf/AllByUNID/171DC680947B45C3C2258684003EB0BC/%24FILE/1092_Proces-verbal-14-noiembrie-2009.pdf#page=4",
+        "https://portal.csjbacau.ro/dm_cj/portalweb.nsf/AllByUNID/lista-consilierilor-judeteni-in-perioada-20042024-00026c3e",
+        "https://www.desteptarea.ro/marius-danciu-pleaca-din-cj/"
+      ],
+      "baseline_snapshot_hash": "b9106a826bd7907e7293111e262d191e5a9e600cd5efc16bac9b8cc48d1992c0",
+      "risk_score": 0,
+      "risk_flags": [],
+      "similar_names": []
     }
   ]
 }
