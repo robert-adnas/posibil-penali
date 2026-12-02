@@ -25500,6 +25500,129 @@ const AUTOMATED_AUG_02_2026_MORE_PEOPLE_RECORDS =
 
 export const politicianAdditions = [
 {
+  "name": "Mișa Panait",
+  "party": "PDL",
+  "position": "Fost primar al comunei Carcaliu; afiliere PDL documentată în prezentarea istorică a comunei",
+  "position_type": "mayor",
+  "geography": {
+    "county": "Tulcea",
+    "locality": "Carcaliu",
+    "basis": "office"
+  },
+  "crime": "Incompatibilitate și conflict de interese administrativ — constatări definitive",
+  "status": "integrity",
+  "details": "Raportul ANI nr. 17177/G/II din 29 aprilie 2015 privind incompatibilitatea și conflictul de interese administrativ a rămas definitiv prin decizia ÎCCJ nr. 4732 din 15 octombrie 2019, potrivit raportului oficial al Prefecturii Tulcea. Comunicatul ANI descrie cumulul funcției de primar cu activitatea în întreprinderea familială Panait Mișa în perioada 20 iunie 2008–20 iunie 2012, precum și contracte și acte privind membri ai familiei. ANI a sesizat separat Parchetul de pe lângă Judecătoria Măcin; rezultatul acelei sesizări penale nu a fost verificat și nu se afirmă o condamnare penală. Prefectura consemnează că, în ianuarie 2020, nu mai ocupa o funcție de demnitate publică; aceasta este o informație istorică. Prezentarea oficială a comunei publicată de Consiliul Județean îl identifică drept primar PDL, iar relatarea independentă Dezvăluiri coroborează identitatea și aceeași constatare ANI. Nu a fost identificată o hotărâre ulterioară care să schimbe constatarea administrativă definitivă. Nu se afirmă un partid sau o interdicție actuală. Originalul integral al hotărârii ÎCCJ nu a fost consultat; finalitatea rezultă din documentul oficial al prefecturii.",
+  "verified_at": "2026-12-02",
+  "sources": [
+    {
+      "label": "ANI — constatarea nominală din 29 aprilie 2015",
+      "kind": "official",
+      "url": "https://old.integritate.eu/Comunicate.aspx?Action=1&NewsId=1913&M=NewsV2&PID=20",
+      "description": "Incompatibilitatea, conflictul de interese și sesizarea distinctă a parchetului."
+    },
+    {
+      "label": "Prefectura Tulcea — raportul pentru 2019",
+      "kind": "official",
+      "url": "https://tl.prefectura.mai.gov.ro/wp-content/uploads/sites/20/2020/02/RAPORT-ACTIVITATE-INSTITUTIE-2019-.pdf#page=26",
+      "description": "Raportul ANI 17177/G/II/2015 definitiv prin ÎCCJ 4732/15.10.2019; adresa ANI din 2.12.2019."
+    },
+    {
+      "label": "Consiliul Județean Tulcea — prezentarea comunei Carcaliu",
+      "kind": "official",
+      "url": "https://old.cjtulcea.ro/sites/cjtulcea/HartaInteractiva/Comune/Carcaliu.pdf#page=4",
+      "description": "Pagina 4: primarul Mișa Panait, PDL. Afiliere strict istorică."
+    },
+    {
+      "label": "Dezvăluiri — constatarea privind fostul primar",
+      "url": "https://www.dezvaluiri.ro/fostul-primar-din-carcaliu-panait-misa-declarat-in-stare-de-incompatibilitate-si-conflict-de-interese-de-catre-ani/",
+      "description": "Coroborează identitatea, funcția și aceeași situație de incompatibilitate; nu dovedește o condamnare penală."
+    }
+  ]
+},
+{
+  "name": "Lucian-Viorel Stoicu",
+  "party": "PUSL",
+  "position": "Fost primar al comunei Vinga; consilier local PUSL în componența publicată de primărie",
+  "position_type": "mayor",
+  "geography": {
+    "county": "Arad",
+    "locality": "Vinga",
+    "basis": "office"
+  },
+  "crime": "Dosar privind fonduri europene și fals în declarații — achitare definitivă",
+  "status": "acquitted",
+  "details": "Achitat definitiv prin decizia penală nr. 303 din 18 aprilie 2024 a Curții de Apel Timișoara, după admiterea revizuirii. Actualizarea DNA din 28 mai 2024 precizează că faptele nu există ori nu au fost săvârșite cu vinovăția prevăzută de lege. Soluția înlocuiește condamnarea din 2017 în același dosar; acea condamnare nu reprezintă stadiul actual. Instanța a respins acțiunea civilă APIA și a dispus restituirea sumelor de 2.000 lei, cheltuieli judiciare, și 30.021 lei, despăgubiri civile. Relatarea AGERPRES publicată de Știrile ProTV coroborează identitatea fostului primar al comunei Vinga și achitarea. Primăria îl înscrie în componența consiliului local ca Stoicu Lucian, PUSL; această afiliere nu este atribuită retroactiv perioadei faptelor. Constatarea ANI din 2011 privind un cumul de funcții reprezintă o procedură administrativă separată: rezultatul contestației nu a fost verificat, iar achitarea penală din 2024 nu este prezentată ca anulare a acelei constatări. Căutarea evoluțiilor ulterioare nu a identificat o hotărâre care să schimbe achitarea. Originalul integral al deciziei din 2024 nu a fost consultat; soluția este documentată prin comunicatul oficial DNA.",
+  "verified_at": "2026-12-02",
+  "sources": [
+    {
+      "label": "DNA — actualizarea privind achitarea definitivă",
+      "kind": "official",
+      "url": "https://www.dna.ro/comunicat.xhtml?id=8512",
+      "description": "Actualizare 28.05.2024: decizia 303/18.04.2024, achitare, respingerea acțiunii civile și restituirea sumelor."
+    },
+    {
+      "label": "Primăria Vinga — componența consiliului local",
+      "kind": "official",
+      "url": "https://primaria-vinga.ro/consiliul-local/componenta/",
+      "description": "Stoicu Lucian, PUSL; afiliere documentată în componența consultată."
+    },
+    {
+      "label": "ISPMN — cronologia din 2009",
+      "kind": "official",
+      "url": "https://ispmn.gov.ro/node/minoritatea-bulgar-2009",
+      "description": "Evenimentul din 6 iunie 2009 îl identifică pe Lucian Stoicu drept primarul localității Vinga."
+    },
+    {
+      "label": "Știrile ProTV / AGERPRES — achitarea fostului primar",
+      "url": "https://stirileprotv.ro/stiri/actualitate/dupa-ce-a-fost-numit-hot-timp-de-zece-ani-un-primar-a-fost-declarat-nevinovat-si-a-executat-pedeapsa-pentru-coruptie.html",
+      "description": "Relatare din 22 aprilie 2024 despre aceeași achitare; pedeapsa istorică este rezumată imprecis în articol și nu este preluată."
+    },
+    {
+      "label": "ANI — procedura administrativă separată din 2011",
+      "kind": "official",
+      "url": "https://old.integritate.eu/Comunicate.aspx?Action=1&M=NewsV2&NewsId=547&PID=20&currentPage=233",
+      "description": "Constatare privind incompatibilitatea, distinctă de dosarul penal finalizat cu achitare; finalitatea administrativă nu este confirmată."
+    }
+  ]
+},
+{
+  "name": "Nicolae Pavel",
+  "party": "Independent",
+  "position": "Fost primar al comunei Tătăranu; candidat independent la primărie în 2016, anterior PSD",
+  "position_type": "mayor",
+  "geography": {
+    "county": "Vrancea",
+    "locality": "Tătăranu",
+    "basis": "office"
+  },
+  "crime": "Instigare la fraudă cu fonduri europene; prescripție pentru alte fapte din același dosar",
+  "status": "convicted",
+  "sentence": "2 ani de închisoare cu suspendare; termen de supraveghere de 4 ani",
+  "sentence_years": 2,
+  "conviction_year": 2023,
+  "details": "Prin decizia nr. 379/A din 21 martie 2023, Curtea de Apel Galați a menținut pedeapsa de doi ani de închisoare cu suspendare, sub supraveghere timp de patru ani, pentru instigare la folosirea ori prezentarea cu rea-credință de documente false pentru obținerea de fonduri europene. DNA îl identifică drept primar al comunei Tătăranu la data faptei. Minuta reprodusă în presă arată că aceeași decizie a dispus încetarea procesului pentru alte fapte imputate lui Pavel — complicitate la fraudă cu fonduri europene și fals intelectual — ca urmare a prescripției. Aceste soluții parțiale nu anulează condamnarea menținută pentru instigare. Prin decizia ÎCCJ nr. 451 din 7 septembrie 2023 a fost respins recursul în casație al DNA în dosarul 2170/91/2019, potrivit minutei reproduse de Lumea Justiției. DNA consemnează obligația civilă a lui Pavel, în solidar cu asociația și un coinculpat, pentru 147.212,64 lei aferenți campaniei 2011 și 182.124,43 lei pentru 2012, plus accesorii; celelalte campanii din comunicat privesc alți inculpați. Afilierea Independent este strict datată: Vrancea24 îl identifică la 4 mai 2016 drept primar anterior PSD și candidat independent pentru un nou mandat. Nu se afirmă o afiliere sau o interdicție actuală. Nu a fost identificată o soluție ulterioară contrară. Originalele integrale ale hotărârilor nu au fost consultate; soluția principală rezultă din comunicatul DNA, iar detaliile prescripției parțiale și casației din minutele reproduse în presă.",
+  "verified_at": "2026-12-02",
+  "sources": [
+    {
+      "label": "DNA — soluția definitivă pentru Nicolae Pavel",
+      "kind": "official",
+      "url": "https://www.dna.ro/comunicat.xhtml?id=12029",
+      "description": "Decizia 379/21.03.2023: doi ani cu suspendare, patru ani de supraveghere și obligațiile civile individualizate."
+    },
+    {
+      "label": "Lumea Justiției — minutele apelului și casației",
+      "url": "https://www.luju.ro/exclusiv-premiera-la-inalta-curte-au-fost-respinse-primele-recursuri-in-casatie-prin-care-dna-invocand-decizia-cjue-pe-prescriptie-forta-desfiintarea-unor-decizii-definitive-de-incetare-a-procesului-penal-solutiile-au-fost-dispuse-in-unanimitate-de-judeca",
+      "description": "Reproduce minutele 379/A și ÎCCJ 451/07.09.2023 în dosarul 2170/91/2019; păstrează distinct condamnarea pentru instigare și prescripția altor fapte."
+    },
+    {
+      "label": "Vrancea24 — candidatura independentă din 2016",
+      "url": "https://www.vrancea24.ro/vrancea-electorala/",
+      "description": "Relatare din 4 mai 2016: Nicolae Pavel, primar al Tătăranu, anterior PSD, candidat independent în acel an."
+    }
+  ]
+},
+
+{
   "name": "Petru Marius Danciu",
   "party": "PNL",
   "position": "Fost consilier județean PNL în Consiliul Județean Bacău (23 iulie 2008–30 septembrie 2009)",

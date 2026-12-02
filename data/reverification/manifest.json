@@ -101839,6 +101839,68 @@
       "risk_score": 0,
       "risk_flags": [],
       "similar_names": []
+    },
+    {
+      "id": "RV-4673",
+      "baseline_index": 4672,
+      "name": "Mișa Panait",
+      "party": "PDL",
+      "position": "Fost primar al comunei Carcaliu; afiliere PDL documentată în prezentarea istorică a comunei",
+      "position_type": "mayor",
+      "legal_status": "integrity",
+      "verified_at": "2026-12-02",
+      "source_urls": [
+        "https://old.integritate.eu/Comunicate.aspx?Action=1&NewsId=1913&M=NewsV2&PID=20",
+        "https://old.cjtulcea.ro/sites/cjtulcea/HartaInteractiva/Comune/Carcaliu.pdf#page=4",
+        "https://tl.prefectura.mai.gov.ro/wp-content/uploads/sites/20/2020/02/RAPORT-ACTIVITATE-INSTITUTIE-2019-.pdf#page=26",
+        "https://www.dezvaluiri.ro/fostul-primar-din-carcaliu-panait-misa-declarat-in-stare-de-incompatibilitate-si-conflict-de-interese-de-catre-ani/"
+      ],
+      "baseline_snapshot_hash": "f6f5fb39dad06450f951ed1fd9716b0707bbc41d9dda06974c97dfb84f9789db",
+      "risk_score": 0,
+      "risk_flags": [],
+      "similar_names": []
+    },
+    {
+      "id": "RV-4674",
+      "baseline_index": 4673,
+      "name": "Lucian-Viorel Stoicu",
+      "party": "PUSL",
+      "position": "Fost primar al comunei Vinga; consilier local PUSL în componența publicată de primărie",
+      "position_type": "mayor",
+      "legal_status": "acquitted",
+      "verified_at": "2026-12-02",
+      "source_urls": [
+        "https://old.integritate.eu/Comunicate.aspx?Action=1&M=NewsV2&NewsId=547&PID=20&currentPage=233",
+        "https://www.dna.ro/comunicat.xhtml?id=8512",
+        "https://ispmn.gov.ro/node/minoritatea-bulgar-2009",
+        "https://primaria-vinga.ro/consiliul-local/componenta/",
+        "https://stirileprotv.ro/stiri/actualitate/dupa-ce-a-fost-numit-hot-timp-de-zece-ani-un-primar-a-fost-declarat-nevinovat-si-a-executat-pedeapsa-pentru-coruptie.html"
+      ],
+      "baseline_snapshot_hash": "b7e1f437baf7781e5423911fd32bc1d3ef15e71568ab7b32eeaf862bc9c22a09",
+      "risk_score": 0,
+      "risk_flags": [],
+      "similar_names": []
+    },
+    {
+      "id": "RV-4675",
+      "baseline_index": 4674,
+      "name": "Nicolae Pavel",
+      "party": "Independent",
+      "position": "Fost primar al comunei Tătăranu; candidat independent la primărie în 2016, anterior PSD",
+      "position_type": "mayor",
+      "legal_status": "convicted",
+      "verified_at": "2026-12-02",
+      "source_urls": [
+        "https://www.dna.ro/comunicat.xhtml?id=12029",
+        "https://www.luju.ro/exclusiv-premiera-la-inalta-curte-au-fost-respinse-primele-recursuri-in-casatie-prin-care-dna-invocand-decizia-cjue-pe-prescriptie-forta-desfiintarea-unor-decizii-definitive-de-incetare-a-procesului-penal-solutiile-au-fost-dispuse-in-unanimitate-de-judeca",
+        "https://www.vrancea24.ro/vrancea-electorala/"
+      ],
+      "baseline_snapshot_hash": "64c2cfa5c8a0f7f3b8278476c14d4e830f42a6cd06876fc3d15df0cd72625176",
+      "risk_score": 20,
+      "risk_flags": [
+        "independent_affiliation"
+      ],
+      "similar_names": []
     }
   ]
 }
