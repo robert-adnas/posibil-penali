@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "reviews": [
     {
       "profile_id": "RV-0001",
@@ -80474,6 +80474,104 @@
       ],
       "note": "Sursele oficiale nominale și sursele de identitate au fost citite independent. Afilierea este datată. Limitele privind originalele hotărârilor și procedurile separate sunt explicite în profil.",
       "reviewed_snapshot_hash": "64c2cfa5c8a0f7f3b8278476c14d4e830f42a6cd06876fc3d15df0cd72625176"
+    },
+    {
+      "profile_id": "RV-4676",
+      "original_name": "Petru-Romi Dragosin",
+      "current_name": "Petru-Romi Dragosin",
+      "decision": "confirmed",
+      "identity": "confirmed",
+      "legal_status": "confirmed",
+      "scope": "political",
+      "reviewed_at": "2026-12-03",
+      "reviewer": "Codex — verificare automată",
+      "evidence": [
+        "https://www.dna.ro/comunicat.xhtml?id=1181",
+        "https://legeaz.net/spete-penal-iccj-completul-de-5-judecatori/decizia-221-2012",
+        "https://alba24.ro/recurs-la-iccj-in-dosarul-afacerii-terenului-albacher-dobra-dancila-si-bogdan-chemati-din-nou-in-fata-magistratilor-125620.html",
+        "https://ab.prefectura.mai.gov.ro/wp-content/uploads/sites/17/2024/04/lista_cand_PSD.pdf#page=2"
+      ],
+      "note": "DNA nominal citit, transcrierea anonimizată 221/2012 și relatarea nominală Alba24 corelate pe sentința 486/2011 și recursul din 5.11.2012. Documentele oficiale de identitate și afiliere datată consultate; originalul integral al hotărârii neconsultat. Achitarea este explicită, fără prejudiciu afirmat ca stabilit definitiv.",
+      "reviewed_snapshot_hash": "ce7333394187384731396933eab698b04bbc26a29ed7588b269b80212273ec90"
+    },
+    {
+      "profile_id": "RV-4677",
+      "original_name": "Ioan Rodean",
+      "current_name": "Ioan Rodean",
+      "decision": "confirmed",
+      "identity": "confirmed",
+      "legal_status": "confirmed",
+      "scope": "political",
+      "reviewed_at": "2026-12-03",
+      "reviewer": "Codex — verificare automată",
+      "evidence": [
+        "https://www.dna.ro/comunicat.xhtml?id=1181",
+        "https://legeaz.net/spete-penal-iccj-completul-de-5-judecatori/decizia-221-2012",
+        "https://alba24.ro/recurs-la-iccj-in-dosarul-afacerii-terenului-albacher-dobra-dancila-si-bogdan-chemati-din-nou-in-fata-magistratilor-125620.html",
+        "https://www.primariasebes.ro/wp-content/uploads/2020/08/Proces-verbal.pdf#page=5"
+      ],
+      "note": "DNA nominal citit, transcrierea anonimizată 221/2012 și relatarea nominală Alba24 corelate pe sentința 486/2011 și recursul din 5.11.2012. Documentele oficiale de identitate și afiliere datată consultate; originalul integral al hotărârii neconsultat. Achitarea este explicită, fără prejudiciu afirmat ca stabilit definitiv.",
+      "reviewed_snapshot_hash": "3421a31728fb288934b85812d1b5f2b8115a4207c23c930c7200224f0ea41b88"
+    },
+    {
+      "profile_id": "RV-4678",
+      "original_name": "Nicolae Dobra",
+      "current_name": "Nicolae Dobra",
+      "decision": "confirmed",
+      "identity": "confirmed",
+      "legal_status": "confirmed",
+      "scope": "political",
+      "reviewed_at": "2026-12-03",
+      "reviewer": "Codex — verificare automată",
+      "evidence": [
+        "https://www.dna.ro/comunicat.xhtml?id=1181",
+        "https://legeaz.net/spete-penal-iccj-completul-de-5-judecatori/decizia-221-2012",
+        "https://alba24.ro/recurs-la-iccj-in-dosarul-afacerii-terenului-albacher-dobra-dancila-si-bogdan-chemati-din-nou-in-fata-magistratilor-125620.html",
+        "https://www.senat.ro/FisaSenator.aspx?ParlamentarID=49d17cab-490d-4c0a-bc9c-39a57f9b5cb9",
+        "https://www.senat.ro/VoturiPlenDetaliu.aspx?AppID=41a73f56-00f7-44a7-bc7f-c9f74bb02d51"
+      ],
+      "note": "DNA nominal citit, transcrierea anonimizată 221/2012 și relatarea nominală Alba24 corelate pe sentința 486/2011 și recursul din 5.11.2012. Documentele oficiale de identitate și afiliere datată consultate; originalul integral al hotărârii neconsultat. Achitarea este explicită, fără prejudiciu afirmat ca stabilit definitiv.",
+      "reviewed_snapshot_hash": "b0f42f7b034adc0238b27f6cd03db338ec0b3044cfa3f149c0d0e8690b3f9433"
+    },
+    {
+      "profile_id": "RV-4679",
+      "original_name": "Petru Stoica",
+      "current_name": "Petru Stoica",
+      "decision": "confirmed",
+      "identity": "confirmed",
+      "legal_status": "confirmed",
+      "scope": "political",
+      "reviewed_at": "2026-12-03",
+      "reviewer": "Codex — verificare automată",
+      "evidence": [
+        "https://www.dna.ro/comunicat.xhtml?id=1181",
+        "https://legeaz.net/spete-penal-iccj-completul-de-5-judecatori/decizia-221-2012",
+        "https://alba24.ro/recurs-la-iccj-in-dosarul-afacerii-terenului-albacher-dobra-dancila-si-bogdan-chemati-din-nou-in-fata-magistratilor-125620.html",
+        "https://www.primariasebes.ro/wp-content/uploads/2020/08/Proces-verbal.pdf#page=5",
+        "https://www.primariasebes.ro/consiliul-local/componenta/"
+      ],
+      "note": "DNA nominal citit, transcrierea anonimizată 221/2012 și relatarea nominală Alba24 corelate pe sentința 486/2011 și recursul din 5.11.2012. Documentele oficiale de identitate și afiliere datată consultate; originalul integral al hotărârii neconsultat. Achitarea este explicită, fără prejudiciu afirmat ca stabilit definitiv.",
+      "reviewed_snapshot_hash": "c840662b91c6b54d2f61acbd1a5a294c288c7cd09ca1dbe93a06cc19de63a88b"
+    },
+    {
+      "profile_id": "RV-4680",
+      "original_name": "Oliviu-Nicolae Bobar",
+      "current_name": "Oliviu-Nicolae Bobar",
+      "decision": "confirmed",
+      "identity": "confirmed",
+      "legal_status": "confirmed",
+      "scope": "political",
+      "reviewed_at": "2026-12-03",
+      "reviewer": "Codex — verificare automată",
+      "evidence": [
+        "https://www.dna.ro/comunicat.xhtml?id=1181",
+        "https://legeaz.net/spete-penal-iccj-completul-de-5-judecatori/decizia-221-2012",
+        "https://alba24.ro/recurs-la-iccj-in-dosarul-afacerii-terenului-albacher-dobra-dancila-si-bogdan-chemati-din-nou-in-fata-magistratilor-125620.html",
+        "https://www.primariasebes.ro/wp-content/uploads/2020/08/Proces-verbal.pdf#page=9",
+        "https://www.primariasebes.ro/consiliul-local/acte-legislative/hotarari-de-consiliu/hotarari-arhiva-2015/"
+      ],
+      "note": "DNA nominal citit, transcrierea anonimizată 221/2012 și relatarea nominală Alba24 corelate pe sentința 486/2011 și recursul din 5.11.2012. Documentele oficiale de identitate și afiliere datată consultate; originalul integral al hotărârii neconsultat. Achitarea este explicită, fără prejudiciu afirmat ca stabilit definitiv.",
+      "reviewed_snapshot_hash": "0764f2ce6d6cdc1f2fcab6d7f55eb01f4bd7cf1ce7f66ee76b074b6edbe19f71"
     }
   ]
 }

@@ -101901,6 +101901,109 @@
         "independent_affiliation"
       ],
       "similar_names": []
+    },
+    {
+      "id": "RV-4676",
+      "baseline_index": 4675,
+      "name": "Petru-Romi Dragosin",
+      "party": "PSD",
+      "position": "Fost consilier local al municipiului Sebeș (2004–2008); candidat PSD la Consiliul Județean Alba în 2024",
+      "position_type": "local_official",
+      "legal_status": "acquitted",
+      "verified_at": "2026-12-03",
+      "source_urls": [
+        "https://www.dna.ro/comunicat.xhtml?id=1181",
+        "https://ab.prefectura.mai.gov.ro/wp-content/uploads/sites/17/2024/04/lista_cand_PSD.pdf#page=2",
+        "https://alba24.ro/recurs-la-iccj-in-dosarul-afacerii-terenului-albacher-dobra-dancila-si-bogdan-chemati-din-nou-in-fata-magistratilor-125620.html",
+        "https://legeaz.net/spete-penal-iccj-completul-de-5-judecatori/decizia-221-2012"
+      ],
+      "baseline_snapshot_hash": "ce7333394187384731396933eab698b04bbc26a29ed7588b269b80212273ec90",
+      "risk_score": 0,
+      "risk_flags": [],
+      "similar_names": []
+    },
+    {
+      "id": "RV-4677",
+      "baseline_index": 4676,
+      "name": "Ioan Rodean",
+      "party": "PNL",
+      "position": "Fost consilier local al municipiului Sebeș (2004–2008); candidat PNL la consiliul local în 2020",
+      "position_type": "local_official",
+      "legal_status": "acquitted",
+      "verified_at": "2026-12-03",
+      "source_urls": [
+        "https://www.primariasebes.ro/wp-content/uploads/2020/08/Proces-verbal.pdf#page=5",
+        "https://www.dna.ro/comunicat.xhtml?id=1181",
+        "https://alba24.ro/recurs-la-iccj-in-dosarul-afacerii-terenului-albacher-dobra-dancila-si-bogdan-chemati-din-nou-in-fata-magistratilor-125620.html",
+        "https://legeaz.net/spete-penal-iccj-completul-de-5-judecatori/decizia-221-2012"
+      ],
+      "baseline_snapshot_hash": "3421a31728fb288934b85812d1b5f2b8115a4207c23c930c7200224f0ea41b88",
+      "risk_score": 0,
+      "risk_flags": [],
+      "similar_names": []
+    },
+    {
+      "id": "RV-4678",
+      "baseline_index": 4677,
+      "name": "Nicolae Dobra",
+      "party": "PDL",
+      "position": "Fost consilier local al municipiului Sebeș (2004–2008); senator de Alba în legislatura 2008–2012, grup PD-L documentat în 2009",
+      "position_type": "senator",
+      "legal_status": "acquitted",
+      "verified_at": "2026-12-03",
+      "source_urls": [
+        "https://www.dna.ro/comunicat.xhtml?id=1181",
+        "https://www.senat.ro/FisaSenator.aspx?ParlamentarID=49d17cab-490d-4c0a-bc9c-39a57f9b5cb9",
+        "https://www.senat.ro/VoturiPlenDetaliu.aspx?AppID=41a73f56-00f7-44a7-bc7f-c9f74bb02d51",
+        "https://alba24.ro/recurs-la-iccj-in-dosarul-afacerii-terenului-albacher-dobra-dancila-si-bogdan-chemati-din-nou-in-fata-magistratilor-125620.html",
+        "https://legeaz.net/spete-penal-iccj-completul-de-5-judecatori/decizia-221-2012"
+      ],
+      "baseline_snapshot_hash": "b0f42f7b034adc0238b27f6cd03db338ec0b3044cfa3f149c0d0e8690b3f9433",
+      "risk_score": 0,
+      "risk_flags": [],
+      "similar_names": []
+    },
+    {
+      "id": "RV-4679",
+      "baseline_index": 4678,
+      "name": "Petru Stoica",
+      "party": "PNL",
+      "position": "Consilier local al municipiului Sebeș; membru al consiliului și în mandatul 2004–2008; afiliere PNL documentată în 2020",
+      "position_type": "local_official",
+      "legal_status": "acquitted",
+      "verified_at": "2026-12-03",
+      "source_urls": [
+        "https://www.primariasebes.ro/wp-content/uploads/2020/08/Proces-verbal.pdf#page=5",
+        "https://www.dna.ro/comunicat.xhtml?id=1181",
+        "https://www.primariasebes.ro/consiliul-local/componenta/",
+        "https://alba24.ro/recurs-la-iccj-in-dosarul-afacerii-terenului-albacher-dobra-dancila-si-bogdan-chemati-din-nou-in-fata-magistratilor-125620.html",
+        "https://legeaz.net/spete-penal-iccj-completul-de-5-judecatori/decizia-221-2012"
+      ],
+      "baseline_snapshot_hash": "c840662b91c6b54d2f61acbd1a5a294c288c7cd09ca1dbe93a06cc19de63a88b",
+      "risk_score": 0,
+      "risk_flags": [],
+      "similar_names": []
+    },
+    {
+      "id": "RV-4680",
+      "baseline_index": 4679,
+      "name": "Oliviu-Nicolae Bobar",
+      "party": "PSD",
+      "position": "Fost consilier local al municipiului Sebeș (2004–2008); candidat PSD la consiliul local în 2020",
+      "position_type": "local_official",
+      "legal_status": "acquitted",
+      "verified_at": "2026-12-03",
+      "source_urls": [
+        "https://www.primariasebes.ro/wp-content/uploads/2020/08/Proces-verbal.pdf#page=9",
+        "https://www.dna.ro/comunicat.xhtml?id=1181",
+        "https://www.primariasebes.ro/consiliul-local/acte-legislative/hotarari-de-consiliu/hotarari-arhiva-2015/",
+        "https://alba24.ro/recurs-la-iccj-in-dosarul-afacerii-terenului-albacher-dobra-dancila-si-bogdan-chemati-din-nou-in-fata-magistratilor-125620.html",
+        "https://legeaz.net/spete-penal-iccj-completul-de-5-judecatori/decizia-221-2012"
+      ],
+      "baseline_snapshot_hash": "0764f2ce6d6cdc1f2fcab6d7f55eb01f4bd7cf1ce7f66ee76b074b6edbe19f71",
+      "risk_score": 0,
+      "risk_flags": [],
+      "similar_names": []
     }
   ]
 }

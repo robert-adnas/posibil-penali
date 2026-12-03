@@ -25500,6 +25500,220 @@ const AUTOMATED_AUG_02_2026_MORE_PEOPLE_RECORDS =
 
 export const politicianAdditions = [
 {
+  "name": "Petru-Romi Dragosin",
+  "party": "PSD",
+  "position": "Fost consilier local al municipiului Sebeș (2004–2008); candidat PSD la Consiliul Județean Alba în 2024",
+  "position_type": "local_official",
+  "geography": {
+    "county": "Alba",
+    "locality": "Sebeș",
+    "basis": "office"
+  },
+  "crime": "Dosarul vânzării terenului Albacher — achitare definitivă",
+  "status": "acquitted",
+  "details": "Achitat definitiv în dosarul privind vânzarea terenului destinat fabricii Albacher din Sebeș. Prin decizia nr. 221 din 5 noiembrie 2012, în dosarul 5880/1/2012, completul de cinci judecători al ÎCCJ a respins recursul DNA împotriva sentinței nr. 486 din 30 martie 2011, pronunțată în dosarul 2377/1/2009. Transcrierea hotărârii consemnează achitarea în temeiul art. 10 lit. d din vechiul Cod de procedură penală, privind lipsa unui element constitutiv al infracțiunii, respingerea acțiunii civile și ridicarea sechestrului. Comunicatul DNA din 2009 îl identifică nominal printre consilierii Sebeș din mandatul 2004–2008; relatarea Alba24 despre soluția definitivă reproduce lista nominală și minuta recursului, coroborând identitatea din transcrierea anonimizată. Acuzația privind stabilirea unei valori diminuate la vânzarea terenului nu reprezintă o faptă penală dovedită prin condamnare; prejudiciul invocat în rechizitoriu nu este prezentat drept prejudiciu stabilit definitiv. Lista oficială PSD pentru Consiliul Județean Alba la alegerile din 9 iunie 2024 îl înscrie pe poziția 22 ca Dragosin Petru-Romi. Afilierea este datată 2024 și nu este atribuită retroactiv mandatului 2004–2008. Căutarea evoluțiilor ulterioare nu a identificat o hotărâre care să schimbe această achitare. Originalul oficial integral al hotărârii nu a fost consultat; soluția este documentată prin transcrierea juridică și relatarea independentă, corelate cu comunicatul oficial DNA.",
+  "verified_at": "2026-12-03",
+  "sources": [
+    {
+      "label": "DNA — trimiterea în judecată a consilierilor Sebeș",
+      "kind": "official",
+      "url": "https://www.dna.ro/comunicat.xhtml?id=1181",
+      "description": "Comunicat nominal din 16 martie 2009; identifică membrii Consiliului Local din mandatul 2004–2008. Nu reprezintă soluția finală."
+    },
+    {
+      "label": "ÎCCJ — decizia 221/2012, transcriere publicată de LegeAZ",
+      "url": "https://legeaz.net/spete-penal-iccj-completul-de-5-judecatori/decizia-221-2012",
+      "description": "Transcriere anonimizată pe un site juridic, nu originalul oficial: recurs respins la 5.11.2012, dosar 5880/1/2012; achitările din 2377/1/2009 rămân definitive."
+    },
+    {
+      "label": "Alba24 — achitările definitive în dosarul Albacher",
+      "url": "https://alba24.ro/recurs-la-iccj-in-dosarul-afacerii-terenului-albacher-dobra-dancila-si-bogdan-chemati-din-nou-in-fata-magistratilor-125620.html",
+      "description": "Relatare din 6 noiembrie 2012: reproduce soluția recursului împotriva sentinței 486/30.03.2011 și lista nominală a persoanelor din același dosar."
+    },
+    {
+      "label": "Prefectura Alba — lista PSD pentru Consiliul Județean, 2024",
+      "kind": "official",
+      "url": "https://ab.prefectura.mai.gov.ro/wp-content/uploads/sites/17/2024/04/lista_cand_PSD.pdf#page=2",
+      "description": "Pagina 1 stabilește destinația listei: Consiliul Județean Alba; pagina 2, poziția 22, Dragosin Petru-Romi, PSD."
+    }
+  ]
+},
+{
+  "name": "Ioan Rodean",
+  "party": "PNL",
+  "position": "Fost consilier local al municipiului Sebeș (2004–2008); candidat PNL la consiliul local în 2020",
+  "position_type": "local_official",
+  "geography": {
+    "county": "Alba",
+    "locality": "Sebeș",
+    "basis": "office"
+  },
+  "crime": "Dosarul vânzării terenului Albacher — achitare definitivă",
+  "status": "acquitted",
+  "details": "Achitat definitiv în dosarul privind vânzarea terenului destinat fabricii Albacher din Sebeș. Prin decizia nr. 221 din 5 noiembrie 2012, în dosarul 5880/1/2012, completul de cinci judecători al ÎCCJ a respins recursul DNA împotriva sentinței nr. 486 din 30 martie 2011, pronunțată în dosarul 2377/1/2009. Transcrierea hotărârii consemnează achitarea în temeiul art. 10 lit. d din vechiul Cod de procedură penală, privind lipsa unui element constitutiv al infracțiunii, respingerea acțiunii civile și ridicarea sechestrului. Comunicatul DNA din 2009 îl identifică nominal printre consilierii Sebeș din mandatul 2004–2008; relatarea Alba24 despre soluția definitivă reproduce lista nominală și minuta recursului, coroborând identitatea din transcrierea anonimizată. Acuzația privind stabilirea unei valori diminuate la vânzarea terenului nu reprezintă o faptă penală dovedită prin condamnare; prejudiciul invocat în rechizitoriu nu este prezentat drept prejudiciu stabilit definitiv. Procesul-verbal al Biroului Electoral de Circumscripție Sebeș nr. 1008 din 24 august 2020 îl înscrie pe Rodean Ioan în lista PNL pentru consiliul local. Afilierea este strict datată 2020. Nu este persoana Rodean Emilian-Ioan, inspector de transport rutier din Timișoara. Căutarea evoluțiilor ulterioare nu a identificat o hotărâre care să schimbe această achitare. Originalul oficial integral al hotărârii nu a fost consultat; soluția este documentată prin transcrierea juridică și relatarea independentă, corelate cu comunicatul oficial DNA.",
+  "verified_at": "2026-12-03",
+  "sources": [
+    {
+      "label": "DNA — trimiterea în judecată a consilierilor Sebeș",
+      "kind": "official",
+      "url": "https://www.dna.ro/comunicat.xhtml?id=1181",
+      "description": "Comunicat nominal din 16 martie 2009; identifică membrii Consiliului Local din mandatul 2004–2008. Nu reprezintă soluția finală."
+    },
+    {
+      "label": "ÎCCJ — decizia 221/2012, transcriere publicată de LegeAZ",
+      "url": "https://legeaz.net/spete-penal-iccj-completul-de-5-judecatori/decizia-221-2012",
+      "description": "Transcriere anonimizată pe un site juridic, nu originalul oficial: recurs respins la 5.11.2012, dosar 5880/1/2012; achitările din 2377/1/2009 rămân definitive."
+    },
+    {
+      "label": "Alba24 — achitările definitive în dosarul Albacher",
+      "url": "https://alba24.ro/recurs-la-iccj-in-dosarul-afacerii-terenului-albacher-dobra-dancila-si-bogdan-chemati-din-nou-in-fata-magistratilor-125620.html",
+      "description": "Relatare din 6 noiembrie 2012: reproduce soluția recursului împotriva sentinței 486/30.03.2011 și lista nominală a persoanelor din același dosar."
+    },
+    {
+      "label": "Biroul Electoral Sebeș — candidaturile definitive din 2020",
+      "kind": "official",
+      "url": "https://www.primariasebes.ro/wp-content/uploads/2020/08/Proces-verbal.pdf#page=5",
+      "description": "Pagina 1: documentul nr. 1008/24.08.2020 pentru alegerile locale din Sebeș; pagina 5, poziția 15, Rodean Ioan, PNL."
+    }
+  ]
+},
+{
+  "name": "Nicolae Dobra",
+  "party": "PDL",
+  "position": "Fost consilier local al municipiului Sebeș (2004–2008); senator de Alba în legislatura 2008–2012, grup PD-L documentat în 2009",
+  "position_type": "senator",
+  "geography": {
+    "county": "Alba",
+    "locality": "Sebeș",
+    "basis": "office"
+  },
+  "crime": "Dosarul vânzării terenului Albacher — achitare definitivă",
+  "status": "acquitted",
+  "details": "Achitat definitiv în dosarul privind vânzarea terenului destinat fabricii Albacher din Sebeș. Prin decizia nr. 221 din 5 noiembrie 2012, în dosarul 5880/1/2012, completul de cinci judecători al ÎCCJ a respins recursul DNA împotriva sentinței nr. 486 din 30 martie 2011, pronunțată în dosarul 2377/1/2009. Transcrierea hotărârii consemnează achitarea în temeiul art. 10 lit. d din vechiul Cod de procedură penală, privind lipsa unui element constitutiv al infracțiunii, respingerea acțiunii civile și ridicarea sechestrului. Comunicatul DNA din 2009 îl identifică nominal printre consilierii Sebeș din mandatul 2004–2008; relatarea Alba24 despre soluția definitivă reproduce lista nominală și minuta recursului, coroborând identitatea din transcrierea anonimizată. Acuzația privind stabilirea unei valori diminuate la vânzarea terenului nu reprezintă o faptă penală dovedită prin condamnare; prejudiciul invocat în rechizitoriu nu este prezentat drept prejudiciu stabilit definitiv. Fișa oficială a Senatului confirmă mandatul de senator de Alba din legislatura 2008–2012, iar evidența votului din 4 martie 2009 îl înscrie în grupul PD-L. Afilierea indicată este istorică, datată 2009; nu se afirmă continuitatea ei până în 2012 sau o apartenență actuală. Căutarea evoluțiilor ulterioare nu a identificat o hotărâre care să schimbe această achitare. Originalul oficial integral al hotărârii nu a fost consultat; soluția este documentată prin transcrierea juridică și relatarea independentă, corelate cu comunicatul oficial DNA.",
+  "verified_at": "2026-12-03",
+  "sources": [
+    {
+      "label": "DNA — trimiterea în judecată a consilierilor Sebeș",
+      "kind": "official",
+      "url": "https://www.dna.ro/comunicat.xhtml?id=1181",
+      "description": "Comunicat nominal din 16 martie 2009; identifică membrii Consiliului Local din mandatul 2004–2008. Nu reprezintă soluția finală."
+    },
+    {
+      "label": "ÎCCJ — decizia 221/2012, transcriere publicată de LegeAZ",
+      "url": "https://legeaz.net/spete-penal-iccj-completul-de-5-judecatori/decizia-221-2012",
+      "description": "Transcriere anonimizată pe un site juridic, nu originalul oficial: recurs respins la 5.11.2012, dosar 5880/1/2012; achitările din 2377/1/2009 rămân definitive."
+    },
+    {
+      "label": "Alba24 — achitările definitive în dosarul Albacher",
+      "url": "https://alba24.ro/recurs-la-iccj-in-dosarul-afacerii-terenului-albacher-dobra-dancila-si-bogdan-chemati-din-nou-in-fata-magistratilor-125620.html",
+      "description": "Relatare din 6 noiembrie 2012: reproduce soluția recursului împotriva sentinței 486/30.03.2011 și lista nominală a persoanelor din același dosar."
+    },
+    {
+      "label": "Senatul — fișa senatorului Nicolae Dobra",
+      "kind": "official",
+      "url": "https://www.senat.ro/FisaSenator.aspx?ParlamentarID=49d17cab-490d-4c0a-bc9c-39a57f9b5cb9",
+      "description": "Senator de Alba, legislatura 2008–2012."
+    },
+    {
+      "label": "Senatul — votul din 4 martie 2009",
+      "kind": "official",
+      "url": "https://www.senat.ro/VoturiPlenDetaliu.aspx?AppID=41a73f56-00f7-44a7-bc7f-c9f74bb02d51",
+      "description": "Nicolae Dobra, grup PD-L, în evidența nominală a votului L631/2008."
+    }
+  ]
+},
+{
+  "name": "Petru Stoica",
+  "party": "PNL",
+  "position": "Consilier local al municipiului Sebeș; membru al consiliului și în mandatul 2004–2008; afiliere PNL documentată în 2020",
+  "position_type": "local_official",
+  "geography": {
+    "county": "Alba",
+    "locality": "Sebeș",
+    "basis": "office"
+  },
+  "crime": "Dosarul vânzării terenului Albacher — achitare definitivă",
+  "status": "acquitted",
+  "details": "Achitat definitiv în dosarul privind vânzarea terenului destinat fabricii Albacher din Sebeș. Prin decizia nr. 221 din 5 noiembrie 2012, în dosarul 5880/1/2012, completul de cinci judecători al ÎCCJ a respins recursul DNA împotriva sentinței nr. 486 din 30 martie 2011, pronunțată în dosarul 2377/1/2009. Transcrierea hotărârii consemnează achitarea în temeiul art. 10 lit. d din vechiul Cod de procedură penală, privind lipsa unui element constitutiv al infracțiunii, respingerea acțiunii civile și ridicarea sechestrului. Comunicatul DNA din 2009 îl identifică nominal printre consilierii Sebeș din mandatul 2004–2008; relatarea Alba24 despre soluția definitivă reproduce lista nominală și minuta recursului, coroborând identitatea din transcrierea anonimizată. Acuzația privind stabilirea unei valori diminuate la vânzarea terenului nu reprezintă o faptă penală dovedită prin condamnare; prejudiciul invocat în rechizitoriu nu este prezentat drept prejudiciu stabilit definitiv. Procesul-verbal electoral Sebeș din 24 august 2020 îl înscrie pe Stoica Petru în lista PNL, iar componența consiliului publicată de primărie coroborează funcția și partidul. Afilierea documentată în 2020 nu este atribuită retroactiv perioadei faptelor. Căutarea evoluțiilor ulterioare nu a identificat o hotărâre care să schimbe această achitare. Originalul oficial integral al hotărârii nu a fost consultat; soluția este documentată prin transcrierea juridică și relatarea independentă, corelate cu comunicatul oficial DNA.",
+  "verified_at": "2026-12-03",
+  "sources": [
+    {
+      "label": "DNA — trimiterea în judecată a consilierilor Sebeș",
+      "kind": "official",
+      "url": "https://www.dna.ro/comunicat.xhtml?id=1181",
+      "description": "Comunicat nominal din 16 martie 2009; identifică membrii Consiliului Local din mandatul 2004–2008. Nu reprezintă soluția finală."
+    },
+    {
+      "label": "ÎCCJ — decizia 221/2012, transcriere publicată de LegeAZ",
+      "url": "https://legeaz.net/spete-penal-iccj-completul-de-5-judecatori/decizia-221-2012",
+      "description": "Transcriere anonimizată pe un site juridic, nu originalul oficial: recurs respins la 5.11.2012, dosar 5880/1/2012; achitările din 2377/1/2009 rămân definitive."
+    },
+    {
+      "label": "Alba24 — achitările definitive în dosarul Albacher",
+      "url": "https://alba24.ro/recurs-la-iccj-in-dosarul-afacerii-terenului-albacher-dobra-dancila-si-bogdan-chemati-din-nou-in-fata-magistratilor-125620.html",
+      "description": "Relatare din 6 noiembrie 2012: reproduce soluția recursului împotriva sentinței 486/30.03.2011 și lista nominală a persoanelor din același dosar."
+    },
+    {
+      "label": "Biroul Electoral Sebeș — candidaturile din 2020",
+      "kind": "official",
+      "url": "https://www.primariasebes.ro/wp-content/uploads/2020/08/Proces-verbal.pdf#page=5",
+      "description": "Pagina 5, poziția 8: Stoica Petru, PNL."
+    },
+    {
+      "label": "Primăria Sebeș — componența consiliului local",
+      "kind": "official",
+      "url": "https://www.primariasebes.ro/consiliul-local/componenta/",
+      "description": "Poziția 16: Stoica Petru, PNL, în componența consultată."
+    }
+  ]
+},
+{
+  "name": "Oliviu-Nicolae Bobar",
+  "party": "PSD",
+  "position": "Fost consilier local al municipiului Sebeș (2004–2008); candidat PSD la consiliul local în 2020",
+  "position_type": "local_official",
+  "geography": {
+    "county": "Alba",
+    "locality": "Sebeș",
+    "basis": "office"
+  },
+  "crime": "Dosarul vânzării terenului Albacher — achitare definitivă",
+  "status": "acquitted",
+  "details": "Achitat definitiv în dosarul privind vânzarea terenului destinat fabricii Albacher din Sebeș. Prin decizia nr. 221 din 5 noiembrie 2012, în dosarul 5880/1/2012, completul de cinci judecători al ÎCCJ a respins recursul DNA împotriva sentinței nr. 486 din 30 martie 2011, pronunțată în dosarul 2377/1/2009. Transcrierea hotărârii consemnează achitarea în temeiul art. 10 lit. d din vechiul Cod de procedură penală, privind lipsa unui element constitutiv al infracțiunii, respingerea acțiunii civile și ridicarea sechestrului. Comunicatul DNA din 2009 îl identifică nominal printre consilierii Sebeș din mandatul 2004–2008; relatarea Alba24 despre soluția definitivă reproduce lista nominală și minuta recursului, coroborând identitatea din transcrierea anonimizată. Acuzația privind stabilirea unei valori diminuate la vânzarea terenului nu reprezintă o faptă penală dovedită prin condamnare; prejudiciul invocat în rechizitoriu nu este prezentat drept prejudiciu stabilit definitiv. Arhiva oficială a primăriei identifică Hotărârea nr. 118/2015 privind numirea lui Bobar Oliviu Nicolae în funcția de consilier local. Procesul-verbal electoral din 24 august 2020 îl înscrie în lista PSD. Afilierea este strict datată 2020 și nu este atribuită retroactiv mandatului 2004–2008. Căutarea evoluțiilor ulterioare nu a identificat o hotărâre care să schimbe această achitare. Originalul oficial integral al hotărârii nu a fost consultat; soluția este documentată prin transcrierea juridică și relatarea independentă, corelate cu comunicatul oficial DNA.",
+  "verified_at": "2026-12-03",
+  "sources": [
+    {
+      "label": "DNA — trimiterea în judecată a consilierilor Sebeș",
+      "kind": "official",
+      "url": "https://www.dna.ro/comunicat.xhtml?id=1181",
+      "description": "Comunicat nominal din 16 martie 2009; identifică membrii Consiliului Local din mandatul 2004–2008. Nu reprezintă soluția finală."
+    },
+    {
+      "label": "ÎCCJ — decizia 221/2012, transcriere publicată de LegeAZ",
+      "url": "https://legeaz.net/spete-penal-iccj-completul-de-5-judecatori/decizia-221-2012",
+      "description": "Transcriere anonimizată pe un site juridic, nu originalul oficial: recurs respins la 5.11.2012, dosar 5880/1/2012; achitările din 2377/1/2009 rămân definitive."
+    },
+    {
+      "label": "Alba24 — achitările definitive în dosarul Albacher",
+      "url": "https://alba24.ro/recurs-la-iccj-in-dosarul-afacerii-terenului-albacher-dobra-dancila-si-bogdan-chemati-din-nou-in-fata-magistratilor-125620.html",
+      "description": "Relatare din 6 noiembrie 2012: reproduce soluția recursului împotriva sentinței 486/30.03.2011 și lista nominală a persoanelor din același dosar."
+    },
+    {
+      "label": "Biroul Electoral Sebeș — candidaturile din 2020",
+      "kind": "official",
+      "url": "https://www.primariasebes.ro/wp-content/uploads/2020/08/Proces-verbal.pdf#page=9",
+      "description": "Pagina 9, poziția 24: Bobar Oliviu-Nicolae, PSD."
+    },
+    {
+      "label": "Primăria Sebeș — arhiva hotărârilor din 2015",
+      "kind": "official",
+      "url": "https://www.primariasebes.ro/consiliul-local/acte-legislative/hotarari-de-consiliu/hotarari-arhiva-2015/",
+      "description": "Indexul oficial descrie H118/2015 privind numirea consilierului Bobar Oliviu Nicolae; originalul hotărârii nu a fost consultat."
+    }
+  ]
+},
+
+{
   "name": "Mișa Panait",
   "party": "PDL",
   "position": "Fost primar al comunei Carcaliu; afiliere PDL documentată în prezentarea istorică a comunei",
