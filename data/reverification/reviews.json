@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-05",
   "reviews": [
     {
       "profile_id": "RV-0001",
@@ -80572,6 +80572,42 @@
       ],
       "note": "DNA nominal citit, transcrierea anonimizată 221/2012 și relatarea nominală Alba24 corelate pe sentința 486/2011 și recursul din 5.11.2012. Documentele oficiale de identitate și afiliere datată consultate; originalul integral al hotărârii neconsultat. Achitarea este explicită, fără prejudiciu afirmat ca stabilit definitiv.",
       "reviewed_snapshot_hash": "0764f2ce6d6cdc1f2fcab6d7f55eb01f4bd7cf1ce7f66ee76b074b6edbe19f71"
+    },
+    {
+      "profile_id": "RV-4681",
+      "original_name": "Valer Marian",
+      "current_name": "Valer Marian",
+      "decision": "confirmed",
+      "identity": "confirmed",
+      "legal_status": "confirmed",
+      "scope": "political",
+      "reviewed_at": "2026-12-05",
+      "reviewer": "Codex — verificare automată",
+      "evidence": [
+        "https://www.dna.ro/comunicat.xhtml?id=7346",
+        "https://luju.ro/static/files/2021/august/12/dosar_1761_.pdf#page=51",
+        "https://www.senat.ro/FisaSenator.aspx?ParlamentarID=D8892ECE-7155-45A4-BD69-1FE892B4F136"
+      ],
+      "note": "Verificare automată: DNA nominal și actualizarea 2021; antet, achitarea fondului și dispozitivul apelului integral citite în copia hotărârii. Identitate și afiliere istorică verificate în fișele Senatului pentru ambele mandate. Originalul portalului nu a fost consultat. Fără evoluții ulterioare identificate în acest dosar.",
+      "reviewed_snapshot_hash": "eae40850c169de659e3a0545dc1052658dd5a0bc917759e36295fb3b0869a119"
+    },
+    {
+      "profile_id": "RV-4682",
+      "original_name": "Mircea-Vasile Govor",
+      "current_name": "Mircea-Vasile Govor",
+      "decision": "confirmed",
+      "identity": "confirmed",
+      "legal_status": "confirmed",
+      "scope": "political",
+      "reviewed_at": "2026-12-05",
+      "reviewer": "Codex — verificare automată",
+      "evidence": [
+        "https://www.dna.ro/comunicat.xhtml?id=7346",
+        "https://luju.ro/static/files/2021/august/12/dosar_1761_.pdf#page=51",
+        "https://www.cdep.ro/ords/pls/parlam/structura2015.mp?cam=2&idl=4&idm=130&leg=2024&pag=1"
+      ],
+      "note": "Verificare automată: DNA nominal și actualizarea achitării, dispozitivul integral 51–52 al copiei deciziei 213/A/2021. Condamnarea fondului, confiscarea și sechestrul au fost înlăturate; achitare definitivă pentru toate trei acuzațiile. Identitate și afiliere PSD prin Camera Deputaților. Originalul portalului nu a fost consultat; fără evoluții ulterioare identificate în acest dosar.",
+      "reviewed_snapshot_hash": "c2bd06945ea28c02e13fe32d4103368aa3d8fa5e7b7aaa0a624b70bd1592ad88"
     }
   ]
 }

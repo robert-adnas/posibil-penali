@@ -25500,6 +25500,78 @@ const AUTOMATED_AUG_02_2026_MORE_PEOPLE_RECORDS =
 
 export const politicianAdditions = [
 {
+  "name": "Valer Marian",
+  "party": "PSD",
+  "position": "Fost senator de Satu Mare (2008–2016); PSD în legislatura 2008–2012",
+  "position_type": "senator",
+  "geography": {
+    "county": "Satu Mare",
+    "basis": "office"
+  },
+  "crime": "Complicitate la șantaj — achitare definitivă",
+  "status": "acquitted",
+  "details": "Achitat definitiv în dosarul 1761/1/2016. Tribunalul Satu Mare a dispus achitarea prin sentința 140 din 23 decembrie 2019, în temeiul art. 16 alin. 1 lit. b teza I Cod procedură penală: fapta nu este prevăzută de legea penală. Curtea de Apel Oradea a respins apelul DNA prin decizia 213/A din 30 martie 2021, menținând achitarea. Comunicatul DNA actualizat la 26 aprilie 2021 confirmă nominal soluția. Acuzațiile din rechizitoriu nu sunt prezentate ca fapte penale dovedite prin condamnare. Fișele Senatului confirmă cele două mandate și afilierea PSD din 2008–2012; fișa legislaturii 2012–2016 consemnează ulterior lipsa apartenenței la un grup parlamentar. Eticheta PSD este istorică. Hotărârea integrală a fost consultată în copia publicată de Lumea Justiției, nu pe portalul instanței. Căutarea evoluțiilor ulterioare nu a identificat o hotărâre care să schimbe achitarea în acest dosar.",
+  "verified_at": "2026-12-05",
+  "sources": [
+    {
+      "label": "DNA — acuzațiile și actualizarea achitărilor definitive",
+      "kind": "official",
+      "url": "https://www.dna.ro/comunicat.xhtml?id=7346",
+      "description": "Comunicat din 26 aprilie 2016, actualizat la 26 aprilie 2021: îi identifică nominal pe Valer Marian și Mircea Vasile Govor și confirmă achitările din 30 martie 2021."
+    },
+    {
+      "label": "Curtea de Apel Oradea — decizia 213/A/2021, copie publicată de LuJu",
+      "url": "https://luju.ro/static/files/2021/august/12/dosar_1761_.pdf#page=51",
+      "description": "Copie a hotărârii judecătorești, găzduită de presă. Antetul și dispozitivul: dosar 1761/1/2016; apelul DNA respins; hotărâre definitivă din 30 martie 2021."
+    },
+    {
+      "label": "Senatul României — Valer Marian, 2008–2012",
+      "kind": "official",
+      "url": "https://www.senat.ro/FisaSenator.aspx?ParlamentarID=D8892ECE-7155-45A4-BD69-1FE892B4F136",
+      "description": "Mandat în circumscripția Satu Mare și afiliere PSD pentru legislatura 2008–2012."
+    },
+    {
+      "label": "Senatul României — Valer Marian, 2012–2016",
+      "kind": "official",
+      "url": "https://www.senat.ro/FisaSenator.aspx?ParlamentarID=263D93A3-A511-4C7C-8FB7-B6D7EF1BEED2",
+      "description": "Confirmă al doilea mandat și consemnează lipsa apartenenței la grupurile parlamentare în această fișă istorică."
+    }
+  ]
+},
+{
+  "name": "Mircea-Vasile Govor",
+  "party": "PSD",
+  "position": "Deputat PSD de Satu Mare în legislatura începută în 2024; fost vicepreședinte al Consiliului Județean Satu Mare",
+  "position_type": "deputy",
+  "geography": {
+    "county": "Satu Mare",
+    "basis": "office"
+  },
+  "crime": "Trei acuzații de șantaj — achitare definitivă",
+  "status": "acquitted",
+  "details": "Achitat definitiv pentru toate cele trei acuzații de șantaj din dosarul 1761/1/2016. Prin sentința 140 din 23 decembrie 2019, Tribunalul Satu Mare îl condamnase pentru o faptă și îl achitase pentru celelalte două. Decizia 213/A din 30 martie 2021 a Curții de Apel Oradea a înlăturat condamnarea, suspendarea executării, confiscarea sumei de 124.800 lei și sechestrul și a dispus achitarea și pentru prima faptă, în temeiul art. 16 alin. 1 lit. b teza I Cod procedură penală: fapta nu este prevăzută de legea penală. Apelul DNA a fost respins. Actualizarea oficială DNA din 26 aprilie 2021 confirmă nominal achitarea. Acuzațiile inițiale nu constituie fapte penale dovedite prin condamnare. Fișa Camerei Deputaților confirmă mandatul început la 21 decembrie 2024 și afilierea PSD. Hotărârea a fost consultată în copia publicată de Lumea Justiției; originalul de pe portalul instanței nu a fost consultat. Căutarea evoluțiilor ulterioare nu a identificat o schimbare a achitării în acest dosar.",
+  "verified_at": "2026-12-05",
+  "sources": [
+    {
+      "label": "DNA — acuzațiile și actualizarea achitărilor definitive",
+      "kind": "official",
+      "url": "https://www.dna.ro/comunicat.xhtml?id=7346",
+      "description": "Comunicat nominal privind vicepreședintele CJ Satu Mare la data faptelor, cu actualizare din 26 aprilie 2021 privind achitarea definitivă."
+    },
+    {
+      "label": "Curtea de Apel Oradea — decizia 213/A/2021, copie publicată de LuJu",
+      "url": "https://luju.ro/static/files/2021/august/12/dosar_1761_.pdf#page=51",
+      "description": "Paginile 51–52: condamnarea, confiscarea și sechestrul înlăturate; achitare; apelul DNA respins; definitivă la 30 martie 2021."
+    },
+    {
+      "label": "Camera Deputaților — Mircea-Vasile Govor, legislatura 2024",
+      "kind": "official",
+      "url": "https://www.cdep.ro/ords/pls/parlam/structura2015.mp?cam=2&idl=4&idm=130&leg=2024&pag=1",
+      "description": "Fișa oficială confirmă numele, circumscripția Satu Mare, mandatul început la 21 decembrie 2024 și partidul PSD."
+    }
+  ]
+},
+{
   "name": "Petru-Romi Dragosin",
   "party": "PSD",
   "position": "Fost consilier local al municipiului Sebeș (2004–2008); candidat PSD la Consiliul Județean Alba în 2024",

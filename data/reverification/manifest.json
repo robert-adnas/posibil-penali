@@ -102004,6 +102004,45 @@
       "risk_score": 0,
       "risk_flags": [],
       "similar_names": []
+    },
+    {
+      "id": "RV-4681",
+      "baseline_index": 4680,
+      "name": "Valer Marian",
+      "party": "PSD",
+      "position": "Fost senator de Satu Mare (2008–2016); PSD în legislatura 2008–2012",
+      "position_type": "senator",
+      "legal_status": "acquitted",
+      "verified_at": "2026-12-05",
+      "source_urls": [
+        "https://www.dna.ro/comunicat.xhtml?id=7346",
+        "https://www.senat.ro/FisaSenator.aspx?ParlamentarID=D8892ECE-7155-45A4-BD69-1FE892B4F136",
+        "https://www.senat.ro/FisaSenator.aspx?ParlamentarID=263D93A3-A511-4C7C-8FB7-B6D7EF1BEED2",
+        "https://luju.ro/static/files/2021/august/12/dosar_1761_.pdf#page=51"
+      ],
+      "baseline_snapshot_hash": "eae40850c169de659e3a0545dc1052658dd5a0bc917759e36295fb3b0869a119",
+      "risk_score": 0,
+      "risk_flags": [],
+      "similar_names": []
+    },
+    {
+      "id": "RV-4682",
+      "baseline_index": 4681,
+      "name": "Mircea-Vasile Govor",
+      "party": "PSD",
+      "position": "Deputat PSD de Satu Mare în legislatura începută în 2024; fost vicepreședinte al Consiliului Județean Satu Mare",
+      "position_type": "deputy",
+      "legal_status": "acquitted",
+      "verified_at": "2026-12-05",
+      "source_urls": [
+        "https://www.cdep.ro/ords/pls/parlam/structura2015.mp?cam=2&idl=4&idm=130&leg=2024&pag=1",
+        "https://www.dna.ro/comunicat.xhtml?id=7346",
+        "https://luju.ro/static/files/2021/august/12/dosar_1761_.pdf#page=51"
+      ],
+      "baseline_snapshot_hash": "c2bd06945ea28c02e13fe32d4103368aa3d8fa5e7b7aaa0a624b70bd1592ad88",
+      "risk_score": 0,
+      "risk_flags": [],
+      "similar_names": []
     }
   ]
 }
