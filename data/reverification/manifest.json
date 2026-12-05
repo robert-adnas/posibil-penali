@@ -102043,6 +102043,27 @@
       "risk_score": 0,
       "risk_flags": [],
       "similar_names": []
+    },
+    {
+      "id": "RV-4683",
+      "baseline_index": 4682,
+      "name": "Marin Colțescu",
+      "party": "Pro România",
+      "position": "Fost consilier local al municipiului Vulcan și consilier județean Hunedoara; PSD în 2015, Pro România în raportul pentru ianuarie–octombrie 2024",
+      "position_type": "local_official",
+      "legal_status": "integrity",
+      "verified_at": "2026-12-05",
+      "source_urls": [
+        "https://old.integritate.eu/Files/Files/Acte%20de%20constatare/ActConstatareNr_27_I.I._2008.pdf",
+        "https://old.integritate.eu/Comunicate.aspx?Action=1&M=NewsV2&NewsId=111&PID=20&currentPage=301",
+        "https://www.cjhunedoara.ro/documente/2024/Personal/DA-DI/Declaratii%20%C3%AEncetare%20mandat/DI%20anonimizata%20Coltescu%20Marin.pdf",
+        "https://www.cjhunedoara.ro/index.php/component/content/article/9-uncategorised/353-declaratii-de-interese-consilieri",
+        "https://www.cjhunedoara.ro/documente/2024/DAPL/Rapoarte%20consilieri%20judeteni%20anul%202024%20-%20Legislatura%202020-2024.pdf#page=24"
+      ],
+      "baseline_snapshot_hash": "9e359ec7e438867ee6a2c5c6d7bd2f5a6dc6372bac1185f2d9227478f05acd9b",
+      "risk_score": 0,
+      "risk_flags": [],
+      "similar_names": []
     }
   ]
 }

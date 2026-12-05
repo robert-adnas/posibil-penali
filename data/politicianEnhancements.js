@@ -25500,6 +25500,53 @@ const AUTOMATED_AUG_02_2026_MORE_PEOPLE_RECORDS =
 
 export const politicianAdditions = [
 {
+  "name": "Marin Colțescu",
+  "party": "Pro România",
+  "position": "Fost consilier local al municipiului Vulcan și consilier județean Hunedoara; PSD în 2015, Pro România în raportul pentru ianuarie–octombrie 2024",
+  "position_type": "local_official",
+  "geography": {
+    "county": "Hunedoara",
+    "locality": "Vulcan",
+    "basis": "office"
+  },
+  "crime": "Incompatibilitate administrativă constatată definitiv",
+  "status": "integrity",
+  "details": "Actul ANI nr. 27/I.I./2008 din 18 septembrie 2008 a constatat incompatibilitatea din perioada 19 iunie–2 august 2008 dintre mandatul de consilier local al municipiului Vulcan și funcția de administrator al Agroaliment SRL, societate asociată contractual cu consiliul local. Potrivit comunicatului oficial ANI din 17 noiembrie 2009, ÎCCJ a admis recursul Agenției la 12 noiembrie 2009, a casat anularea pronunțată anterior de Curtea de Apel Alba Iulia și a respins contestația lui Colțescu; constatarea a devenit definitivă și irevocabilă. Este o constatare administrativă de integritate, fără pedeapsă penală prezentată în acest profil. Declarația oficială de interese din 12 noiembrie 2024 coroborează identitatea prin funcția de consilier județean și aceeași societate din Vulcan. Lista județeană din 2015 îl înscrie la PSD, iar raportul pentru ianuarie–octombrie 2024 la Pro România; aceste afilieri sunt istorice și nu sunt atribuite retroactiv anului 2008. Căutarea evoluțiilor ulterioare nu a identificat anularea constatării definitive. Hotărârea integrală a ÎCCJ nu a fost consultată; finalitatea este confirmată prin comunicatul oficial ANI. Nu se afirmă existența unei interdicții actuale de a ocupa funcții publice.",
+  "verified_at": "2026-12-05",
+  "sources": [
+    {
+      "label": "ANI — actul de constatare 27/I.I./2008",
+      "kind": "official",
+      "url": "https://old.integritate.eu/Files/Files/Acte%20de%20constatare/ActConstatareNr_27_I.I._2008.pdf",
+      "description": "Act integral, trei pagini: incompatibilitate în perioada 19 iunie–2 august 2008, consilier local Vulcan și administrator Agroaliment SRL."
+    },
+    {
+      "label": "ANI — confirmarea finalității la ÎCCJ",
+      "kind": "official",
+      "url": "https://old.integritate.eu/Comunicate.aspx?Action=1&M=NewsV2&NewsId=111&PID=20&currentPage=301",
+      "description": "Comunicat din 17 noiembrie 2009: hotărârea irevocabilă a ÎCCJ din 12 noiembrie 2009 menține actul de constatare după admiterea recursului ANI."
+    },
+    {
+      "label": "CJ Hunedoara — declarația de interese la încetarea mandatului",
+      "kind": "official",
+      "url": "https://www.cjhunedoara.ro/documente/2024/Personal/DA-DI/Declaratii%20%C3%AEncetare%20mandat/DI%20anonimizata%20Coltescu%20Marin.pdf",
+      "description": "Declarație din 12 noiembrie 2024: Coltescu N. Marin, consilier județean, asociat la Agroaliment SRL Vulcan; coroborează identitatea, fără a proba o incompatibilitate nouă."
+    },
+    {
+      "label": "CJ Hunedoara — raportul de activitate din 2024",
+      "kind": "official",
+      "url": "https://www.cjhunedoara.ro/documente/2024/DAPL/Rapoarte%20consilieri%20judeteni%20anul%202024%20-%20Legislatura%202020-2024.pdf#page=24",
+      "description": "Pagina 24, consultată vizual: raportul nominal pentru ianuarie–octombrie 2024 îl identifică drept consilier județean Pro România."
+    },
+    {
+      "label": "CJ Hunedoara — lista istorică a consilierilor din 2015",
+      "kind": "official",
+      "url": "https://www.cjhunedoara.ro/index.php/component/content/article/9-uncategorised/353-declaratii-de-interese-consilieri",
+      "description": "Lista DI consilieri 2015, poziția 5: Coltescu Marin, PSD. Afiliere strict datată 2015."
+    }
+  ]
+},
+{
   "name": "Valer Marian",
   "party": "PSD",
   "position": "Fost senator de Satu Mare (2008–2016); PSD în legislatura 2008–2012",

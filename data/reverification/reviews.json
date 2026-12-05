@@ -80608,6 +80608,24 @@
       ],
       "note": "Verificare automată: DNA nominal și actualizarea achitării, dispozitivul integral 51–52 al copiei deciziei 213/A/2021. Condamnarea fondului, confiscarea și sechestrul au fost înlăturate; achitare definitivă pentru toate trei acuzațiile. Identitate și afiliere PSD prin Camera Deputaților. Originalul portalului nu a fost consultat; fără evoluții ulterioare identificate în acest dosar.",
       "reviewed_snapshot_hash": "c2bd06945ea28c02e13fe32d4103368aa3d8fa5e7b7aaa0a624b70bd1592ad88"
+    },
+    {
+      "profile_id": "RV-4683",
+      "original_name": "Marin Colțescu",
+      "current_name": "Marin Colțescu",
+      "decision": "confirmed",
+      "identity": "confirmed",
+      "legal_status": "confirmed",
+      "scope": "political",
+      "reviewed_at": "2026-12-05",
+      "reviewer": "Codex — verificare automată",
+      "evidence": [
+        "https://old.integritate.eu/Files/Files/Acte%20de%20constatare/ActConstatareNr_27_I.I._2008.pdf",
+        "https://old.integritate.eu/Comunicate.aspx?Action=1&M=NewsV2&NewsId=111&PID=20&currentPage=301",
+        "https://www.cjhunedoara.ro/documente/2024/Personal/DA-DI/Declaratii%20%C3%AEncetare%20mandat/DI%20anonimizata%20Coltescu%20Marin.pdf"
+      ],
+      "note": "Verificare automată: actul ANI integral și comunicatul de finalitate citite; identitate coroborată prin declarația oficială și societatea Agroaliment Vulcan. Raportul județean 2024 p24 consultat vizual, Pro România; lista 2015 PSD citită. Afiliere datată, constatare administrativă fără pedeapsă penală și fără interdicție actuală afirmată. Hotărârea integrală ÎCCJ neconsultată; nu s-a identificat o anulare ulterioară.",
+      "reviewed_snapshot_hash": "9e359ec7e438867ee6a2c5c6d7bd2f5a6dc6372bac1185f2d9227478f05acd9b"
     }
   ]
 }
