@@ -25500,6 +25500,88 @@ const AUTOMATED_AUG_02_2026_MORE_PEOPLE_RECORDS =
 
 export const politicianAdditions = [
 {
+  "name": "Aurel Cristian Ungurean",
+  "party": "PSD",
+  "position": "Fost consilier local al comunei Noșlac, Alba; PSD în 2017",
+  "position_type": "local_official",
+  "geography": {
+    "county": "Alba",
+    "locality": "Noșlac",
+    "basis": "office"
+  },
+  "crime": "Fraudă cu fonduri europene și fals material în înscrisuri oficiale",
+  "status": "convicted",
+  "sentence": "1 an, 6 luni și 20 de zile închisoare cu executare",
+  "sentence_years": 1.56,
+  "conviction_year": 2018,
+  "details": "Condamnat definitiv prin decizia penală nr. 44 din 23 ianuarie 2018 a Curții de Apel Alba Iulia la 1 an, 6 luni și 20 de zile închisoare pentru obținerea nelegală de fonduri prin documente false, în formă continuată, și două infracțiuni de fals material în înscrisuri oficiale. Comunicatul DNA privind soluția definitivă nu consemnează suspendarea executării. Sunt prevăzute interdicții istorice de drepturi pe durata executării și trei ani după executare; nu se afirmă că acestea sunt încă în vigoare ori că persoana este în prezent încarcerată. Soluția civilă menționată de DNA: 522,94 lei accesorii la debitul principal de 43.977,04 lei, deja achitat, și separat 42.140 lei pentru campaniile APIA 2010–2011, cu dobândă. Atribuirea dosarului politicianului este coroborată de relatarea Adevărul din 11 ianuarie 2017, care îl identifică drept consilier PSD în Noșlac, și de documentul oficial local semnat în 2017 ca președinte de ședință. Afilierea PSD este strict datată 2017. Numărul dosarului și hotărârea integrală nu au fost confirmate direct; soluția este documentată prin comunicatul oficial DNA. Nu a fost identificată o hotărâre ulterioară care să schimbe această condamnare. Un dosar silvic ulterior cu același nume nu este atribuit aici persoanei și nu este confundat cu dosarul APIA.",
+  "verified_at": "2026-12-06",
+  "sources": [
+    {
+      "label": "DNA — soluția definitivă din 23 ianuarie 2018",
+      "kind": "official",
+      "url": "https://www.dna.ro/comunicat.xhtml?id=8681",
+      "description": "Comunicat nominal privind decizia 44/23.01.2018: pedeapsa rezultantă, infracțiunile, interdicțiile istorice și obligațiile civile."
+    },
+    {
+      "label": "DNA — trimiterea în judecată, punctul 13",
+      "kind": "official",
+      "url": "https://www.dna.ro/comunicat.xhtml?id=7946",
+      "description": "Identifică persoana și documentele depuse la APIA în legătură cu terenuri din Noșlac; rechizitoriul este separat de soluția finală."
+    },
+    {
+      "label": "Primăria Noșlac — hotărârea 27/2017 și anexe",
+      "kind": "official",
+      "url": "https://www.primarianoslac.ro/hotarari-2017/hotnr27.pdf#page=5",
+      "description": "Pagina 5, consultată vizual: Ungurean Aurel Cristian semnează ca președinte de ședință, consilier local."
+    },
+    {
+      "label": "Adevărul — identificarea consilierului PSD din Noșlac",
+      "url": "https://adevarul.ro/stiri-locale/alba-iulia/consilier-local-din-comuna-noslac-trimis-in-1759252.html",
+      "description": "Relatare din 11 ianuarie 2017: numele complet, localitatea Căptălan/Noșlac, funcția și afilierea PSD, corelate cu același dosar APIA. Nu stabilește soluția finală."
+    }
+  ]
+},
+{
+  "name": "Nicolae Nițescu",
+  "party": "PNL",
+  "position": "Fost primar al comunei Mărașu, Brăila; ales în 2016, mandat încetat în 2018; PNL documentat în 2020",
+  "position_type": "mayor",
+  "geography": {
+    "county": "Brăila",
+    "locality": "Mărașu",
+    "basis": "office"
+  },
+  "crime": "Incompatibilitate administrativă — constatare menținută parțial definitiv",
+  "status": "integrity",
+  "details": "În dosarul 721/44/2014, decizia ÎCCJ nr. 3179 din 24 octombrie 2017 a admis parțial contestația împotriva raportului ANI nr. 28950/G/II din 11 iulie 2014. Minuta reprodusă de Jurnalul de Brăila menține constatarea privind alte activități remunerate în timpul mandatului, prevăzută de art. 87 alin. (1) lit. k din Legea 161/2003, dar anulează constatarea separată privind reprezentarea comunei în AGA unei societăți, prevăzută de lit. f. Lista oficială ANI din decembrie 2017, publicată în copie de România Curată, confirmă nominal finalitatea constatării pentru primarul Mărașu. Decizia CCR 815 din 5 decembrie 2019 privește excepția de neconstituționalitate ridicată în același dosar, nu o nouă soluție asupra raportului ANI. Monitorul oficial județean din septembrie 2018 menționează Ordinul prefectului nr. 94/20.02.2018 de încetare a mandatului început după alegerile din 5 iunie 2016. Afilierea PNL este documentată în relatarea din 2020 și nu este atribuită retroactiv întregii perioade analizate. Este o situație administrativă de integritate; nu este prezentată ca o condamnare penală ori ca o interdicție actuală. Hotărârea integrală ÎCCJ nu a fost consultată; minuta reprodusă este coroborată cu documentele ANI și CCR. Nu s-a identificat o anulare ulterioară a părții menținute definitiv.",
+  "verified_at": "2026-12-06",
+  "sources": [
+    {
+      "label": "ANI — răspunsul 17147 din 15 decembrie 2017, copie publicată de România Curată",
+      "url": "https://www.romaniacurata.ro/wp-content/uploads/2017/12/raspuns_ani.pdf#page=40",
+      "description": "Document emis de ANI, găzduit de un terț: pagina 40, poziția 8, Nițescu Nicolae, primar Mărașu, constatarea din 11 iulie 2014 rămasă definitivă. Nu detaliază anularea parțială."
+    },
+    {
+      "label": "Jurnalul de Brăila — minuta ÎCCJ 3179/2017",
+      "url": "https://jurnalbr.ro/politica/un-alt-primar-pnl-a-primit-interdictie-de-a-mai-candida-de-la-ani-primarul-comunei-marasu-nicolae-nitescu-s-a-aflat-in-incompatibilitate/",
+      "description": "Articol din 14 august 2020: reproduce minuta cu anularea constatării de la lit. f și menținerea celei de la lit. k; identifică afilierea PNL în 2020. Titlul despre interdicție nu este folosit pentru a afirma o interdicție actuală."
+    },
+    {
+      "label": "Curtea Constituțională — decizia 815/2019",
+      "kind": "official",
+      "url": "https://legislatie.just.ro/Public/DetaliiDocument/224413",
+      "description": "Act oficial care îl identifică nominal în dosarul 721/44/2014 și examinează excepția privind art. 87 alin. (1) lit. k; nu trebuie confundat cu soluția de fond a ÎCCJ."
+    },
+    {
+      "label": "CJ Brăila — Monitorul oficial județean, septembrie 2018",
+      "kind": "official",
+      "url": "https://cjbraila.ro/dm/portal.nsf/2DE2776333DDCECCC225830E00288FC2/%24FILE/Monitorul%20oficial%20al%20judetului%20anul%20XXVII%20%28serie%20noua%29%20-%20nr.8%20-%20septembrie%20%202018.pdf#page=74",
+      "description": "Pagina PDF 74, tipărită 73: documentul prefectural menționează încetarea mandatului primarului Nițescu Nicolae prin Ordinul 94/20.02.2018 și alegerea din 5 iunie 2016."
+    }
+  ]
+},
+{
   "name": "Marin Colțescu",
   "party": "Pro România",
   "position": "Fost consilier local al municipiului Vulcan și consilier județean Hunedoara; PSD în 2015, Pro România în raportul pentru ianuarie–octombrie 2024",

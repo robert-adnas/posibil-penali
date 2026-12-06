@@ -102064,6 +102064,46 @@
       "risk_score": 0,
       "risk_flags": [],
       "similar_names": []
+    },
+    {
+      "id": "RV-4684",
+      "baseline_index": 4683,
+      "name": "Aurel Cristian Ungurean",
+      "party": "PSD",
+      "position": "Fost consilier local al comunei Noșlac, Alba; PSD în 2017",
+      "position_type": "local_official",
+      "legal_status": "convicted",
+      "verified_at": "2026-12-06",
+      "source_urls": [
+        "https://www.dna.ro/comunicat.xhtml?id=8681",
+        "https://www.dna.ro/comunicat.xhtml?id=7946",
+        "https://www.primarianoslac.ro/hotarari-2017/hotnr27.pdf#page=5",
+        "https://adevarul.ro/stiri-locale/alba-iulia/consilier-local-din-comuna-noslac-trimis-in-1759252.html"
+      ],
+      "baseline_snapshot_hash": "a4913b04c0614c0c1e5301ca68bf40a5810da3e001e10f37a7e78071380cca7b",
+      "risk_score": 0,
+      "risk_flags": [],
+      "similar_names": []
+    },
+    {
+      "id": "RV-4685",
+      "baseline_index": 4684,
+      "name": "Nicolae Nițescu",
+      "party": "PNL",
+      "position": "Fost primar al comunei Mărașu, Brăila; ales în 2016, mandat încetat în 2018; PNL documentat în 2020",
+      "position_type": "mayor",
+      "legal_status": "integrity",
+      "verified_at": "2026-12-06",
+      "source_urls": [
+        "https://cjbraila.ro/dm/portal.nsf/2DE2776333DDCECCC225830E00288FC2/%24FILE/Monitorul%20oficial%20al%20judetului%20anul%20XXVII%20%28serie%20noua%29%20-%20nr.8%20-%20septembrie%20%202018.pdf#page=74",
+        "https://legislatie.just.ro/Public/DetaliiDocument/224413",
+        "https://www.romaniacurata.ro/wp-content/uploads/2017/12/raspuns_ani.pdf#page=40",
+        "https://jurnalbr.ro/politica/un-alt-primar-pnl-a-primit-interdictie-de-a-mai-candida-de-la-ani-primarul-comunei-marasu-nicolae-nitescu-s-a-aflat-in-incompatibilitate/"
+      ],
+      "baseline_snapshot_hash": "8a3c930aaf4ffc1f91e4007b747c8eb137a65d60715fad86f393b19aff12e896",
+      "risk_score": 0,
+      "risk_flags": [],
+      "similar_names": []
     }
   ]
 }

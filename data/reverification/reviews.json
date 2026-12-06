@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-06",
   "reviews": [
     {
       "profile_id": "RV-0001",
@@ -80626,6 +80626,42 @@
       ],
       "note": "Verificare automată: actul ANI integral și comunicatul de finalitate citite; identitate coroborată prin declarația oficială și societatea Agroaliment Vulcan. Raportul județean 2024 p24 consultat vizual, Pro România; lista 2015 PSD citită. Afiliere datată, constatare administrativă fără pedeapsă penală și fără interdicție actuală afirmată. Hotărârea integrală ÎCCJ neconsultată; nu s-a identificat o anulare ulterioară.",
       "reviewed_snapshot_hash": "9e359ec7e438867ee6a2c5c6d7bd2f5a6dc6372bac1185f2d9227478f05acd9b"
+    },
+    {
+      "profile_id": "RV-4684",
+      "original_name": "Aurel Cristian Ungurean",
+      "current_name": "Aurel Cristian Ungurean",
+      "decision": "confirmed",
+      "identity": "confirmed",
+      "legal_status": "confirmed",
+      "scope": "political",
+      "reviewed_at": "2026-12-06",
+      "reviewer": "Codex — verificare automată",
+      "evidence": [
+        "https://www.dna.ro/comunicat.xhtml?id=8681",
+        "https://www.primarianoslac.ro/hotarari-2017/hotnr27.pdf#page=5",
+        "https://adevarul.ro/stiri-locale/alba-iulia/consilier-local-din-comuna-noslac-trimis-in-1759252.html"
+      ],
+      "note": "DNA final și rechizitoriu citite; document oficial local p5 consultat vizual, identitate și PSD2017 coroborate prin Adevărul. Soluția finală 2018 înlocuiește fondul suspendat din 2017. Număr dosar și hotărâre integrală neconfirmate direct; nu s-au identificat schimbări ale condamnării APIA. Dosar silvic ulterior cu același nume neatribuit.",
+      "reviewed_snapshot_hash": "a4913b04c0614c0c1e5301ca68bf40a5810da3e001e10f37a7e78071380cca7b"
+    },
+    {
+      "profile_id": "RV-4685",
+      "original_name": "Nicolae Nițescu",
+      "current_name": "Nicolae Nițescu",
+      "decision": "confirmed",
+      "identity": "confirmed",
+      "legal_status": "confirmed",
+      "scope": "political",
+      "reviewed_at": "2026-12-06",
+      "reviewer": "Codex — verificare automată",
+      "evidence": [
+        "https://www.romaniacurata.ro/wp-content/uploads/2017/12/raspuns_ani.pdf#page=40",
+        "https://legislatie.just.ro/Public/DetaliiDocument/224413",
+        "https://jurnalbr.ro/politica/un-alt-primar-pnl-a-primit-interdictie-de-a-mai-candida-de-la-ani-primarul-comunei-marasu-nicolae-nitescu-s-a-aflat-in-incompatibilitate/"
+      ],
+      "note": "Identitate, funcție și finalitate coroborate prin lista ANI p40, CCR815/2019 și gazeta oficială județeană PDFp74. Minuta ÎCCJ3179/2017 reprodusă integral în articol citită: anulare lit.f AGA, menținere lit.k activități remunerate. PNL datat2020. Fără interdicție actuală afirmată. Originalul integral ÎCCJ neconsultat; fără anulare ulterioară identificată.",
+      "reviewed_snapshot_hash": "8a3c930aaf4ffc1f91e4007b747c8eb137a65d60715fad86f393b19aff12e896"
     }
   ]
 }
