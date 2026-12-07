@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "reviews": [
     {
       "profile_id": "RV-0001",
@@ -80662,6 +80662,25 @@
       ],
       "note": "Identitate, funcție și finalitate coroborate prin lista ANI p40, CCR815/2019 și gazeta oficială județeană PDFp74. Minuta ÎCCJ3179/2017 reprodusă integral în articol citită: anulare lit.f AGA, menținere lit.k activități remunerate. PNL datat2020. Fără interdicție actuală afirmată. Originalul integral ÎCCJ neconsultat; fără anulare ulterioară identificată.",
       "reviewed_snapshot_hash": "8a3c930aaf4ffc1f91e4007b747c8eb137a65d60715fad86f393b19aff12e896"
+    },
+    {
+      "profile_id": "RV-4686",
+      "original_name": "Cezar-Costin Stancu",
+      "current_name": "Cezar-Costin Stancu",
+      "decision": "confirmed",
+      "identity": "confirmed",
+      "legal_status": "confirmed",
+      "scope": "political",
+      "reviewed_at": "2026-12-07",
+      "reviewer": "Codex — verificare automată",
+      "evidence": [
+        "https://www.dna.ro/comunicat.xhtml?id=13153",
+        "https://www.dna.ro/comunicat.xhtml?id=11632",
+        "https://www.primarie3.ro/images/uploads/formulare/8._Componenta_CLS3_-12_.06.2025.pdf",
+        "https://justnews.ro/cum-s-a-ales-cu-cazier-un-pesedist-din-clanul-firea-fost-vicepresedinte-la-autoritatea-pentru-cetatenie-dand-spaga-200-de-lei-unui-politist/"
+      ],
+      "note": "Verificare automată independentă: DNA nominal final 971/A/18.06.2025, 1 an și 6 luni suspendare, 2 ani supraveghere; dosar 33317/3/2022 prin minuta reprodusă, identitate politică și PSD prin lista oficială Sector3 din 12.06.2025. Fost consilier, încetare mandat relatată februarie2026. Căutări ulterioare fără soluție de schimbare identificată; hotărârea integrală și dosarul electronic nu au fost consultate direct.",
+      "reviewed_snapshot_hash": "276323291c9c74b24b02858971067acdb84b3eb5b30b2340c9160b586cba1589"
     }
   ]
 }

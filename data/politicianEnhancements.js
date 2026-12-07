@@ -25499,6 +25499,54 @@ const AUTOMATED_AUG_02_2026_MORE_PEOPLE_RECORDS =
   }));
 
 export const politicianAdditions = [
+  {
+    "name": "Cezar-Costin Stancu",
+    "party": "PSD",
+    "position": "Fost consilier local PSD al Sectorului 3, București; fost vicepreședinte al Autorității Naționale pentru Cetățenie",
+    "position_type": "local_official",
+    "geography": {
+      "county": "București",
+      "locality": "Sectorul 3",
+      "basis": "office"
+    },
+    "crime": "Dare de mită",
+    "status": "convicted",
+    "sentence": "1 an și 6 luni închisoare cu suspendare, termen de supraveghere de 2 ani",
+    "sentence_years": 1.5,
+    "conviction_year": 2025,
+    "details": "Condamnat definitiv pentru dare de mită prin decizia penală 971/A din 18 iunie 2025 a Curții de Apel București: 1 an și 6 luni închisoare cu suspendare și supraveghere de 2 ani. Comunicatul oficial DNA confirmă pedeapsa, 60 de zile de muncă în folosul comunității și confiscarea a 200 lei. La data faptei era vicepreședinte al Autorității Naționale pentru Cetățenie, cu rang de subsecretar de stat. Rechizitoriul privește remiterea a 200 lei unui polițist, la un control rutier din 1 septembrie 2022. Minuta reprodusă de Justnews identifică dosarul 33317/3/2022 și respingerea apelului împotriva sentinței Tribunalului București 1441/21.11.2024. Lista oficială a consiliului Sectorului 3 din 12 iunie 2025 îl identifică nominal ca ales PSD; afilierea este documentată pentru această perioadă. Relatarea Podul din 24 februarie 2026 consemnează ordinul prefectului de constatare a încetării mandatului de la 18 iunie 2025; nu este prezentat drept consilier în funcție. Nu a fost identificată o hotărâre ulterioară care să schimbe condamnarea. Hotărârea integrală și dosarul electronic nu au fost consultate direct; soluția definitivă se bazează pe comunicatul nominal DNA, coroborat cu minuta reprodusă și documentul municipal.",
+    "verified_at": "2026-12-07",
+    "sources": [
+      {
+        "label": "DNA — condamnarea definitivă din 18 iunie 2025",
+        "kind": "official",
+        "url": "https://www.dna.ro/comunicat.xhtml?id=13153",
+        "description": "Comunicat nominal: decizia 971/A/2025, dare de mită, 1 an și 6 luni cu suspendare, 2 ani supraveghere, 60 zile muncă și confiscare 200 lei."
+      },
+      {
+        "label": "DNA — trimiterea în judecată din 25 noiembrie 2022",
+        "kind": "official",
+        "url": "https://www.dna.ro/comunicat.xhtml?id=11632",
+        "description": "Identifică numele, funcția de vicepreședinte ANC și controlul rutier din 1 septembrie 2022; rechizitoriul este separat de soluția definitivă."
+      },
+      {
+        "label": "Sectorul 3 — componența consiliului la 12 iunie 2025",
+        "kind": "official",
+        "url": "https://www.primarie3.ro/images/uploads/formulare/8._Componenta_CLS3_-12_.06.2025.pdf",
+        "description": "Lista oficială, poziția 25: Stancu Cezar-Costin, PSD; sursă independentă pentru funcția politică și afilierea datată."
+      },
+      {
+        "label": "Justnews — minuta apelului în dosarul 33317/3/2022",
+        "url": "https://justnews.ro/cum-s-a-ales-cu-cazier-un-pesedist-din-clanul-firea-fost-vicepresedinte-la-autoritatea-pentru-cetatenie-dand-spaga-200-de-lei-unui-politist/",
+        "description": "Relatare din 23 iunie 2025 care reproduce minuta deciziei 971/A și identifică hotărârea de fond; nu este gazda oficială a instanței."
+      },
+      {
+        "label": "Podul — constatarea încetării mandatului",
+        "url": "https://podul.ro/articol/27475/exclusiv-document-cazul-lui-cezar-costin-stancu-consilierul-local-psd-de-la-sectorul-3-care-a-votat-hotarari-cheie-dupa-incetarea-mandatului-ca-urmare-a-unei-condamnari-penale-definitive-pentru-27475/",
+        "description": "Relatare din 24 februarie 2026 despre ordinul prefectului și încetarea mandatului de la 18 iunie 2025; acuzațiile editoriale despre voturi nu sunt atribuite ca infracțiuni noi."
+      }
+    ]
+  },
 {
   "name": "Aurel Cristian Ungurean",
   "party": "PSD",

@@ -102104,6 +102104,27 @@
       "risk_score": 0,
       "risk_flags": [],
       "similar_names": []
+    },
+    {
+      "id": "RV-4686",
+      "baseline_index": 4685,
+      "name": "Cezar-Costin Stancu",
+      "party": "PSD",
+      "position": "Fost consilier local PSD al Sectorului 3, București; fost vicepreședinte al Autorității Naționale pentru Cetățenie",
+      "position_type": "local_official",
+      "legal_status": "convicted",
+      "verified_at": "2026-12-07",
+      "source_urls": [
+        "https://www.dna.ro/comunicat.xhtml?id=13153",
+        "https://www.dna.ro/comunicat.xhtml?id=11632",
+        "https://www.primarie3.ro/images/uploads/formulare/8._Componenta_CLS3_-12_.06.2025.pdf",
+        "https://justnews.ro/cum-s-a-ales-cu-cazier-un-pesedist-din-clanul-firea-fost-vicepresedinte-la-autoritatea-pentru-cetatenie-dand-spaga-200-de-lei-unui-politist/",
+        "https://podul.ro/articol/27475/exclusiv-document-cazul-lui-cezar-costin-stancu-consilierul-local-psd-de-la-sectorul-3-care-a-votat-hotarari-cheie-dupa-incetarea-mandatului-ca-urmare-a-unei-condamnari-penale-definitive-pentru-27475/"
+      ],
+      "baseline_snapshot_hash": "276323291c9c74b24b02858971067acdb84b3eb5b30b2340c9160b586cba1589",
+      "risk_score": 0,
+      "risk_flags": [],
+      "similar_names": []
     }
   ]
 }
