@@ -78,9 +78,9 @@ export function Confidentialitate() {
           funcții elective sau numite în România. Aceste date:
         </p>
         <ul>
-          <li>Se referă exclusiv la exercitarea funcțiilor publice, nu la viața privată</li>
+          <li>Privesc funcții publice, fapte de interes public și situații de integritate documentate</li>
           <li>Provin din surse publice (dosare judecătorești, comunicate oficiale, presă)</li>
-          <li>Sunt prelucrate în temeiul interesului public și al dreptului la liberă exprimare (Art. 85 GDPR, Legea 190/2018)</li>
+          <li>Sunt publicate în scop editorial, în condițiile descrise în Avizul legal</li>
         </ul>
         <p>
           Consultați <Link to="/aviz-legal" className="legal-inline-link">Avizul legal</Link> pentru

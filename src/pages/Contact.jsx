@@ -100,7 +100,7 @@ function ContactPage({ profileName, profilePath }) {
           în raport cu:
         </p>
         <ul>
-          <li>Baza legală a prelucrării (interes public, Art. 85 GDPR)</li>
+          <li>Interesul public actual și condițiile aplicabile publicării editoriale</li>
           <li>Natura și actualitatea informațiilor</li>
           <li>Caracterul public al funcției deținute</li>
         </ul>

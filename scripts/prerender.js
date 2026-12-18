@@ -11,6 +11,7 @@ import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'fs';
 import { fileURLToPath, pathToFileURL } from 'url';
 import { dirname, join } from 'path';
 import { politicians, metadata, changeLog } from '../data/public-dataset.js';
+import { getProfileDescription } from '../src/utils/profileDescription.js';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const root = join(__dirname, '..');
@@ -837,7 +838,7 @@ for (const politician of politicians) {
   const positionLabel = POSITION_LABELS[politician.position_type] || politician.position_type;
   const pageUrl = `${BASE_URL}/politician/${slug}`;
   const title = `${politician.name} - ${statusLabel} | Politicieni Corup\u021bi`;
-  const description = `${politician.name} (${politician.party}, ${positionLabel}): ${politician.crime}. Status juridic: ${statusLabel}.`;
+  const description = getProfileDescription(politician);
   const candidateOgImagePath = join(publicDir, 'og', `${slug}.png`);
   const ogImage = existsSync(candidateOgImagePath) ? `${BASE_URL}/og/${slug}.png` : DEFAULT_IMAGE;
   const relatedPoliticians = sortPoliticians(
@@ -861,7 +862,7 @@ for (const politician of politicians) {
       '@type': 'Person',
       '@id': `${pageUrl}#person`,
       name: politician.name,
-      description: politician.details || politician.crime || undefined,
+      description,
       jobTitle: politician.position || undefined,
       memberOf: politician.party ? { '@type': 'Organization', name: politician.party } : undefined,
       url: pageUrl,

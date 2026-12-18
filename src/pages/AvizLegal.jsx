@@ -46,32 +46,24 @@ export function AvizLegal() {
         </p>
       </Section>
 
-      <Section title="Baza legală pentru prelucrarea datelor (GDPR)">
+      <Section title="Cadrul juridic al publicării">
         <p>
-          Prelucrarea datelor cu caracter personal din această bază de date se realizează în
-          baza următoarelor temeiuri juridice:
+          Arhiva documentează în scop editorial dosare și situații de integritate relevante pentru
+          viața publică. Datele despre infracțiuni și condamnări penale au regimul specific prevăzut
+          de <strong>articolul 10 din GDPR</strong>.
         </p>
-        <ul>
-          <li>
-            <strong>Articolul 85 din Regulamentul (UE) 2016/679 (GDPR)</strong> — prelucrare
-            în scopuri jurnalistice, de expresie academică, artistică sau literară, în
-            exercitarea dreptului la liberă exprimare și informare.
-          </li>
-          <li>
-            <strong>Legea nr. 190/2018</strong> privind măsuri de punere în aplicare a GDPR în
-            România, care permite prelucrarea datelor privind fapte penale pentru scopuri
-            jurnalistice și de interes public, în special când vizează persoane care exercită
-            funcții publice.
-          </li>
-          <li>
-            <strong>Articolul 6 alineatul (1) litera (f) din GDPR — interes legitim</strong> — transparența
-            actului de guvernare și a exercitării funcțiilor publice este recunoscută ca interes
-            public legitim în jurisprudența CEDO și a Curții de Justiție a UE.
-          </li>
-        </ul>
         <p>
-          Datele prelucrate se referă exclusiv la acțiuni ale persoanelor vizate în calitate de
-          funcționari sau aleși publici — nu la viața lor privată.
+          <strong>Articolul 85 din GDPR</strong> și <strong>articolul 7 din Legea nr. 190/2018</strong>{' '}
+          reglementează echilibrul dintre protecția datelor și libertatea de informare. Derogarea
+          pentru prelucrarea în scop jurnalistic se aplică în condițiile legii, atunci când datele
+          au fost făcute publice în mod manifest de persoana vizată sau sunt strâns legate de
+          calitatea sa de persoană publică ori de caracterul public al faptelor.
+        </p>
+        <p>
+          În analiza unei publicări contează legătura cu viața publică, actualitatea informațiilor,
+          stadiul documentat al cauzei și necesitatea detaliilor pentru înțelegerea acesteia.{' '}
+          <Link to="/metodologie" className="legal-inline-link">Metodologia</Link>{' '}
+          descrie criteriile de includere și verificare a surselor.
         </p>
       </Section>
 

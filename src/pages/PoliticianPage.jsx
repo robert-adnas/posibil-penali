@@ -12,6 +12,7 @@ import {
 import { nameToSlug } from '../utils/slug';
 import { parsePrejudiciuEur } from '../utils/parsePrejudiciu';
 import { getProfileEvidence } from '../utils/profileEvidence';
+import { getProfileDescription } from '../utils/profileDescription';
 
 const BASE_URL = 'https://politicieni-corupti.ro';
 const fullDateFormatter = new Intl.DateTimeFormat('ro-RO', {
@@ -74,7 +75,7 @@ function buildJsonLd(politician, slug) {
     name: politician.name,
     jobTitle: politician.position || undefined,
     memberOf: politician.party ? { '@type': 'Organization', name: politician.party } : undefined,
-    description: politician.details || politician.crime || undefined,
+    description: getProfileDescription(politician),
     url: pageUrl,
   };
 
@@ -526,9 +527,7 @@ export function PoliticianPage() {
     : 'Politician negăsit | Politicieni Corupți';
 
   const description = politician
-    ? `${politician.name}, ${politician.party}, ${politician.position || ''}. ${politician.crime || ''}. Status: ${
-        STATUS_LABELS[politician.status] || politician.status
-      }.`
+    ? getProfileDescription(politician)
     : 'Pagina acestui politician nu a fost găsită.';
 
   const pageUrl = politician ? `${BASE_URL}/politician/${slug}` : BASE_URL;
