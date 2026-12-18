@@ -90,7 +90,7 @@ export function Confidentialitate() {
 
       <Section title="Operatorul de date">
         <p>
-          Operatorul de date cu caracter personal al proiectului este administratorul acestuia,
+          Operatorul de date cu caracter personal al proiectului este <strong>Robert Sanda</strong>,
           contactabil la{' '}
           <a href={`mailto:${CONTACT_EMAIL}`} className="legal-inline-link">{CONTACT_EMAIL}</a>.
         </p>
