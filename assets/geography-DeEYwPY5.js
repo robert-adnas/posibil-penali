@@ -1,0 +1,1 @@
+import{m as e}from"./useData-DKQBgAFo.js";function t(...e){for(let t of e)if(typeof t==`string`&&t.trim())return t.trim();return null}function n(e){return t(e?.geography?.county,e?.county)}function r(t){let r=n(t);return r?e(r):null}function i(t,n){let i=n?e(n):null;return!!(i&&r(t)===i)}export{r as n,i as r,n as t};
