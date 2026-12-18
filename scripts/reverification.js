@@ -7,16 +7,14 @@ import {
   readFileSync,
   writeFileSync,
 } from 'node:fs';
-import { dirname, join } from 'node:path';
+import { join } from 'node:path';
 import process from 'node:process';
 import { fileURLToPath } from 'node:url';
 import { buildDataset } from '../data/buildDataset.js';
 import { isPoliticalActor } from '../src/utils/politicalScope.js';
+import { editorialDirectory, loadEditorialData } from './editorial-data.js';
 
-const SCRIPT_DIR = dirname(fileURLToPath(import.meta.url));
-const ROOT_DIR = join(SCRIPT_DIR, '..');
-const DATA_PATH = join(ROOT_DIR, 'data', 'politicians.json');
-const REVIEW_DIR = join(ROOT_DIR, 'data', 'reverification');
+const REVIEW_DIR = join(fileURLToPath(editorialDirectory), 'reverification');
 const MANIFEST_PATH = join(REVIEW_DIR, 'manifest.json');
 const REVIEWS_PATH = join(REVIEW_DIR, 'reviews.json');
 const PUBLICATION_PATH = join(REVIEW_DIR, 'publication.json');
@@ -51,8 +49,13 @@ function writeJson(path, value) {
   writeFileSync(path, `${JSON.stringify(value, null, 2)}\n`, 'utf8');
 }
 
+let editorialInputs;
+
 function loadPoliticians() {
-  return buildDataset(readJson(DATA_PATH), { includeUnpublished: true }).politicians;
+  return buildDataset(editorialInputs.rawData, {
+    editorial: editorialInputs.editorial,
+    includeUnpublished: true,
+  }).politicians;
 }
 
 function loadPublicationReview() {
@@ -92,8 +95,10 @@ function profileHash(profile) {
   // Party labels and their context are derived at dataset-build time for UI/filter
   // compatibility. They are not reviewed editorial facts, so their introduction or
   // formatting changes must not invalidate an otherwise unchanged review snapshot.
-  const { party_label, party_context, ...reviewedProfile } = profile;
-  if (party_label) reviewedProfile.party = party_label;
+  const reviewedProfile = { ...profile };
+  delete reviewedProfile.party_label;
+  delete reviewedProfile.party_context;
+  if (profile.party_label) reviewedProfile.party = profile.party_label;
   return createHash('sha256')
     .update(JSON.stringify(stableValue(reviewedProfile)))
     .digest('hex');
@@ -651,6 +656,7 @@ function printHelp() {
 
 try {
   const { command, options } = parseArguments(process.argv.slice(2));
+  if (command !== 'help' && command !== '--help') editorialInputs = await loadEditorialData();
   if (command === 'init') initRegistry();
   else if (command === 'status') statusRegistry();
   else if (command === 'next') nextProfile(options);

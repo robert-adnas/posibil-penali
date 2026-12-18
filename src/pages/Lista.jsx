@@ -3,7 +3,6 @@ import { flushSync } from 'react-dom';
 import { Link, useSearchParams, useNavigate } from 'react-router-dom';
 import { useSEO } from '../hooks/useSEO';
 import { useData } from '../hooks/useData';
-import { useAnalytics } from '../hooks/useAnalytics';
 import { nameToSlug } from '../utils/slug';
 import { POSITION_LABELS, STATUS_LABELS, formatYears } from '../utils/constants';
 import { ThemeToggle } from '../components/ThemeToggle';
@@ -87,7 +86,6 @@ export function ListaPage() {
     scope,
   }), [scope]);
   const { scopeData, scopeTotals } = useData({ filters });
-  const { track } = useAnalytics();
   const navigate = useNavigate();
   const [vtSlug, setVtSlug] = useState(null);
   const searchRef = useRef(null);
@@ -198,14 +196,6 @@ export function ListaPage() {
       return left.name.localeCompare(right.name, 'ro');
     });
   }, [activeStatus, queryFiltered, sortBy]);
-
-  useEffect(() => {
-    const trimmedQuery = query.trim();
-    if (trimmedQuery.length < 3) return undefined;
-
-    const timer = setTimeout(() => track('Search', { query: trimmedQuery }), 1000);
-    return () => clearTimeout(timer);
-  }, [query, track]);
 
   useEffect(() => {
     function handleKey(event) {
@@ -447,6 +437,7 @@ export function ListaPage() {
             <Link to="/glosar" className="app-footer-nav-link">Glosar juridic</Link>
             <Link to="/metodologie" className="app-footer-nav-link">Metodologie</Link>
             <Link to="/contact" className="app-footer-nav-link">Contact & Corecții</Link>
+            <Link to="/confidentialitate" className="app-footer-nav-link">Confidențialitate</Link>
           </nav>
         </div>
       </footer>

@@ -1,7 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import rawData from '../../data/politicians.json' with { type: 'json' };
-import { buildDataset } from '../../data/buildDataset.js';
+import { changeLog, politicians } from '../../data/public-dataset.js';
 import { isPoliticalActor } from './politicalScope.js';
 import { nameToSlug } from './slug.js';
 import { getPartyColor, getPartyToken } from './partyColors.js';
@@ -36,26 +35,23 @@ test('unifies spelling aliases and colors while keeping historical parties and a
   });
 });
 
-test('published and held records retain their complete label and one grouping per person', () => {
-  for (const includeUnpublished of [false, true]) {
-    const { politicians, changeLog } = buildDataset(rawData, { includeUnpublished });
-    assert.equal(new Set(politicians.map(({ name }) => name)).size, politicians.length);
-    const counts = new Map();
-    for (const person of politicians) {
-      assert.equal(person.party, getPartyName(person.party_label));
-      assert.ok(!person.party.includes('('), `Unsplit affiliation: ${person.party}`);
-      if (person.party_label.includes('(')) assert.ok(person.party_context);
-      counts.set(person.party, (counts.get(person.party) || 0) + 1);
-      assert.equal(resolvePartySlug(nameToSlug(person.party_label), politicians), person.party);
-    }
-    assert.equal([...counts.values()].reduce((a, b) => a + b, 0), politicians.length);
-    assert.ok(changeLog.every(({ politician }) => politicians.includes(politician)));
-    assert.ok(politicians.some((p) => isPoliticalActor(p) && p.party_context));
+test('published records retain their complete label and one grouping per person', () => {
+  const names = new Set(politicians.map(({ name }) => name));
+  assert.equal(names.size, politicians.length);
+  const counts = new Map();
+  for (const person of politicians) {
+    assert.equal(person.party, getPartyName(person.party_label));
+    assert.ok(!person.party.includes('('), `Unsplit affiliation: ${person.party}`);
+    if (person.party_label.includes('(')) assert.ok(person.party_context);
+    counts.set(person.party, (counts.get(person.party) || 0) + 1);
+    assert.equal(resolvePartySlug(nameToSlug(person.party_label), politicians), person.party);
   }
+  assert.equal([...counts.values()].reduce((a, b) => a + b, 0), politicians.length);
+  assert.ok(changeLog.every(({ politician }) => names.has(politician.name)));
+  assert.ok(politicians.some((p) => isPoliticalActor(p) && p.party_context));
 });
 
 test('legacy party routes resolve to the complete canonical party group', () => {
-  const { politicians } = buildDataset(rawData);
   assert.equal(resolvePartySlug('pnl-in-2024-anterior-psd', politicians), 'PNL');
   assert.equal(resolvePartySlug('sos-romania', politicians), 'S.O.S. România');
   assert.equal(resolvePartySlug('pro-romania', politicians), 'Pro România');

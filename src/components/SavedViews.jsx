@@ -73,7 +73,7 @@ export function SavedViews({
     event.preventDefault();
     const name = draftName.trim() || defaultName;
 
-    saveView({
+    const saved = saveView({
       name,
       pathname: currentPathname,
       search: normalizedSearch,
@@ -81,7 +81,11 @@ export function SavedViews({
 
     setDraftName(defaultName);
     setIsSaving(false);
-    setFeedback('Filtru salvat');
+    setFeedback(saved ? 'Filtru salvat' : 'Filtru disponibil doar cât timp rămâi pe această pagină');
+  }
+
+  function handleRemove(id) {
+    if (!removeView(id)) setFeedback('Browserul nu a putut actualiza filtrele salvate');
   }
 
   return (
@@ -144,7 +148,7 @@ export function SavedViews({
                   <button
                     type="button"
                     className="saved-view-chip-remove"
-                    onClick={() => removeView(view.id)}
+                    onClick={() => handleRemove(view.id)}
                     aria-label={`Șterge filtrul salvat ${view.name}`}
                   >
                     <svg

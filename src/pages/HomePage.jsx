@@ -1,4 +1,4 @@
-import { useState, useEffect, useCallback, useMemo } from 'react';
+import { useState, useCallback, useMemo } from 'react';
 import { Link, useNavigate, useSearchParams } from 'react-router-dom';
 import { HemicycleChart } from '../components/HemicycleChart';
 import { RomaniaCountyMap } from '../components/RomaniaCountyMap';
@@ -11,10 +11,10 @@ import { StatusLegend } from '../components/StatusLegend';
 import { ChangeLogList } from '../components/ChangeLogList';
 import { FooterSupportLink } from '../components/FooterSupportLink';
 import { ThemeToggle } from '../components/ThemeToggle';
-import { useAnalytics } from '../hooks/useAnalytics';
 import { useData } from '../hooks/useData';
 import { useSEO } from '../hooks/useSEO';
 import { downloadJSON, downloadCSV } from '../utils/download';
+import { readLocalPreference, writeLocalPreference } from '../utils/localPreferences';
 import { formatUpdateDate } from '../utils/recentUpdates';
 import {
   applyFiltersToSearchParams,
@@ -47,19 +47,18 @@ export function HomePage() {
   const [selectedPolitician, setSelectedPolitician] = useState(null);
   const [homeQuery, setHomeQuery] = useState('');
   const [primaryView, setPrimaryView] = useState(
-    () => localStorage.getItem('home-primary-view') || 'hemicycle'
+    () => readLocalPreference('home-primary-view') === 'map' ? 'map' : 'hemicycle'
   );
   const [disclaimerDismissed, setDisclaimerDismissed] = useState(
-    () => localStorage.getItem('disclaimer-dismissed') === '1'
+    () => readLocalPreference('disclaimer-dismissed') === '1'
   );
 
   const dismissDisclaimer = useCallback(() => {
     setDisclaimerDismissed(true);
-    localStorage.setItem('disclaimer-dismissed', '1');
+    writeLocalPreference('disclaimer-dismissed', '1');
   }, []);
 
   const navigate = useNavigate();
-  const { track } = useAnalytics();
 
   useSEO();
 
@@ -73,14 +72,9 @@ export function HomePage() {
     ? `Toată arhiva (${scopeTotals[DATA_SCOPE.ALL]})`
     : `Toți politicienii (${scopeTotals[DATA_SCOPE.POLITICAL]})`;
 
-  useEffect(() => {
-    localStorage.setItem('home-primary-view', primaryView);
-  }, [primaryView]);
-
   function handleHomeSearch(event) {
     event.preventDefault();
     const query = homeQuery.trim();
-    if (query) track('Homepage Search', { query });
 
     const next = new URLSearchParams();
     if (query) next.set('q', query);
@@ -93,7 +87,7 @@ export function HomePage() {
   function handlePrimaryViewChange(nextView) {
     if (nextView === primaryView) return;
     setPrimaryView(nextView);
-    track('Homepage Primary View Changed', { view: nextView });
+    writeLocalPreference('home-primary-view', nextView);
   }
 
   const clearFieldFilters = useCallback(() => {
@@ -165,7 +159,8 @@ export function HomePage() {
               <button
                 className="app-disclaimer-close"
                 onClick={dismissDisclaimer}
-                aria-label="Închide notificarea"
+                aria-label="Ascunde notificarea în acest browser"
+                title="Ascunde notificarea în acest browser"
               >
                 <svg width="12" height="12" viewBox="0 0 14 14" fill="none" stroke="currentColor" strokeWidth="1.5">
                   <path d="M3 3l8 8M11 3l-8 8" strokeLinecap="round" />
@@ -255,10 +250,11 @@ export function HomePage() {
                       </h2>
                     </div>
 
-                    <div className="visualization-toggle" aria-label="Tip de vizualizare">
+                    <div className="visualization-toggle" role="group" aria-label="Tip de vizualizare salvat în acest browser">
                       <button
                         type="button"
                         aria-pressed={primaryView === 'hemicycle'}
+                        title="Arată hemiciclul și salvează alegerea în acest browser"
                         className={`visualization-toggle-btn${
                           primaryView === 'hemicycle' ? ' visualization-toggle-btn--active' : ''
                         }`}
@@ -269,6 +265,7 @@ export function HomePage() {
                       <button
                         type="button"
                         aria-pressed={primaryView === 'map'}
+                        title="Arată harta și salvează alegerea în acest browser"
                         className={`visualization-toggle-btn${
                           primaryView === 'map' ? ' visualization-toggle-btn--active' : ''
                         }`}

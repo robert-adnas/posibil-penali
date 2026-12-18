@@ -7,86 +7,67 @@ const CONTACT_EMAIL = 'politicienicoruptiro@gmail.com';
 export function Confidentialitate() {
   useSEO({
     title: 'Politică de Confidențialitate | Politicieni Corupți',
-    description: 'Politica de confidențialitate a proiectului: nu colectăm date personale, nu folosim cookie-uri. Analiză de trafic anonimă prin GoatCounter.',
+    description: 'Cum folosește proiectul stocarea locală, ce date prelucrează la contact și cum puteți cere o corecție sau exercita un drept GDPR.',
   });
   return (
     <PageLayout title="Politică de Confidențialitate" kicker="GDPR & date personale">
       <p className="page-intro-note">
-        Ultima actualizare: martie 2026
+        Actualizată în decembrie 2026
       </p>
 
-      <Section title="Date colectate despre vizitatori">
+      <Section title="Cookie-uri și preferințe">
         <p>
-          <strong>Acest site nu colectează date personale ale vizitatorilor.</strong> Nu există
-          formulare de înregistrare, conturi de utilizator, sisteme de autentificare sau profilare.
-          Nu stocăm adrese IP, date despre dispozitiv sau comportament de navigare pe propriile
-          servere.
+          Puteți consulta arhiva fără cont. Aplicația nu setează cookie-uri și nu folosește servicii
+          de analiză a traficului. Fonturile sunt încărcate de pe același domeniu ca site-ul.
+        </p>
+        <p>
+          Când schimbați tema sau modul de afișare, închideți nota informativă sau salvați o căutare,
+          browserul reține alegerea prin <strong>localStorage</strong>. Aceste preferințe rămân pe
+          dispozitiv. Puteți elimina căutările salvate din listă și reseta toate preferințele prin
+          ștergerea datelor site-ului din setările browserului.
         </p>
       </Section>
 
-      <Section title="Cookie-uri și stocare locală">
+      <Section title="Găzduire prin GitHub Pages">
         <p>
-          <strong>Acest site nu folosește cookie-uri</strong> de niciun fel — nici funcționale,
-          nici de sesiune, nici de tracking, nici de marketing. Nu există banner de consimțământ
-          pentru cookie-uri deoarece nu există cookie-uri de gestionat.
+          GitHub Pages găzduiește site-ul. La accesarea unei pagini, GitHub înregistrează și păstrează
+          adresa IP a vizitatorului în scop de securitate. Datele tehnice de găzduire sunt gestionate
+          de GitHub. Furnizorul descrie păstrarea datelor și transferurile internaționale în propria
+          politică de confidențialitate.
         </p>
         <p>
-          Site-ul folosește <strong>localStorage</strong> (stocare locală în browser) exclusiv
-          pentru preferințe funcționale (tema vizuală aleasă de utilizator). Nu sunt stocate
-          date personale, iar aceste preferințe rămân doar pe dispozitivul dvs.
-        </p>
-      </Section>
-
-      <Section title="Servicii de analiză (analytics)">
-        <p>
-          Folosim <strong>GoatCounter</strong> — un serviciu de analiză a traficului orientat spre
-          confidențialitate. GoatCounter <strong>nu folosește cookie-uri</strong>, nu urmărește
-          vizitatorii între sesiuni sau site-uri și nu colectează date personale identificabile
-          (fără adrese IP complete, fără fingerprinting de dispozitiv).
+          Termenii căutării pot apărea în adresa paginii. Dacă deschideți, reîncărcați sau distribuiți
+          un astfel de link, adresa poate include termenii căutați.
         </p>
         <p>
-          Datele colectate sunt exclusiv agregate și anonime: număr de vizite per pagină, țară
-          de origine (la nivel de țară, nu mai precis), tipul browserului și sistemul de operare
-          — suficient pentru a înțelege cum este folosit site-ul, fără a compromite
-          confidențialitatea vizitatorilor.
-        </p>
-        <p>
-          GoatCounter este un proiect open-source. Detalii complete despre politica lor de
-          confidențialitate:{' '}
           <a
-            href="https://www.goatcounter.com/help/privacy"
+            href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
             target="_blank"
             rel="noopener noreferrer"
             className="legal-inline-link"
           >
-            goatcounter.com/help/privacy
-          </a>.
+            Politica de confidențialitate GitHub
+          </a>
         </p>
       </Section>
 
-      <Section title="Găzduire — GitHub Pages">
+      <Section title="Mesaje trimise proiectului">
         <p>
-          Site-ul este găzduit pe <strong>GitHub Pages</strong>, un serviciu al GitHub, Inc.
-          (filială Microsoft, SUA). Accesarea oricărui site găzduit pe GitHub Pages poate genera,
-          la nivelul infrastructurii GitHub, loguri tehnice care pot include adrese IP ale
-          vizitatorilor, în conformitate cu politica de confidențialitate a GitHub.
+          Pagina de contact pregătește mesajul în aplicația dvs. de e-mail. Când îl trimiteți,
+          administratorul primește adresa expeditorului și informațiile incluse în mesaj. Le folosește
+          pentru a răspunde, a verifica sesizările și a soluționa cererile de corectare sau eliminare.
         </p>
         <p>
-          Aceste loguri sunt gestionate exclusiv de GitHub și nu sunt accesibile autorului
-          acestui site.
+          Mesajele sunt prelucrate în interesul legitim al administrării proiectului și, pentru
+          cererile privind drepturile GDPR, în măsura necesară îndeplinirii obligațiilor legale.
+          Corespondența se păstrează cât este necesar pentru a soluționa cererea și a documenta
+          răspunsul sau o eventuală contestație.
         </p>
         <p>
-          Găzduirea pe GitHub Pages poate implica transferul de date tehnice (adrese IP) către
-          servere situate în SUA. Acest transfer se realizează în baza Acordului de prelucrare
-          a datelor al Microsoft/GitHub și a Clauzelor Contractuale Standard ale UE (SCC),
-          conform prevederilor Capitolului V din GDPR. Pentru detalii:{' '}
-          <a
-            href="https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="legal-inline-link"
-          >
-            GitHub Privacy Statement
+          Căsuța de contact folosește Gmail. Citiți detalii despre prelucrarea și transferurile de
+          date în{' '}
+          <a href="https://policies.google.com/privacy?hl=ro" target="_blank" rel="noopener noreferrer" className="legal-inline-link">
+            politica de confidențialitate Google
           </a>.
         </p>
       </Section>
@@ -109,13 +90,9 @@ export function Confidentialitate() {
 
       <Section title="Operatorul de date">
         <p>
-          Operatorul de date cu caracter personal, în sensul Art. 4 pct. 7 din GDPR, este
-          autorul acestui proiect — persoană fizică, contactabilă la{' '}
+          Operatorul de date cu caracter personal al proiectului este administratorul acestuia,
+          contactabil la{' '}
           <a href={`mailto:${CONTACT_EMAIL}`} className="legal-inline-link">{CONTACT_EMAIL}</a>.
-        </p>
-        <p>
-          Proiectul nu are desemnat un responsabil cu protecția datelor (DPO), dat fiind
-          caracterul individual și necomercial al activității.
         </p>
       </Section>
 
@@ -130,8 +107,8 @@ export function Confidentialitate() {
 
       <Section title="Drepturile dvs. (GDPR)">
         <p>
-          Dacă datele dvs. personale apar în această bază de date, aveți, în temeiul GDPR,
-          următoarele drepturi:
+          Dacă proiectul prelucrează datele dvs. personale, puteți exercita, după caz, drepturile
+          de mai jos.
         </p>
         <ul>
           <li><strong>Dreptul de acces (Art. 15)</strong> — să solicitați o confirmare că datele dvs. sunt prelucrate și o copie a acestora</li>
@@ -142,8 +119,8 @@ export function Confidentialitate() {
         </ul>
         <p>
           Exercitați aceste drepturi prin{' '}
-          <Link to="/contact" className="legal-inline-link">pagina de Contact</Link>. Cererile
-          vor primi răspuns în termen de <strong>30 de zile calendaristice</strong>.
+          <Link to="/contact" className="legal-inline-link">pagina de Contact</Link>. Termenul
+          obișnuit de răspuns pentru cererile GDPR este de <strong>o lună</strong> de la primire.
         </p>
         <p>
           Dacă considerați că drepturile dvs. nu au fost respectate, aveți dreptul să depuneți

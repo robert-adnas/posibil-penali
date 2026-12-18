@@ -5,9 +5,10 @@ import { readFileSync } from 'fs';
 import { fileURLToPath, pathToFileURL } from 'url';
 import { dirname, join } from 'path';
 import { buildDataset } from '../data/buildDataset.js';
+import { loadEditorialData } from './editorial-data.js';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
-const dataPath = join(__dirname, '..', 'data', 'politicians.json');
+const publicDataPath = join(__dirname, '..', 'data', 'public-dataset.json');
 const geographyModulePath = pathToFileURL(join(__dirname, '..', 'src', 'utils', 'geography.js')).href;
 const { GEOGRAPHY_BASES, getCounty } = await import(geographyModulePath);
 
@@ -75,8 +76,13 @@ function warn(message) {
 }
 
 try {
-  const raw = readFileSync(dataPath, 'utf-8');
-  const data = buildDataset(JSON.parse(raw), { includeUnpublished: true });
+  let data;
+  if (process.argv.includes('--editorial')) {
+    const { rawData, editorial } = await loadEditorialData();
+    data = buildDataset(rawData, { editorial, includeUnpublished: true });
+  } else {
+    data = JSON.parse(readFileSync(publicDataPath, 'utf8'));
+  }
   const politicians = data.politicians;
 
   console.log(`\nValidating ${politicians.length} entries...\n`);

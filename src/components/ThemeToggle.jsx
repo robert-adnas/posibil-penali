@@ -1,4 +1,5 @@
-import { useState, useEffect } from 'react';
+import { useState } from 'react';
+import { writeLocalPreference } from '../utils/localPreferences';
 
 function getTheme() {
   return document.documentElement.getAttribute('data-theme') || 'light';
@@ -6,21 +7,23 @@ function getTheme() {
 
 export function ThemeToggle() {
   const [theme, setTheme] = useState(getTheme);
-
-  useEffect(() => {
-    document.documentElement.setAttribute('data-theme', theme);
-    localStorage.setItem('theme', theme);
-  }, [theme]);
-
-  const toggle = () => setTheme((t) => (t === 'dark' ? 'light' : 'dark'));
   const isDark = theme === 'dark';
+  const toggleLabel = isDark ? 'Activează modul luminos' : 'Activează modul întunecat';
+
+  function toggle() {
+    const nextTheme = isDark ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', nextTheme);
+    setTheme(nextTheme);
+    writeLocalPreference('theme', nextTheme);
+  }
 
   return (
     <button
       className="theme-toggle"
       onClick={toggle}
-      aria-label={isDark ? 'Activează modul luminos' : 'Activează modul întunecat'}
-      title={isDark ? 'Mod luminos' : 'Mod întunecat'}
+      aria-label={toggleLabel}
+      aria-description="Tema aleasă se salvează în acest browser."
+      title={`${toggleLabel} și salvează tema în acest browser`}
     >
       {isDark ? (
         <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5">

@@ -30,9 +30,11 @@ Lista nu este exhaustivă. Verificați întotdeauna sursele originale.
 
 ## Contribuții
 
-Dacă observați o eroare sau doriți să adăugați un caz, deschideți un [Issue](https://github.com/robert-adnas/posibil-penali/issues) sau trimiteți un Pull Request.
+Dacă observați o eroare sau doriți să propuneți un caz nou, folosiți [pagina de contact](https://politicieni-corupti.ro/contact). Pentru probleme de cod puteți deschide un [Issue](https://github.com/robert-adnas/posibil-penali/issues) sau un Pull Request.
 
 ## Reverificare editorială
 
 Reverificarea integrală a profilurilor este urmărită separat de câmpul istoric `verified_at`.
 Protocolul, comenzile și regulile de audit sunt documentate în [REVERIFICATION.md](./REVERIFICATION.md).
+Site-ul se poate construi din acest repo cu `npm ci` și `npm run build`, folosind setul public din
+`data/public-dataset.json`.

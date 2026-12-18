@@ -52,8 +52,11 @@
     <script>
       // Apply saved theme or system preference before first paint
       (function () {
-        var t = localStorage.getItem('theme');
-        if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        var t;
+        try { t = localStorage.getItem('theme'); } catch { /* Storage is unavailable. */ }
+        if (t !== 'dark' && t !== 'light') {
+          t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
         document.documentElement.setAttribute('data-theme', t);
       })();
     </script>
@@ -191,20 +194,7 @@
       }
     </style>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300;1,9..40,400&display=swap"
-      rel="stylesheet"
-      media="print"
-      onload="this.media='all'"
-    />
-    <noscript>
-      <link
-        href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300;1,9..40,400&display=swap"
-        rel="stylesheet"
-      />
-    </noscript>
+    <link rel="stylesheet" href="/fonts/fonts.css" />
 
     <title>Politicieni Corupți | Arhivă independentă despre corupție și integritate</title>
 
@@ -260,7 +250,6 @@
   </head>
   <body>
     <div id="root"></div>
-    <script data-goatcounter="https://pcro.goatcounter.com/count" async src="/count.js"></script>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

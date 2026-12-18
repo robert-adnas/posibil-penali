@@ -1,12 +1,3 @@
-import {
-  excludedPoliticianNames,
-  metadataOverrides,
-  politicianAdditions,
-  politicianOverrides,
-  countyOverrides,
-} from './politicianEnhancements.js';
-import { manualChangeEntries } from './changeLog.js';
-import publicationReview from './reverification/publication.json' with { type: 'json' };
 import { normalizeGeography } from '../src/utils/geography.js';
 import { normalizePartyAffiliation } from '../src/utils/parties.js';
 
@@ -138,7 +129,7 @@ function mergePolitician(basePolitician, override = {}) {
   return merged;
 }
 
-function applyGeography(politician) {
+function applyGeography(politician, countyOverrides) {
   const geography = normalizeGeography(politician, countyOverrides[politician.name]);
   if (!geography) return politician;
 
@@ -151,7 +142,7 @@ function applyGeography(politician) {
   };
 }
 
-function buildChangeLog(baseData, politicians) {
+function buildChangeLog(baseData, politicians, manualChangeEntries) {
   const baseByName = new Map(baseData.politicians.map((politician) => [politician.name, politician]));
 
   const derivedEntries = politicians.flatMap((politician) => {
@@ -214,11 +205,21 @@ function getLatestArchiveDate(dates) {
   return latest || undefined;
 }
 
-export function buildDataset(baseData, options = {}) {
+export function buildDataset(baseData, { editorial, includeUnpublished = false }) {
+  const {
+    excludedPoliticianNames,
+    metadataOverrides,
+    politicianAdditions,
+    politicianOverrides,
+    countyOverrides,
+    manualChangeEntries,
+    publicationReview,
+  } = editorial;
+  const isOnHold = (name) => Object.hasOwn(publicationReview.holds, name);
   const basePoliticians = baseData.politicians
     .filter((politician) => !excludedPoliticianNames.has(politician.name))
     .map((politician) => mergePolitician(politician, politicianOverrides[politician.name] || {}))
-    .map(applyGeography)
+    .map((politician) => applyGeography(politician, countyOverrides))
     .map(normalizePartyAffiliation);
 
   const existingNames = new Set(basePoliticians.map((politician) => politician.name));
@@ -228,19 +229,19 @@ export function buildDataset(baseData, options = {}) {
         !existingNames.has(politician.name) && !excludedPoliticianNames.has(politician.name)
     )
     .map((politician) => mergePolitician(politician, politicianOverrides[politician.name] || {}))
-    .map(applyGeography)
+    .map((politician) => applyGeography(politician, countyOverrides))
     .map(normalizePartyAffiliation);
 
   const allPoliticians = [...basePoliticians, ...additions];
-  const publicPoliticians = allPoliticians.filter((politician) => !publicationReview.holds[politician.name]);
-  const politicians = options.includeUnpublished ? allPoliticians : publicPoliticians;
-  const changeLog = buildChangeLog(baseData, politicians);
+  const publicPoliticians = allPoliticians.filter((politician) => !isOnHold(politician.name));
+  const politicians = includeUnpublished ? allPoliticians : publicPoliticians;
+  const changeLog = buildChangeLog(baseData, politicians, manualChangeEntries);
   const lastUpdated = getLatestArchiveDate([
     baseData.metadata?.last_updated,
     metadataOverrides.last_updated,
     ...publicPoliticians.map((politician) => politician.verified_at),
     ...changeLog
-      .filter((entry) => !publicationReview.holds[entry.politician.name])
+      .filter((entry) => !isOnHold(entry.politician.name))
       .map((entry) => entry.date),
   ]);
 

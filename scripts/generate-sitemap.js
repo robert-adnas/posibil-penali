@@ -1,14 +1,12 @@
-import { readFileSync, writeFileSync } from 'fs';
+import { writeFileSync } from 'fs';
 import { fileURLToPath, pathToFileURL } from 'url';
 import { dirname, join } from 'path';
+import { politicians, metadata } from '../data/public-dataset.js';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const root = join(__dirname, '..');
 
-const rawData = JSON.parse(readFileSync(join(root, 'data/politicians.json'), 'utf8'));
-const { buildDataset } = await import(pathToFileURL(join(root, 'data/buildDataset.js')).href);
 const { getCounty } = await import(pathToFileURL(join(root, 'src/utils/geography.js')).href);
-const { politicians, metadata } = buildDataset(rawData);
 
 function nameToSlug(name) {
   return name

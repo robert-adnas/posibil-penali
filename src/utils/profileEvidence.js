@@ -1,10 +1,7 @@
-import { evidenceReviewDate, profileEvidence } from '../../data/profileEvidence.js';
-import { additionalProfileEvidence } from '../../data/profileEvidenceManual.js';
-import { multipleProfileEvidence } from '../../data/profileEvidenceMultiple.js';
-import evidenceIndex from '../../data/profileEvidenceIndex.json' with { type: 'json' };
+import { profileEvidence } from '../../data/public-dataset.js';
 
 const emptyEvidence = { chronologies: [], currentStatusSource: null, statusVerifiedAt: null };
-const curatedEvidence = { ...profileEvidence, ...additionalProfileEvidence, ...multipleProfileEvidence };
+const { evidenceReviewDate, curatedEvidence, evidenceIndex } = profileEvidence;
 const eventLabels = {
   convicted: 'Condamnare definitivă',
   acquitted: 'Achitare definitivă',

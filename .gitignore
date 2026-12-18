@@ -12,6 +12,10 @@ dist
 dist-ssr
 *.local
 
+# Private editorial inputs and local research
+/data/editorial/
+/tmp/
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json

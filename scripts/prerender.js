@@ -10,18 +10,16 @@
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'fs';
 import { fileURLToPath, pathToFileURL } from 'url';
 import { dirname, join } from 'path';
+import { politicians, metadata, changeLog } from '../data/public-dataset.js';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const root = join(__dirname, '..');
 const distDir = join(root, 'dist');
 const publicDir = join(root, 'public');
 
-const rawData = JSON.parse(readFileSync(join(root, 'data/politicians.json'), 'utf8'));
-const { buildDataset } = await import(pathToFileURL(join(root, 'data/buildDataset.js')).href);
 const { getCounty } = await import(pathToFileURL(join(root, 'src/utils/geography.js')).href);
 const { getPartySlugAliases } = await import(pathToFileURL(join(root, 'src/utils/parties.js')).href);
 const { formatUpdateDate } = await import(pathToFileURL(join(root, 'src/utils/recentUpdates.js')).href);
-const { politicians, metadata, changeLog } = buildDataset(rawData);
 const template = readFileSync(join(distDir, 'index.html'), 'utf8');
 
 const BASE_URL = 'https://politicieni-corupti.ro';

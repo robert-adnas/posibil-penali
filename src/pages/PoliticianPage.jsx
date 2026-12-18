@@ -2,7 +2,6 @@ import { useEffect, useMemo, useState } from 'react';
 import { useParams, Link, useLocation } from 'react-router-dom';
 import { useSEO } from '../hooks/useSEO';
 import { useData } from '../hooks/useData';
-import { useAnalytics } from '../hooks/useAnalytics';
 import { getPartyToken } from '../utils/partyColors';
 import { POSITION_LABELS, STATUS_LABELS, formatYears } from '../utils/constants';
 import { ThemeToggle } from '../components/ThemeToggle';
@@ -494,7 +493,6 @@ export function PoliticianPage() {
   const { slug } = useParams();
   const location = useLocation();
   const { findBySlug, allData } = useData();
-  const { track } = useAnalytics();
   const politician = findBySlug(slug);
 
   const backHref = location.state?.from || '/lista';
@@ -537,16 +535,6 @@ export function PoliticianPage() {
   const ogImage = `${BASE_URL}/og-image.png`;
 
   useSEO({ title, description, url: pageUrl, image: ogImage });
-
-  useEffect(() => {
-    if (politician) {
-      track('Politician View', {
-        name: politician.name,
-        status: politician.status,
-        party: politician.party,
-      });
-    }
-  }, [slug]); // eslint-disable-line react-hooks/exhaustive-deps
 
   useEffect(() => {
     if (!politician) return;

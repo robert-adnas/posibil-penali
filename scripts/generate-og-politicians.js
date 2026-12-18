@@ -1,15 +1,12 @@
 import puppeteer from 'puppeteer';
 import process from 'node:process';
-import { readFileSync, mkdirSync } from 'fs';
-import { fileURLToPath, pathToFileURL } from 'url';
+import { mkdirSync } from 'fs';
+import { fileURLToPath } from 'url';
 import { dirname, join } from 'path';
+import { politicians } from '../data/public-dataset.js';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const root = join(__dirname, '..');
-
-const rawData = JSON.parse(readFileSync(join(root, 'data/politicians.json'), 'utf8'));
-const { buildDataset } = await import(pathToFileURL(join(root, 'data/buildDataset.js')).href);
-const { politicians } = buildDataset(rawData);
 
 function nameToSlug(name) {
   return name

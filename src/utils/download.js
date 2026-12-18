@@ -1,5 +1,4 @@
-import rawData from '../../data/politicians.json';
-import { buildDataset } from '../../data/buildDataset.js';
+import { metadata, politicians } from '../../data/public-dataset.js';
 import { nameToSlug } from './slug.js';
 
 const BASE_URL = 'https://politicieni-corupti.ro';
@@ -15,7 +14,6 @@ function triggerDownload(content, filename, mimeType) {
 }
 
 export function downloadJSON() {
-  const { politicians, metadata } = buildDataset(rawData);
   const payload = {
     metadata: {
       ...metadata,
@@ -31,7 +29,6 @@ export function downloadJSON() {
 }
 
 export function downloadCSV() {
-  const { politicians } = buildDataset(rawData);
   const columns = ['name', 'party', 'party_context', 'party_label', 'position_type', 'position', 'status', 'crime', 'sentence', 'conviction_year', 'url'];
   const header = columns.join(',');
   const rows = politicians.map((p) => {

@@ -2,7 +2,7 @@
 
 Procesul început la 3 august 2026 tratează fiecare profil ca pe un caz editorial separat. Câmpul
 `verified_at` existent nu este considerat dovada unei reverificări complete. Progresul real este
-înregistrat în `data/reverification/reviews.json`.
+înregistrat în `data/editorial/reverification/reviews.json`, în copia de lucru privată.
 
 ## Regula de bază
 
@@ -39,9 +39,21 @@ npm.cmd run reverify -- apply-safety-holds
 npm.cmd run reverify -- hold --id RV-0001 --reason "motiv editorial"
 ```
 
-Starea publicării este păstrată în `data/reverification/publication.json`. Validarea și auditul intern
-folosesc setul complet prin opțiunea `includeUnpublished`; construcția publică folosește implicit doar
-profilurile fără hold.
+Starea publicării este păstrată în `data/editorial/reverification/publication.json`. Dosarul
+`data/editorial/` conține profilurile brute, corecțiile, sursele de lucru și registrele editoriale.
+Păstrați-l într-o copie privată cu acces restrâns, inclusiv în backup. Git îl ignoră, iar site-ul se
+construiește din `data/public-dataset.json`.
+
+După aplicarea unui hold sau orice altă decizie editorială, regenerați copia publică din spațiul
+privat înainte de a publica site-ul. Comanda filtrează profilurile, istoricul public și dovezile
+atașate înainte de a scrie fișierul. Verificarea confirmă că fișierul public corespunde intrărilor
+editoriale curente. Un build local care are acces la copia editorială verifică automat această
+corespondență înainte să genereze site-ul.
+
+```powershell
+npm.cmd run publish-data
+npm.cmd run publish-data -- --check
+```
 
 ## Ordinea de lucru
 
@@ -77,9 +89,11 @@ La finalul fiecărui lot se rulează:
 
 ```powershell
 npm.cmd run reverify -- check
+npm.cmd run validate -- --editorial
+npm.cmd run publish-data
 npm.cmd run validate
 npm.cmd run audit
-npm.cmd test
+node --test 'src/utils/*.test.js' 'data/*.test.js'
 ```
 
 `npm.cmd run audit` verifică numai profilurile publicate și trebuie să treacă. Pentru inventarul

@@ -1,13 +1,8 @@
 #!/usr/bin/env node
 
 import process from 'node:process';
-import { readFileSync } from 'node:fs';
-import { fileURLToPath } from 'node:url';
-import { dirname, join } from 'node:path';
-import { buildDataset } from '../data/buildDataset.js';
+import { politicians as publishedPoliticians } from '../data/public-dataset.js';
 
-const __dirname = dirname(fileURLToPath(import.meta.url));
-const dataPath = join(__dirname, '..', 'data', 'politicians.json');
 const ACTIVE_STATUSES = new Set(['investigated', 'indicted', 'first_instance']);
 
 function normalizeName(value) {
@@ -60,10 +55,16 @@ function findLikelyDuplicates(politicians) {
   return duplicates;
 }
 
+async function loadEditorialPoliticians() {
+  const { loadEditorialData } = await import('./editorial-data.js');
+  const { buildDataset } = await import('../data/buildDataset.js');
+  const { rawData, editorial } = await loadEditorialData();
+  return buildDataset(rawData, { editorial, includeUnpublished: true }).politicians;
+}
+
 try {
-  const raw = JSON.parse(readFileSync(dataPath, 'utf8'));
   const includeUnpublished = process.argv.includes('--editorial');
-  const politicians = buildDataset(raw, { includeUnpublished }).politicians;
+  const politicians = includeUnpublished ? await loadEditorialPoliticians() : publishedPoliticians;
 
   const noOfficial = politicians.filter((politician) => !hasOfficialSource(politician));
   const singleSource = politicians.filter((politician) => (politician.sources || []).length === 1);

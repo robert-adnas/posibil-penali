@@ -1,6 +1,5 @@
 import { useMemo, useState } from 'react';
-import rawData from '../../data/politicians.json';
-import { buildDataset } from '../../data/buildDataset.js';
+import { changeLog, metadata, politicians as allData } from '../../data/public-dataset.js';
 import { nameToSlug } from '../utils/slug.js';
 import { parsePrejudiciuEur } from '../utils/parsePrejudiciu.js';
 import { createDefaultFilters, normalizeFilters } from '../utils/filterParams.js';
@@ -9,11 +8,6 @@ import {
   isPoliticalActor,
   matchesDataScope,
 } from '../utils/politicalScope.js';
-
-const dataset = buildDataset(rawData);
-const allData = dataset.politicians;
-const metadata = dataset.metadata;
-const changeLog = dataset.changeLog;
 
 function matchesFilters(politician, filters, excludeKey = null) {
   if (excludeKey !== 'scope' && !matchesDataScope(politician, filters.scope)) return false;

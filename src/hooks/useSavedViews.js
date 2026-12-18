@@ -1,4 +1,5 @@
-import { useEffect, useState } from 'react';
+import { useRef, useState } from 'react';
+import { readLocalPreference, writeLocalPreference } from '../utils/localPreferences.js';
 
 function normalizeSearch(search = '') {
   const params = new URLSearchParams(search);
@@ -8,10 +9,8 @@ function normalizeSearch(search = '') {
 }
 
 function readSavedViews(storageKey) {
-  if (typeof window === 'undefined') return [];
-
   try {
-    const raw = window.localStorage.getItem(storageKey);
+    const raw = readLocalPreference(storageKey);
     if (!raw) return [];
 
     const parsed = JSON.parse(raw);
@@ -38,34 +37,32 @@ function createId() {
 
 export function useSavedViews(storageKey) {
   const [views, setViews] = useState(() => readSavedViews(storageKey));
+  const latestViews = useRef(views);
 
-  useEffect(() => {
-    if (typeof window === 'undefined') return;
-    window.localStorage.setItem(storageKey, JSON.stringify(views));
-  }, [storageKey, views]);
+  function updateViews(nextViews) {
+    latestViews.current = nextViews;
+    setViews(nextViews);
+    return writeLocalPreference(storageKey, nextViews.length ? JSON.stringify(nextViews) : null);
+  }
 
   function saveView(view) {
     const normalizedSearch = normalizeSearch(view.search);
 
-    setViews((previous) => {
-      const deduped = previous.filter(
-        (entry) => !(entry.pathname === view.pathname && entry.search === normalizedSearch)
-      );
-
-      const nextView = {
-        id: createId(),
-        name: view.name.trim(),
-        pathname: view.pathname,
-        search: normalizedSearch,
-        createdAt: new Date().toISOString(),
-      };
-
-      return [nextView, ...deduped].slice(0, 12);
-    });
+    const otherViews = latestViews.current.filter(
+      (entry) => !(entry.pathname === view.pathname && entry.search === normalizedSearch)
+    );
+    const nextView = {
+      id: createId(),
+      name: view.name.trim(),
+      pathname: view.pathname,
+      search: normalizedSearch,
+      createdAt: new Date().toISOString(),
+    };
+    return updateViews([nextView, ...otherViews].slice(0, 12));
   }
 
   function removeView(id) {
-    setViews((previous) => previous.filter((entry) => entry.id !== id));
+    return updateViews(latestViews.current.filter((entry) => entry.id !== id));
   }
 
   return {

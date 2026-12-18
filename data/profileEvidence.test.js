@@ -1,14 +1,15 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import rawData from './politicians.json' with { type: 'json' };
-import { buildDataset } from './buildDataset.js';
-import evidenceIndex from './profileEvidenceIndex.json' with { type: 'json' };
+import { politicians, profileEvidence } from './public-dataset.js';
 import { getProfileEvidence } from '../src/utils/profileEvidence.js';
 
-const { politicians } = buildDataset(rawData);
+const { evidenceIndex, curatedEvidence } = profileEvidence;
 const byName = new Map(politicians.map(profile => [profile.name, profile]));
 
 test('the evidence index points only to public profiles and produces ordered, sourced milestones', () => {
+  for (const name of Object.keys(curatedEvidence)) {
+    assert.ok(byName.has(name), name);
+  }
   for (const name of Object.keys(evidenceIndex)) {
     const profile = byName.get(name);
     assert.ok(profile, name);

@@ -1,13 +1,8 @@
 #!/usr/bin/env node
 
 import process from 'node:process';
-import { readFileSync } from 'node:fs';
-import { dirname, join } from 'node:path';
-import { fileURLToPath } from 'node:url';
-import { buildDataset } from '../data/buildDataset.js';
+import { politicians } from '../data/public-dataset.js';
 
-const __dirname = dirname(fileURLToPath(import.meta.url));
-const dataPath = join(__dirname, '..', 'data', 'politicians.json');
 const REQUEST_TIMEOUT_MS = 30000;
 const CONCURRENCY = 6;
 const SOFT_FAILURE_STATUSES = new Set([401, 403, 408, 425, 429, 500, 502, 503, 504, 521, 522, 523, 524, 525]);
@@ -98,8 +93,6 @@ function printResult(result) {
 }
 
 try {
-  const raw = JSON.parse(readFileSync(dataPath, 'utf8'));
-  const politicians = buildDataset(raw).politicians;
   const sources = collectSources(politicians);
 
   console.log(`Checking ${sources.length} unique source URLs for ${politicians.length} politicians...`);

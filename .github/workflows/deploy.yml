@@ -15,6 +15,14 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7
 
+      - name: Check that editorial inputs are absent
+        run: |
+          editorial_files=$(git ls-files -- data/editorial data/reverification tmp data/politicians.json data/politicianEnhancements.js data/changeLog.js data/profileEvidence.js data/profileEvidenceManual.js data/profileEvidenceMultiple.js data/profileEvidenceIndex.json)
+          if [[ -n "$editorial_files" ]]; then
+            echo 'Editorial inputs must stay outside the public Git tree.' >&2
+            exit 1
+          fi
+
       - name: Setup Node.js
         uses: actions/setup-node@v7
         with:
