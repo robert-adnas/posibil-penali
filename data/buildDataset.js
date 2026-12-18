@@ -144,8 +144,13 @@ function applyGeography(politician, countyOverrides) {
 
 function buildChangeLog(baseData, politicians, manualChangeEntries) {
   const baseByName = new Map(baseData.politicians.map((politician) => [politician.name, politician]));
+  const savedChanges = new Map(manualChangeEntries
+    .filter((entry) => entry.replaces_derived)
+    .map((entry) => [entry.politician, entry]));
 
   const derivedEntries = politicians.flatMap((politician) => {
+    const savedChange = savedChanges.get(politician.name);
+    if (savedChange) return [savedChange];
     if (!politician.verified_at) return [];
 
     const before = baseByName.get(politician.name);
@@ -172,7 +177,7 @@ function buildChangeLog(baseData, politicians, manualChangeEntries) {
     return [];
   });
 
-  return [...derivedEntries, ...manualChangeEntries]
+  return [...derivedEntries, ...manualChangeEntries.filter((entry) => !entry.replaces_derived)]
     .map((entry, index) => {
       const politician = politicians.find((candidate) => candidate.name === entry.politician);
       if (!politician) return null;

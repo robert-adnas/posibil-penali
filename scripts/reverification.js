@@ -368,8 +368,18 @@ function completeProfile(options) {
   const reviewsDocument = loadReviews();
   const politicians = loadPoliticians();
   const manifestProfile = findManifestProfile(manifest, options);
-  if (reviewsDocument.reviews.some((review) => review.profile_id === manifestProfile.id)) {
-    throw new Error(`${manifestProfile.id} este deja reverificat; registrul nu suprascrie auditul.`);
+  const previousIndex = reviewsDocument.reviews.findIndex((review) => review.profile_id === manifestProfile.id);
+  const previousReview = reviewsDocument.reviews[previousIndex];
+  const reviewedAt = options.date || today();
+  const parsedDate = new Date(reviewedAt);
+  if (!Number.isFinite(parsedDate.getTime()) || parsedDate.toISOString().slice(0, 10) !== reviewedAt) {
+    throw new Error('Data reverificării trebuie să fie o dată calendaristică în format YYYY-MM-DD.');
+  }
+  if (previousReview && options.supersede !== previousReview.reviewed_at) {
+    throw new Error(`${manifestProfile.id} este deja reverificat. Pentru o reverificare nouă, folosește --supersede ${previousReview.reviewed_at}.`);
+  }
+  if (options.supersede && (!previousReview || reviewedAt <= previousReview.reviewed_at)) {
+    throw new Error('Reverificarea nouă trebuie să aibă o dată ulterioară celei din registru.');
   }
 
   assertChoice(options.decision, VALID_DECISIONS, 'decision');
@@ -389,7 +399,7 @@ function completeProfile(options) {
   const currentProfile = findCurrentProfile(
     politicians,
     manifestProfile,
-    null,
+    previousReview,
     options.current_name
   );
   if (options.decision !== 'removed' && !currentProfile) {
@@ -407,7 +417,7 @@ function completeProfile(options) {
     identity: options.identity,
     legal_status: options.legal_status,
     scope: options.scope,
-    reviewed_at: options.date || today(),
+    reviewed_at: reviewedAt,
     reviewer: options.reviewer,
     evidence: options.evidence,
     note: options.note || null,
@@ -415,7 +425,13 @@ function completeProfile(options) {
   };
 
   reviewsDocument.updated_at = review.reviewed_at;
-  reviewsDocument.reviews.push(review);
+  if (previousReview) {
+    reviewsDocument.superseded_reviews ??= [];
+    reviewsDocument.superseded_reviews.push(previousReview);
+    reviewsDocument.reviews[previousIndex] = review;
+  } else {
+    reviewsDocument.reviews.push(review);
+  }
   writeJson(REVIEWS_PATH, reviewsDocument);
   const publicationReview = loadPublicationReview();
   delete publicationReview.holds[manifestProfile.name];
@@ -650,7 +666,7 @@ function printHelp() {
   npm run reverify -- refresh-snapshots --ids RV-0001,RV-0002
   npm run reverify -- complete --id RV-0001 --decision corrected \\
     --identity confirmed --legal-status confirmed --scope political \\
-    --reviewer "Nume" --evidence https://... [--evidence https://...] --note "..."
+    --reviewer "Nume" --evidence https://... [--evidence https://...] --note "..." [--supersede YYYY-MM-DD]
   npm run reverify -- check`);
 }
 

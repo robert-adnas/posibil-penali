@@ -121,12 +121,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://politicieni-corupti.ro/partid/pusl</loc>
-    <lastmod>2026-12-18</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://politicieni-corupti.ro/partid/pmp</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
@@ -134,6 +128,12 @@
   </url>
   <url>
     <loc>https://politicieni-corupti.ro/partid/pro-romania</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://politicieni-corupti.ro/partid/pusl</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -242,12 +242,6 @@
   </url>
   <url>
     <loc>https://politicieni-corupti.ro/partid/pncr</loc>
-    <lastmod>2026-12-18</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://politicieni-corupti.ro/partid/reper</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -920,7 +914,7 @@
   </url>
   <url>
     <loc>https://politicieni-corupti.ro/politician/marian-daniel-vanghelie</loc>
-    <lastmod>2026-08-03</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1070,13 +1064,13 @@
   </url>
   <url>
     <loc>https://politicieni-corupti.ro/politician/niculae-badalau</loc>
-    <lastmod>2026-08-03</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://politicieni-corupti.ro/politician/cristian-popescu-piedone</loc>
-    <lastmod>2026-08-03</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1094,7 +1088,7 @@
   </url>
   <url>
     <loc>https://politicieni-corupti.ro/politician/diana-iovanovici-sosoaca</loc>
-    <lastmod>2026-08-03</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1520,13 +1514,7 @@
   </url>
   <url>
     <loc>https://politicieni-corupti.ro/politician/ivanache-ilie</loc>
-    <lastmod>2026-08-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://politicieni-corupti.ro/politician/carlogea-iulian-constantin</loc>
-    <lastmod>2026-08-03</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1604,7 +1592,7 @@
   </url>
   <url>
     <loc>https://politicieni-corupti.ro/politician/picu-emanuel-victor</loc>
-    <lastmod>2026-08-03</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1730,19 +1718,7 @@
   </url>
   <url>
     <loc>https://politicieni-corupti.ro/politician/petre-roman</loc>
-    <lastmod>2026-08-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://politicieni-corupti.ro/politician/florin-vasile-citu</loc>
-    <lastmod>2026-08-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://politicieni-corupti.ro/politician/ioana-mihaila</loc>
-    <lastmod>2026-08-10</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1754,7 +1730,7 @@
   </url>
   <url>
     <loc>https://politicieni-corupti.ro/politician/nelu-tataru</loc>
-    <lastmod>2026-08-10</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1826,7 +1802,7 @@
   </url>
   <url>
     <loc>https://politicieni-corupti.ro/politician/litrin-elisabeta</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1940,19 +1916,19 @@
   </url>
   <url>
     <loc>https://politicieni-corupti.ro/politician/anamaria-barbu</loc>
-    <lastmod>2026-08-10</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://politicieni-corupti.ro/politician/otilia-rapan</loc>
-    <lastmod>2026-08-10</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://politicieni-corupti.ro/politician/bogdan-cristian-nica</loc>
-    <lastmod>2026-08-10</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1973,12 +1949,6 @@
     <lastmod>2026-08-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://politicieni-corupti.ro/politician/bogdan-eduard-dragomirescu</loc>
-    <lastmod>2026-08-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://politicieni-corupti.ro/politician/sorin-gheorghe-buta</loc>
@@ -3560,7 +3530,7 @@
   </url>
   <url>
     <loc>https://politicieni-corupti.ro/politician/campulungeanu-petrus</loc>
-    <lastmod>2026-09-15</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3632,7 +3602,7 @@
   </url>
   <url>
     <loc>https://politicieni-corupti.ro/politician/pintea-adrian</loc>
-    <lastmod>2026-09-15</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4061,12 +4031,6 @@
     <lastmod>2026-08-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://politicieni-corupti.ro/politician/ciprian-ciucu</loc>
-    <lastmod>2026-08-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://politicieni-corupti.ro/politician/viorel-daniel-chirvasa</loc>

@@ -85,6 +85,10 @@ Valorile acceptate sunt:
 - `legal-status`: `confirmed`, `corrected`, `not_applicable`
 - `scope`: `political`, `extended`, `exclude`
 
+Pentru reverificarea unui profil care are deja o decizie, adăugați `--supersede YYYY-MM-DD`
+cu data deciziei din registru. Comanda păstrează decizia anterioară în istoricul privat și
+înregistrează decizia nouă doar dacă are o dată ulterioară.
+
 La finalul fiecărui lot se rulează:
 
 ```powershell
