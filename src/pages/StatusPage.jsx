@@ -23,7 +23,7 @@ const STATUS_DESCRIPTIONS = {
   investigated: 'Politicieni cercetați penal — ancheta este în curs, fără trimitere în judecată.',
   integrity: 'Persoane cu o constatare administrativă ANI — acest status nu indică o anchetă sau o vinovăție penală.',
   prescribed: 'Cazuri în care instanța a constatat prescripția faptelor — procesul s-a închis fără o sentință pe fond.',
-  closed: 'Cazuri clasate sau închise fără trimitere în judecată.',
+  closed: 'Cauze clasate sau închise printr-o altă soluție oficială.',
   acquitted: 'Politicieni achitați — instanța a decis că fapta nu există, nu a fost comisă de inculpat, sau nu este infracțiune.',
 };
 

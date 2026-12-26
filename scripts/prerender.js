@@ -58,7 +58,7 @@ const STATUS_LABELS = {
   investigated: 'Cercetat',
   integrity: 'Incident de integritate',
   prescribed: 'Prescris',
-  closed: 'Clasat',
+  closed: 'Dosar închis',
   acquitted: 'Achitat',
 };
 
@@ -402,7 +402,7 @@ const staticPages = [
     title: 'Glosar juridic | Politicieni Corup\u021bi',
     heading: 'Glosar juridic',
     description:
-      'Explica\u021bii simple pentru statusurile juridice folosite \u00een arhiv\u0103: condamnat definitiv, trimis \u00een judecat\u0103, cercetat, prescris, clasat sau achitat.',
+      'Explicații pentru statusurile juridice folosite în arhivă, inclusiv condamnarea definitivă, trimiterea în judecată, cercetarea penală, prescripția, închiderea dosarului și achitarea.',
     highlights: [
       'Diferen\u021ba dintre condamnare definitiv\u0103, prim\u0103 instan\u021b\u0103 \u0219i anchet\u0103.',
       'Cum trebuie citite formul\u0103rile juridice din fiecare profil public.',
@@ -573,7 +573,7 @@ const STATUS_DESCRIPTIONS = {
   investigated: 'Politicieni cerceta\u021bi penal \u2014 ancheta este \u00een curs, f\u0103r\u0103 trimitere \u00een judecat\u0103.',
   integrity: 'Persoane cu o constatare administrativ\u0103 ANI \u2014 statusul nu indic\u0103 o anchet\u0103 sau o vinov\u0103\u021bie penal\u0103.',
   prescribed: 'Cazuri \u00een care instan\u021ba a constatat prescrip\u021bia faptelor \u2014 procesul s-a \u00eenchis f\u0103r\u0103 o sentin\u021b\u0103 pe fond.',
-  closed: 'Cazuri clasate sau \u00eenchise f\u0103r\u0103 trimitere \u00een judecat\u0103.',
+  closed: 'Cauze clasate sau închise printr-o altă soluție oficială.',
   acquitted: 'Politicieni achita\u021bi \u2014 instan\u021ba a decis c\u0103 fapta nu exist\u0103, nu a fost comis\u0103 de inculpat, sau nu este infrac\u021biune.',
 };
 

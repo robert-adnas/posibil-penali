@@ -248,7 +248,7 @@ function getOutcomeLabel(politician) {
     case 'acquitted':
       return 'Achitare';
     case 'closed':
-      return 'Cauză clasată';
+      return 'Dosar închis';
     default:
       return 'Nespecificat public';
   }

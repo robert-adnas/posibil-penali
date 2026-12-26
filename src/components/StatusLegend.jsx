@@ -39,9 +39,9 @@ const STATUSES = [
   },
   {
     key: 'closed',
-    label: 'Clasat',
+    label: 'Dosar închis',
     description:
-      'Dosarul a fost închis de parchet fără trimitere în instanță.',
+      'Parchetul a clasat cauza sau instanța a dispus încetarea procesului. Fișa precizează soluția documentată.',
   },
   {
     key: 'acquitted',

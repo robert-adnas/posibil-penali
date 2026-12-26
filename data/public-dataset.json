@@ -12,7 +12,7 @@
       "https://www.g4media.ro",
       "https://www.hotnews.ro"
     ],
-    "last_updated": "2026-12-18",
+    "last_updated": "2026-12-26",
     "notes": "Statusuri: convicted (condamnare definitivă), first_instance (condamnat în primă instanță), indicted (trimis în judecată), investigated (cercetat penal), integrity (incident administrativ de integritate constatat de ANI), prescribed (proces închis prin prescripție), closed (cauză clasată sau închisă fără trimitere în judecată), acquitted (achitat). Fiecare persoană inclusă are cel puțin o sursă oficială verificabilă; unde contextul o cere, am adăugat și presă de referință pentru clarificarea evoluției procedurale. Lista rămâne deschisă și nu este exhaustivă."
   },
   "politicians": [
@@ -22252,38 +22252,6 @@
       }
     },
     {
-      "name": "Ion Buzdea",
-      "party": "S.O.S. România",
-      "party_label": "S.O.S. România",
-      "party_context": null,
-      "position": "Candidat S.O.S. România la Consiliul Local Poiana Teiului și Consiliul Județean Neamț (2024); fost viceprimar și consilier local PSD al comunei Poiana Teiului",
-      "position_type": "local_official",
-      "crime": "Șantaj; acces fără drept la un sistem informatic",
-      "status": "indicted",
-      "verified_at": "2026-09-25",
-      "county": "Neamț",
-      "sources": [
-        {
-          "label": "BEC - candidaturi locale 2024",
-          "kind": "official",
-          "url": "https://locale2024.bec.ro/wp-content/uploads/2024/06/Candidaturi_locale_2024.xlsx"
-        },
-        {
-          "label": "DNA - comunicat 11325",
-          "kind": "official",
-          "url": "https://www.dna.ro/comunicat.xhtml?id=11325"
-        }
-      ],
-      "source_url": "https://locale2024.bec.ro/wp-content/uploads/2024/06/Candidaturi_locale_2024.xlsx",
-      "details": "DNA Bacău l-a trimis în judecată la 4 iulie 2022, sub control judiciar, pentru șantaj în formă continuată și acces fără drept la un sistem informatic în formă continuată. Procurorii susțin că ar fi constrâns o colegă de partid să îl includă pe lista eligibilă pentru Consiliul Local și să îl sprijine pentru funcția de viceprimar și că i-ar fi solicitat 150.000 de lei. Dosarul a fost trimis Tribunalului Neamț; sursele consultate nu indică o hotărâre definitivă.",
-      "geography": {
-        "county": "Neamț",
-        "basis": "office",
-        "locality": null,
-        "note": "Funcția publică relevantă era în comuna Poiana Teiului, județul Neamț."
-      }
-    },
-    {
       "name": "Nistor Boricean",
       "party": "PNL",
       "party_label": "PNL",
@@ -22370,7 +22338,7 @@
       "position_type": "mayor",
       "crime": "Instigare la abuz în serviciu; fals intelectual",
       "status": "indicted",
-      "verified_at": "2026-09-25",
+      "verified_at": "2026-12-26",
       "county": "Ilfov",
       "sources": [
         {
@@ -22392,52 +22360,20 @@
           "label": "Portalul instanțelor - dosarul 3390/93/2021",
           "kind": "official",
           "url": "http://portalquery.just.ro/Query.asmx"
+        },
+        {
+          "label": "Tribunalul Ilfov – dosarul 3390/93/2021",
+          "kind": "official",
+          "url": "https://portal.just.ro/93/SitePages/dosare.aspx"
         }
       ],
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=10787",
-      "details": "DNA l-a trimis în judecată în 2021 pentru instigare la abuz în serviciu și fals intelectual în formă continuată. Procurorii susțin că ar fi contribuit la documentația falsă ori incompletă pe baza căreia prefectul de Ilfov a constatat dreptul de proprietate al unei persoane asupra unui imobil din Dobroești, deși acesta era în litigiu și era locuit de alte persoane de peste 40 de ani. Dosarul 3390/93/2021 se judecă în continuare la Tribunalul Ilfov; la 24 septembrie 2026 instanța a acordat termen pentru 9 octombrie 2026, fără soluție pe fond. După candidatura PNL din 2020, a candidat ca independent la Primăria Dobroești în 2024.",
+      "details": "DNA l-a trimis în judecată în 2021 pentru instigare la abuz în serviciu și fals intelectual în formă continuată. Procurorii susțin că ar fi contribuit la documentația falsă ori incompletă pe baza căreia prefectul de Ilfov a constatat dreptul de proprietate al unei persoane asupra unui imobil din Dobroești, deși acesta era în litigiu și era locuit de alte persoane de peste 40 de ani. În dosarul de fond nr. 3390/93/2021, Tribunalul Ilfov a amânat la 22 decembrie 2026 pronunțarea cu privire la obiecțiunile la rapoartele de expertiză pentru 29 decembrie 2026. Registrul nu afișa o soluție pe fond la reverificare. După candidatura PNL din 2020, a candidat ca independent la Primăria Dobroești în 2024.",
       "geography": {
         "county": "Ilfov",
         "basis": "office",
         "locality": null,
         "note": "Funcția publică relevantă era în comuna Dobroești, județul Ilfov."
-      }
-    },
-    {
-      "name": "Marin Puchin",
-      "party": "USL",
-      "party_label": "USL",
-      "party_context": null,
-      "position": "Fost primar al comunei Lăcusteni",
-      "position_type": "mayor",
-      "crime": "Folosire sau prezentare cu rea-credință de documente false pentru obținerea pe nedrept de fonduri europene",
-      "status": "investigated",
-      "verified_at": "2026-09-25",
-      "county": "Vâlcea",
-      "sources": [
-        {
-          "label": "BEC - primari aleși 2012",
-          "kind": "official",
-          "url": "https://beclocale2012.roaep.ro/DOCUMENTE%20BEC/REZULTATE%20FINALE/PDF/Primari/P_lista.pdf"
-        },
-        {
-          "label": "DNA - comunicat 10358",
-          "kind": "official",
-          "url": "https://www.dna.ro/comunicat.xhtml?id=10358"
-        },
-        {
-          "label": "DNA - raportul de activitate 2023, restituirea dosarului",
-          "kind": "official",
-          "url": "https://www.pna.ro/obiect2.jsp?id=655"
-        }
-      ],
-      "source_url": "https://beclocale2012.roaep.ro/DOCUMENTE%20BEC/REZULTATE%20FINALE/PDF/Primari/P_lista.pdf",
-      "details": "DNA Pitești l-a trimis inițial în judecată în aprilie 2021, acuzându-l că ar fi folosit documente false privind lucrările și probe de apă din altă localitate într-un proiect european pentru apă, canalizare și epurare, cu fonduri obținute estimate la 8.757.329 lei. În camera preliminară a dosarului 1484/90/2021/a1, Tribunalul Vâlcea a exclus o expertiză și, prin încheierea 183 din 5 octombrie 2022, a restituit cauza la parchet; raportul DNA pentru 2023 confirmă restituirea și menținerea măsurilor asigurătorii. Nu a fost identificată o nouă trimitere în judecată ori o soluție definitivă, astfel că profilul este marcat ca cercetat, nu ca trimis în judecată. BEC îl confirmă drept primar ales USL al comunei Lăcusteni în 2012.",
-      "geography": {
-        "county": "Vâlcea",
-        "basis": "office",
-        "locality": null,
-        "note": "Funcția publică relevantă era în comuna Lăcusteni, județul Vâlcea."
       }
     },
     {
@@ -22844,8 +22780,8 @@
       "position": "Fost primar al comunei Tărlungeni",
       "position_type": "mayor",
       "crime": "Instigare la folosirea de documente false pentru fonduri europene",
-      "status": "indicted",
-      "verified_at": "2026-09-25",
+      "status": "closed",
+      "verified_at": "2026-12-26",
       "county": "Brașov",
       "sources": [
         {
@@ -22854,13 +22790,18 @@
           "url": "https://beclocale2012.roaep.ro/DOCUMENTE%20BEC/REZULTATE%20FINALE/PDF/Primari/P_lista.pdf"
         },
         {
+          "label": "Curtea de Apel Brașov – decizia 376/AP, dosarul 632/62/2022",
+          "kind": "official",
+          "url": "https://portal.just.ro/64/SitePages/dosare.aspx"
+        },
+        {
           "label": "DNA - comunicat 11038",
           "kind": "official",
           "url": "https://www.dna.ro/comunicat.xhtml?id=11038"
         }
       ],
       "source_url": "https://beclocale2012.roaep.ro/DOCUMENTE%20BEC/REZULTATE%20FINALE/PDF/Primari/P_lista.pdf",
-      "details": "DNA Brașov l-a trimis în judecată în martie 2022, acuzându-l că, în calitate de primar, l-ar fi instigat pe administratorul public să depună în 2013 situații de plată și alte documente false în proiectul integrat de infrastructură al comunei. Procurorii susțin că astfel au fost obținute necuvenit 384.351 lei; AFIR s-a constituit parte civilă cu aceeași sumă. Dosarul a fost trimis Tribunalului Brașov, iar comunicatul oficial nu consemnează o soluție definitivă ulterioară.",
+      "details": "DNA Brașov a anunțat în martie 2022 trimiterea sa în judecată, acuzându-l că, în calitate de primar, l-ar fi instigat pe administratorul public să depună în 2013 situații de plată și alte documente false în proiectul integrat de infrastructură al comunei. Procurorii susțin că astfel au fost obținute necuvenit 384.351 lei; AFIR s-a constituit parte civilă cu aceeași sumă. Prin decizia definitivă nr. 376/AP din 17 mai 2024, în dosarul nr. 632/62/2022, Curtea de Apel Brașov a dispus încetarea procesului penal față de Iosif Kiss și l-a obligat la plata a 44.081,02 lei către AFIR, reprezentând accesorii. Minuta publicată indică temeiul legal al încetării fără să precizeze motivul concret.",
       "geography": {
         "county": "Brașov",
         "basis": "office",
@@ -22877,7 +22818,7 @@
       "position_type": "mayor",
       "crime": "Complicitate la folosirea de documente false pentru fonduri europene",
       "status": "indicted",
-      "verified_at": "2026-09-25",
+      "verified_at": "2026-12-26",
       "county": "Suceava",
       "sources": [
         {
@@ -22889,10 +22830,15 @@
           "label": "DNA - comunicat 11910",
           "kind": "official",
           "url": "https://www.dna.ro/comunicat.xhtml?id=11910"
+        },
+        {
+          "label": "Tribunalul Suceava – dosarul 80/86/2023",
+          "kind": "official",
+          "url": "https://portal.just.ro/86/SitePages/dosare.aspx"
         }
       ],
       "source_url": "https://beclocale2012.roaep.ro/DOCUMENTE%20BEC/REZULTATE%20FINALE/PDF/Primari/P_lista.pdf",
-      "details": "DNA Suceava l-a trimis în judecată în martie 2023, acuzându-l că, în calitate de primar, ar fi eliberat o parte dintre documentele false sau inexacte folosite de reprezentantul Asociației Crescătorilor de Animale Simina pentru a solicita plăți APIA pe terenuri pe care nu le deținea. Procurorii indică 642.683 lei obținuți necuvenit în perioada 2010-2014; APIA s-a constituit parte civilă cu aceeași sumă. Dosarul a fost trimis Tribunalului Suceava, iar comunicatul oficial nu consemnează o soluție definitivă ulterioară.",
+      "details": "DNA Suceava a anunțat în martie 2023 trimiterea sa în judecată, acuzându-l că, în calitate de primar, ar fi eliberat o parte dintre documentele false sau inexacte folosite de reprezentantul Asociației Crescătorilor de Animale Simina pentru a solicita plăți APIA pe terenuri pe care nu le deținea. Procurorii indică 642.683 lei obținuți necuvenit în perioada 2010-2014; APIA s-a constituit parte civilă cu aceeași sumă. În dosarul de fond nr. 80/86/2023, Tribunalul Suceava a amânat judecata la 16 noiembrie 2026 pentru audierea martorilor. Pentru termenul din 14 decembrie 2026, portalul afișa data ședinței fără soluție la reverificare.",
       "geography": {
         "county": "Suceava",
         "basis": "office",
@@ -23040,10 +22986,14 @@
       "party_context": null,
       "position": "Fost primar al comunei Mihai Bravu",
       "position_type": "mayor",
-      "crime": "Complicitate la folosirea de documente false pentru fonduri europene; fals în înscrisuri; abuz în serviciu",
-      "status": "indicted",
-      "verified_at": "2026-09-25",
+      "crime": "Complicitate la folosirea de documente false pentru obținerea de fonduri europene",
+      "sentence": "2 ani și 6 luni de închisoare cu suspendare sub supraveghere",
+      "sentence_years": 2.5,
+      "conviction_year": 2019,
+      "status": "convicted",
+      "verified_at": "2026-12-26",
       "county": "Tulcea",
+      "execution_type": "Suspendare sub supraveghere",
       "sources": [
         {
           "label": "BEC - primari aleși 2008",
@@ -23054,10 +23004,15 @@
           "label": "DNA - comunicat 7875",
           "kind": "official",
           "url": "https://www.dna.ro/comunicat.xhtml?id=7875"
+        },
+        {
+          "label": "DNA – hotărârea definitivă nr. 414 din 23 aprilie 2019",
+          "kind": "official",
+          "url": "https://www.dna.ro/comunicat.xhtml?id=9444"
         }
       ],
       "source_url": "https://beclocale2008.roaep.ro/documm/locale_2008/Pales_moc123.pdf",
-      "details": "DNA Constanța l-a trimis în judecată în decembrie 2016. Procurorii susțin că în 2010 a atribuit nelegal unei firme deținute de soția sa folosința a 102,07 ha de izlaz, aceasta obținând subvenții APIA de 214.388,75 lei, iar în 2011 a falsificat un contract indicând 70 ha în loc de 7 ha, folosit apoi pentru obținerea a 80.052,63 lei. Primăria Mihai Bravu s-a constituit parte civilă cu 244.440,63 lei. Dosarul a fost trimis Tribunalului Tulcea; comunicatul oficial nu consemnează o soluție definitivă ulterioară.",
+      "details": "DNA a anunțat în decembrie 2016 trimiterea în judecată a fostului primar în dosarul privind folosirea documentelor pentru obținerea de subvenții APIA. Prin decizia definitivă nr. 414 din 23 aprilie 2019, Curtea de Apel Constanța l-a condamnat la 2 ani și 6 luni de închisoare cu suspendare sub supraveghere, cu un termen de supraveghere de 3 ani, pentru complicitate la folosirea de documente false pentru obținerea de fonduri europene.",
       "geography": {
         "county": "Tulcea",
         "basis": "office",
@@ -38338,6 +38293,28 @@
   ],
   "changeLog": [
     {
+      "id": "2026-12-26:status_change:Iosif Kiss:854",
+      "date": "2026-12-26",
+      "kind": "status_change",
+      "title": "Încetare definitivă a procesului penal",
+      "summary": "Prin decizia definitivă nr. 376/AP din 17 mai 2024, în dosarul nr. 632/62/2022, Curtea de Apel Brașov a dispus încetarea procesului penal față de Iosif Kiss și l-a obligat la plata a 44.081,02 lei către AFIR, reprezentând accesorii. Minuta publicată indică temeiul legal al încetării fără să precizeze motivul concret.",
+      "status_from": "indicted",
+      "status_to": "closed",
+      "politician": "Iosif Kiss",
+      "source_url": "https://portal.just.ro/64/SitePages/dosare.aspx"
+    },
+    {
+      "id": "2026-12-26:status_change:Tănase Pelivan:855",
+      "date": "2026-12-26",
+      "kind": "status_change",
+      "title": "Condamnare definitivă cu suspendare",
+      "summary": "DNA publică soluția definitivă a Curții de Apel Constanța din 23 aprilie 2019. Pedeapsa de 2 ani și 6 luni este cu suspendare sub supraveghere. Decizia a dispus separat trimiterea acțiunii civile la Tribunalul Tulcea.",
+      "status_from": "indicted",
+      "status_to": "convicted",
+      "politician": "Tănase Pelivan",
+      "source_url": "https://www.dna.ro/comunicat.xhtml?id=9444"
+    },
+    {
       "id": "2026-12-18:entry_added:Cătălin-Mugurel Flutur:15",
       "date": "2026-12-18",
       "kind": "entry_added",
@@ -38727,371 +38704,371 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=10471"
     },
     {
-      "id": "2026-11-03:entry_added:Silvian-Cătălin Petruț-Ticuleanu:847",
+      "id": "2026-11-03:entry_added:Silvian-Cătălin Petruț-Ticuleanu:845",
       "date": "2026-11-03",
       "kind": "entry_added",
       "politician": "Silvian-Cătălin Petruț-Ticuleanu",
       "source_url": "https://integritate.eu/incidente-de-integritate-12-persoane-prevazute-de-legea-nr-176-2010-3/"
     },
     {
-      "id": "2026-10-29:entry_added:Benone Moraru:846",
+      "id": "2026-10-29:entry_added:Benone Moraru:844",
       "date": "2026-10-29",
       "kind": "entry_added",
       "politician": "Benone Moraru",
       "source_url": "https://visitslanicmoldova.ro/administratie-publica/"
     },
     {
-      "id": "2026-10-28:entry_added:Dan Nicolcenco:845",
+      "id": "2026-10-28:entry_added:Dan Nicolcenco:843",
       "date": "2026-10-28",
       "kind": "entry_added",
       "politician": "Dan Nicolcenco",
       "source_url": "https://prezenta.roaep.ro/locale27092020/data/json/sicpv/pv/pv_tl_final.json"
     },
     {
-      "id": "2026-10-27:entry_added:Constantin Smeu:844",
+      "id": "2026-10-27:entry_added:Constantin Smeu:842",
       "date": "2026-10-27",
       "kind": "entry_added",
       "politician": "Constantin Smeu",
       "source_url": "https://www.eppo.europa.eu/media/news/romania-mayor-tigveni-pleads-guilty-subsidy-fraud-committed-his-term-2023-06-13_en"
     },
     {
-      "id": "2026-10-26:entry_added:Kócza István:843",
+      "id": "2026-10-26:entry_added:Kócza István:841",
       "date": "2026-10-26",
       "kind": "entry_added",
       "politician": "Kócza István",
       "source_url": "https://acorbihor.ro/despre-filiala/comunele-membre/comuna-buduslau/"
     },
     {
-      "id": "2026-10-23:entry_added:Flavia Ramona Boghiu-Samoilă:842",
+      "id": "2026-10-23:entry_added:Flavia Ramona Boghiu-Samoilă:840",
       "date": "2026-10-23",
       "kind": "entry_added",
       "politician": "Flavia Ramona Boghiu-Samoilă",
       "source_url": "https://hcl.usr.ro/brasov/2020/h525"
     },
     {
-      "id": "2026-10-21:entry_added:Ráduly István:841",
+      "id": "2026-10-21:entry_added:Ráduly István:839",
       "date": "2026-10-21",
       "kind": "entry_added",
       "politician": "Ráduly István",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=13891"
     },
     {
-      "id": "2026-10-20:entry_added:Gavril Ropan:840",
+      "id": "2026-10-20:entry_added:Gavril Ropan:838",
       "date": "2026-10-20",
       "kind": "entry_added",
       "politician": "Gavril Ropan",
       "source_url": "https://www.ziuaconstanta.ro/images/stories/2024/07/01/DANIELA/sit-contrib-electorale-chelt-elect-competitori-aleg-loc-10-05-08-06-2024-site.pdf"
     },
     {
-      "id": "2026-10-19:entry_added:Ovidiu-Alexandru Ovesea:838",
+      "id": "2026-10-19:entry_added:Ovidiu-Alexandru Ovesea:836",
       "date": "2026-10-19",
       "kind": "entry_added",
       "politician": "Ovidiu-Alexandru Ovesea",
       "source_url": "https://www.ziuaconstanta.ro/images/stories/2024/07/01/DANIELA/sit-contrib-electorale-chelt-elect-competitori-aleg-loc-10-05-08-06-2024-site.pdf"
     },
     {
-      "id": "2026-10-18:entry_added:Ion Bușagă:839",
+      "id": "2026-10-18:entry_added:Ion Bușagă:837",
       "date": "2026-10-18",
       "kind": "entry_added",
       "politician": "Ion Bușagă",
       "source_url": "https://www.antena3.ro/pictures/documents/194-P_lista_vve_moc.pdf"
     },
     {
-      "id": "2026-10-16:entry_added:Bartha Domokos:836",
+      "id": "2026-10-16:entry_added:Bartha Domokos:834",
       "date": "2026-10-16",
       "kind": "entry_added",
       "politician": "Bartha Domokos",
       "source_url": "https://www.antena3.ro/pictures/documents/194-P_lista_vve_moc.pdf"
     },
     {
-      "id": "2026-10-16:entry_added:Teodor Eugen Moroșteș:837",
+      "id": "2026-10-16:entry_added:Teodor Eugen Moroșteș:835",
       "date": "2026-10-16",
       "kind": "entry_added",
       "politician": "Teodor Eugen Moroșteș",
       "source_url": "https://www.cjarad.ro/despre-institutie/conducere/consilieri-judeteni/"
     },
     {
-      "id": "2026-10-10:entry_added:Cătălin Ionuț Lăscaie:829",
+      "id": "2026-10-10:entry_added:Cătălin Ionuț Lăscaie:827",
       "date": "2026-10-10",
       "kind": "entry_added",
       "politician": "Cătălin Ionuț Lăscaie",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=13960"
     },
     {
-      "id": "2026-10-10:entry_added:Constantin Chirică:835",
+      "id": "2026-10-10:entry_added:Constantin Chirică:833",
       "date": "2026-10-10",
       "kind": "entry_added",
       "politician": "Constantin Chirică",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=7728"
     },
     {
-      "id": "2026-10-10:entry_added:Constantin Giurea:833",
+      "id": "2026-10-10:entry_added:Constantin Giurea:831",
       "date": "2026-10-10",
       "kind": "entry_added",
       "politician": "Constantin Giurea",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=7728"
     },
     {
-      "id": "2026-10-10:entry_added:Dumitru Culea:832",
+      "id": "2026-10-10:entry_added:Dumitru Culea:830",
       "date": "2026-10-10",
       "kind": "entry_added",
       "politician": "Dumitru Culea",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=7728"
     },
     {
-      "id": "2026-10-10:entry_added:Florin Marius Nedelcu:828",
+      "id": "2026-10-10:entry_added:Florin Marius Nedelcu:826",
       "date": "2026-10-10",
       "kind": "entry_added",
       "politician": "Florin Marius Nedelcu",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=8121"
     },
     {
-      "id": "2026-10-10:entry_added:Gelu Apostol:830",
+      "id": "2026-10-10:entry_added:Gelu Apostol:828",
       "date": "2026-10-10",
       "kind": "entry_added",
       "politician": "Gelu Apostol",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=4355"
     },
     {
-      "id": "2026-10-10:entry_added:Jenel Șerban:831",
+      "id": "2026-10-10:entry_added:Jenel Șerban:829",
       "date": "2026-10-10",
       "kind": "entry_added",
       "politician": "Jenel Șerban",
       "source_url": "https://calarasi.ro/wp-content/uploads/2020/07/pv-sedinta-2016.07.01.pdf"
     },
     {
-      "id": "2026-10-10:entry_added:Victor Manea:834",
+      "id": "2026-10-10:entry_added:Victor Manea:832",
       "date": "2026-10-10",
       "kind": "entry_added",
       "politician": "Victor Manea",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=7728"
     },
     {
-      "id": "2026-10-07:entry_added:Constantin Găbrian:823",
+      "id": "2026-10-07:entry_added:Constantin Găbrian:821",
       "date": "2026-10-07",
       "kind": "entry_added",
       "politician": "Constantin Găbrian",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=8840"
     },
     {
-      "id": "2026-10-07:entry_added:Constantin Șerban:825",
+      "id": "2026-10-07:entry_added:Constantin Șerban:823",
       "date": "2026-10-07",
       "kind": "entry_added",
       "politician": "Constantin Șerban",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=8840"
     },
     {
-      "id": "2026-10-07:entry_added:Florea Stănaia:827",
+      "id": "2026-10-07:entry_added:Florea Stănaia:825",
       "date": "2026-10-07",
       "kind": "entry_added",
       "politician": "Florea Stănaia",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=10004"
     },
     {
-      "id": "2026-10-07:entry_added:Ghiorghe Țepeluș:821",
+      "id": "2026-10-07:entry_added:Ghiorghe Țepeluș:819",
       "date": "2026-10-07",
       "kind": "entry_added",
       "politician": "Ghiorghe Țepeluș",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=8087"
     },
     {
-      "id": "2026-10-07:entry_added:Ioan Petran:822",
+      "id": "2026-10-07:entry_added:Ioan Petran:820",
       "date": "2026-10-07",
       "kind": "entry_added",
       "politician": "Ioan Petran",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=8670"
     },
     {
-      "id": "2026-10-07:entry_added:Ion Rudeanu:824",
+      "id": "2026-10-07:entry_added:Ion Rudeanu:822",
       "date": "2026-10-07",
       "kind": "entry_added",
       "politician": "Ion Rudeanu",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=8840"
     },
     {
-      "id": "2026-10-07:entry_added:Stelu Platon:826",
+      "id": "2026-10-07:entry_added:Stelu Platon:824",
       "date": "2026-10-07",
       "kind": "entry_added",
       "politician": "Stelu Platon",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=11337"
     },
     {
-      "id": "2026-10-02:entry_added:Alexandru Athanasiu:800",
+      "id": "2026-10-02:entry_added:Alexandru Athanasiu:798",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Alexandru Athanasiu",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=8667"
     },
     {
-      "id": "2026-10-02:entry_added:Alin-Bănică Stanciu:768",
+      "id": "2026-10-02:entry_added:Alin-Bănică Stanciu:766",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Alin-Bănică Stanciu",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=6278"
     },
     {
-      "id": "2026-10-02:entry_added:Ana Monda:766",
+      "id": "2026-10-02:entry_added:Ana Monda:764",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Ana Monda",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=9194"
     },
     {
-      "id": "2026-10-02:entry_added:Andrei Chiliman:803",
+      "id": "2026-10-02:entry_added:Andrei Chiliman:801",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Andrei Chiliman",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=6432"
     },
     {
-      "id": "2026-10-02:entry_added:Balázs Béla Attila:576",
+      "id": "2026-10-02:entry_added:Balázs Béla Attila:574",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Balázs Béla Attila",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=5265"
     },
     {
-      "id": "2026-10-02:entry_added:Chișărău Iacob:725",
+      "id": "2026-10-02:entry_added:Chișărău Iacob:723",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Chișărău Iacob",
       "source_url": "https://www.cjcs.ro/data_files/2023/Statut-CS-02.23.pdf"
     },
     {
-      "id": "2026-10-02:entry_added:Ciolpan Vasile:590",
+      "id": "2026-10-02:entry_added:Ciolpan Vasile:588",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Ciolpan Vasile",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=5265"
     },
     {
-      "id": "2026-10-02:entry_added:Ciulea Ioan Vasile:577",
+      "id": "2026-10-02:entry_added:Ciulea Ioan Vasile:575",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Ciulea Ioan Vasile",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=5265"
     },
     {
-      "id": "2026-10-02:entry_added:Constantin Cojocaru:608",
+      "id": "2026-10-02:entry_added:Constantin Cojocaru:606",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Constantin Cojocaru",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=8988"
     },
     {
-      "id": "2026-10-02:entry_added:Constantin Simion:603",
+      "id": "2026-10-02:entry_added:Constantin Simion:601",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Constantin Simion",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=8988"
     },
     {
-      "id": "2026-10-02:entry_added:Dan Nica:798",
+      "id": "2026-10-02:entry_added:Dan Nica:796",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Dan Nica",
       "source_url": "https://www.cdep.ro/ords/pls/parlam/structura2015.mp?cam=2&idl=1&idm=250&leg=2012&pag=0"
     },
     {
-      "id": "2026-10-02:entry_added:Dan Radu Rușanu:796",
+      "id": "2026-10-02:entry_added:Dan Radu Rușanu:794",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Dan Radu Rușanu",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=8307"
     },
     {
-      "id": "2026-10-02:entry_added:Daniel Funeriu:802",
+      "id": "2026-10-02:entry_added:Daniel Funeriu:800",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Daniel Funeriu",
       "source_url": "https://www.cdep.ro/ords/pls/steno/steno2015.stenograma?idl=&idm=1.147&ids=7041"
     },
     {
-      "id": "2026-10-02:entry_added:Daniel Sîrbu:613",
+      "id": "2026-10-02:entry_added:Daniel Sîrbu:611",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Daniel Sîrbu",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=8988"
     },
     {
-      "id": "2026-10-02:entry_added:Dănuț Răuț:611",
+      "id": "2026-10-02:entry_added:Dănuț Răuț:609",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Dănuț Răuț",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=8988"
     },
     {
-      "id": "2026-10-02:entry_added:Dimitrie Nechita:788",
+      "id": "2026-10-02:entry_added:Dimitrie Nechita:786",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Dimitrie Nechita",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=9513"
     },
     {
-      "id": "2026-10-02:entry_added:Dorina Sofian (fostă Loghin):604",
+      "id": "2026-10-02:entry_added:Dorina Sofian (fostă Loghin):602",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Dorina Sofian (fostă Loghin)",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=8988"
     },
     {
-      "id": "2026-10-02:entry_added:Duca Traian:727",
+      "id": "2026-10-02:entry_added:Duca Traian:725",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Duca Traian",
       "source_url": "https://www.antena3.ro/pictures/documents/194-P_lista_vve_moc.pdf"
     },
     {
-      "id": "2026-10-02:entry_added:Dumitru Harabagiu:789",
+      "id": "2026-10-02:entry_added:Dumitru Harabagiu:787",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Dumitru Harabagiu",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=9513"
     },
     {
-      "id": "2026-10-02:entry_added:Dumitru Pantazi:614",
+      "id": "2026-10-02:entry_added:Dumitru Pantazi:612",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Dumitru Pantazi",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=8988"
     },
     {
-      "id": "2026-10-02:entry_added:Ecaterina Andronescu:801",
+      "id": "2026-10-02:entry_added:Ecaterina Andronescu:799",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Ecaterina Andronescu",
       "source_url": "https://www.cdep.ro/ords/pls/parlam/structura2015.mp?cam=2&idm=8&leg=2000"
     },
     {
-      "id": "2026-10-02:entry_added:Eronim-Eduard Dumea:601",
+      "id": "2026-10-02:entry_added:Eronim-Eduard Dumea:599",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Eronim-Eduard Dumea",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=8988"
     },
     {
-      "id": "2026-10-02:entry_added:Florin Constantinescu:598",
+      "id": "2026-10-02:entry_added:Florin Constantinescu:596",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Florin Constantinescu",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=8988"
     },
     {
-      "id": "2026-10-02:entry_added:Gelu Pecheanu:763",
+      "id": "2026-10-02:entry_added:Gelu Pecheanu:761",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Gelu Pecheanu",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=9651"
     },
     {
-      "id": "2026-10-02:entry_added:Grozav Eugen:578",
+      "id": "2026-10-02:entry_added:Grozav Eugen:576",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Grozav Eugen",
       "source_url": "https://www.cjsibiu.ro/wp-content/uploads/2015/03/monitorul_5_2013_1.pdf"
     },
     {
-      "id": "2026-10-02:entry_added:Ilieși Sabin:728",
+      "id": "2026-10-02:entry_added:Ilieși Sabin:726",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Ilieși Sabin",
@@ -39105,77 +39082,77 @@
       "source_url": "https://www.cdep.ro/ords/pls/parlam/interpelari.detalii?idi=15831&idl=1"
     },
     {
-      "id": "2026-10-02:entry_added:Ioan Ioniță:609",
+      "id": "2026-10-02:entry_added:Ioan Ioniță:607",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Ioan Ioniță",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=8988"
     },
     {
-      "id": "2026-10-02:entry_added:Ion Gheorgheci:783",
+      "id": "2026-10-02:entry_added:Ion Gheorgheci:781",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Ion Gheorgheci",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=8028"
     },
     {
-      "id": "2026-10-02:entry_added:Ion Spîrleanu:784",
+      "id": "2026-10-02:entry_added:Ion Spîrleanu:782",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Ion Spîrleanu",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=10511"
     },
     {
-      "id": "2026-10-02:entry_added:Ionela-Laura Tabarcea (fostă Lupu):616",
+      "id": "2026-10-02:entry_added:Ionela-Laura Tabarcea (fostă Lupu):614",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Ionela-Laura Tabarcea (fostă Lupu)",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=8988"
     },
     {
-      "id": "2026-10-02:entry_added:Irina Bucovanu (fostă Dumitriu):600",
+      "id": "2026-10-02:entry_added:Irina Bucovanu (fostă Dumitriu):598",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Irina Bucovanu (fostă Dumitriu)",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=8988"
     },
     {
-      "id": "2026-10-02:entry_added:Knall Helmuth Iulius:579",
+      "id": "2026-10-02:entry_added:Knall Helmuth Iulius:577",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Knall Helmuth Iulius",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=5265"
     },
     {
-      "id": "2026-10-02:entry_added:Lața Ilie:593",
+      "id": "2026-10-02:entry_added:Lața Ilie:591",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Lața Ilie",
       "source_url": "https://cndd.ro/wp-content/uploads/2018/08/AgLoc21_Medias_eng.pdf"
     },
     {
-      "id": "2026-10-02:entry_added:Lați Viorel:729",
+      "id": "2026-10-02:entry_added:Lați Viorel:727",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Lați Viorel",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=4189"
     },
     {
-      "id": "2026-10-02:entry_added:Lăzăroiu Ioan:580",
+      "id": "2026-10-02:entry_added:Lăzăroiu Ioan:578",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Lăzăroiu Ioan",
       "source_url": "https://www.cjsibiu.ro/wp-content/uploads/2015/03/monitorul_5_2013_1.pdf"
     },
     {
-      "id": "2026-10-02:entry_added:Leonard Rusu:612",
+      "id": "2026-10-02:entry_added:Leonard Rusu:610",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Leonard Rusu",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=8988"
     },
     {
-      "id": "2026-10-02:entry_added:Liliana Centea (fostă Paraschiv):607",
+      "id": "2026-10-02:entry_added:Liliana Centea (fostă Paraschiv):605",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Liliana Centea (fostă Paraschiv)",
@@ -39189,14 +39166,14 @@
       "source_url": "https://www.cdep.ro/ords/pls/parlam/structura2015.mp?cam=2&idl=0&idm=212&leg=2020"
     },
     {
-      "id": "2026-10-02:entry_added:Manta Anca Maria:581",
+      "id": "2026-10-02:entry_added:Manta Anca Maria:579",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Manta Anca Maria",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=5265"
     },
     {
-      "id": "2026-10-02:entry_added:Marian Victor Cristian:595",
+      "id": "2026-10-02:entry_added:Marian Victor Cristian:593",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Marian Victor Cristian",
@@ -39210,980 +39187,980 @@
       "source_url": "https://www.cdep.ro/ords/pls/steno/eVot.Nominal?idv=5703"
     },
     {
-      "id": "2026-10-02:entry_added:Mihail Vlasov:797",
+      "id": "2026-10-02:entry_added:Mihail Vlasov:795",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Mihail Vlasov",
       "source_url": "https://www.cdep.ro/ords/pls/parlam/structura2015.mp?cam=2&idl=1&idm=370&leg=2004&pag=1&par=&prn=0"
     },
     {
-      "id": "2026-10-02:entry_added:Mircea Ioan Moloț:804",
+      "id": "2026-10-02:entry_added:Mircea Ioan Moloț:802",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Mircea Ioan Moloț",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=5597"
     },
     {
-      "id": "2026-10-02:entry_added:Moraru Eugen:582",
+      "id": "2026-10-02:entry_added:Moraru Eugen:580",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Moraru Eugen",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=5265"
     },
     {
-      "id": "2026-10-02:entry_added:Nagy Pavel:591",
+      "id": "2026-10-02:entry_added:Nagy Pavel:589",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Nagy Pavel",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=5265"
     },
     {
-      "id": "2026-10-02:entry_added:Neag Florin:583",
+      "id": "2026-10-02:entry_added:Neag Florin:581",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Neag Florin",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=5265"
     },
     {
-      "id": "2026-10-02:entry_added:Neculai Rățoi:597",
+      "id": "2026-10-02:entry_added:Neculai Rățoi:595",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Neculai Rățoi",
       "source_url": "https://www.cdep.ro/ords/pls/parlam/structura2015.mp?cam=2&idl=0&idm=310&leg=2012"
     },
     {
-      "id": "2026-10-02:entry_added:Nicolae Apostol:606",
+      "id": "2026-10-02:entry_added:Nicolae Apostol:604",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Nicolae Apostol",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=8988"
     },
     {
-      "id": "2026-10-02:entry_added:Nina Agache:599",
+      "id": "2026-10-02:entry_added:Nina Agache:597",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Nina Agache",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=8988"
     },
     {
-      "id": "2026-10-02:entry_added:Orosz Csaba:596",
+      "id": "2026-10-02:entry_added:Orosz Csaba:594",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Orosz Csaba",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=5265"
     },
     {
-      "id": "2026-10-02:entry_added:Pătrui Eleonora:592",
+      "id": "2026-10-02:entry_added:Pătrui Eleonora:590",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Pătrui Eleonora",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=5265"
     },
     {
-      "id": "2026-10-02:entry_added:Petre Popescu:764",
+      "id": "2026-10-02:entry_added:Petre Popescu:762",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Petre Popescu",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=2299"
     },
     {
-      "id": "2026-10-02:entry_added:Petrescu George Stelian:585",
+      "id": "2026-10-02:entry_added:Petrescu George Stelian:583",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Petrescu George Stelian",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=5265"
     },
     {
-      "id": "2026-10-02:entry_added:Plopeanu Teodor:594",
+      "id": "2026-10-02:entry_added:Plopeanu Teodor:592",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Plopeanu Teodor",
       "source_url": "https://cndd.ro/wp-content/uploads/2018/08/AgLoc21_Medias_rom.pdf"
     },
     {
-      "id": "2026-10-02:entry_added:Popa Ioan:586",
+      "id": "2026-10-02:entry_added:Popa Ioan:584",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Popa Ioan",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=5265"
     },
     {
-      "id": "2026-10-02:entry_added:Ringo Dămureanu:575",
+      "id": "2026-10-02:entry_added:Ringo Dămureanu:573",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Ringo Dămureanu",
       "source_url": "https://www.cdep.ro/ords/pls/parlam/structura2015.mp?cam=2&idl=0&idm=89&leg=2020"
     },
     {
-      "id": "2026-10-02:entry_added:Romeo Vulpe:782",
+      "id": "2026-10-02:entry_added:Romeo Vulpe:780",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Romeo Vulpe",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=10194"
     },
     {
-      "id": "2026-10-02:entry_added:Sas Ilarie:587",
+      "id": "2026-10-02:entry_added:Sas Ilarie:585",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Sas Ilarie",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=5265"
     },
     {
-      "id": "2026-10-02:entry_added:Silvia-Adriana Țicău:799",
+      "id": "2026-10-02:entry_added:Silvia-Adriana Țicău:797",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Silvia-Adriana Țicău",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=8667"
     },
     {
-      "id": "2026-10-02:entry_added:Taropa Floarea:588",
+      "id": "2026-10-02:entry_added:Taropa Floarea:586",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Taropa Floarea",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=5265"
     },
     {
-      "id": "2026-10-02:entry_added:Tiron Maftei:767",
+      "id": "2026-10-02:entry_added:Tiron Maftei:765",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Tiron Maftei",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=9782"
     },
     {
-      "id": "2026-10-02:entry_added:Toma Cosmin Lucian:589",
+      "id": "2026-10-02:entry_added:Toma Cosmin Lucian:587",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Toma Cosmin Lucian",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=5265"
     },
     {
-      "id": "2026-10-02:entry_added:Traian Stanciu:781",
+      "id": "2026-10-02:entry_added:Traian Stanciu:779",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Traian Stanciu",
       "source_url": "https://locale2016.bec.ro/wp-content/uploads/2016/06/SIAL2016_Mandate_Nivel_P1.xlsx"
     },
     {
-      "id": "2026-10-02:entry_added:Vasile Pleșca:610",
+      "id": "2026-10-02:entry_added:Vasile Pleșca:608",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Vasile Pleșca",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=8988"
     },
     {
-      "id": "2026-10-02:entry_added:Vasile Pruteanu:765",
+      "id": "2026-10-02:entry_added:Vasile Pruteanu:763",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Vasile Pruteanu",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=9194"
     },
     {
-      "id": "2026-10-02:entry_added:Vasile Silvian Ciupercă:795",
+      "id": "2026-10-02:entry_added:Vasile Silvian Ciupercă:793",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Vasile Silvian Ciupercă",
       "source_url": "https://www.cdep.ro/ords/pls/parlam/structura.mp?cam=2&idm=41&leg=2000"
     },
     {
-      "id": "2026-10-02:entry_added:Vasile Viorel Melen:785",
+      "id": "2026-10-02:entry_added:Vasile Viorel Melen:783",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Vasile Viorel Melen",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=10349"
     },
     {
-      "id": "2026-10-02:entry_added:Viorel Toma:605",
+      "id": "2026-10-02:entry_added:Viorel Toma:603",
       "date": "2026-10-02",
       "kind": "entry_added",
       "politician": "Viorel Toma",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=8988"
     },
     {
-      "id": "2026-10-01:entry_added:Ailincăi Vasile:621",
+      "id": "2026-10-01:entry_added:Ailincăi Vasile:619",
       "date": "2026-10-01",
       "kind": "entry_added",
       "politician": "Ailincăi Vasile",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=3481"
     },
     {
-      "id": "2026-10-01:entry_added:Berendi Gheorghe:721",
+      "id": "2026-10-01:entry_added:Berendi Gheorghe:719",
       "date": "2026-10-01",
       "kind": "entry_added",
       "politician": "Berendi Gheorghe",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=4732"
     },
     {
-      "id": "2026-10-01:entry_added:Bojenoiu Aurel:722",
+      "id": "2026-10-01:entry_added:Bojenoiu Aurel:720",
       "date": "2026-10-01",
       "kind": "entry_added",
       "politician": "Bojenoiu Aurel",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=4785"
     },
     {
-      "id": "2026-10-01:entry_added:Cioflină Dumitru:642",
+      "id": "2026-10-01:entry_added:Cioflină Dumitru:640",
       "date": "2026-10-01",
       "kind": "entry_added",
       "politician": "Cioflină Dumitru",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=4095"
     },
     {
-      "id": "2026-10-01:entry_added:Costache Ionel-Cristian:622",
+      "id": "2026-10-01:entry_added:Costache Ionel-Cristian:620",
       "date": "2026-10-01",
       "kind": "entry_added",
       "politician": "Costache Ionel-Cristian",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=3972"
     },
     {
-      "id": "2026-10-01:entry_added:Csáka Pál:755",
+      "id": "2026-10-01:entry_added:Csáka Pál:753",
       "date": "2026-10-01",
       "kind": "entry_added",
       "politician": "Csáka Pál",
       "source_url": "https://locale2020.bec.ro/wp-content/uploads/2020/08/HR.xls"
     },
     {
-      "id": "2026-10-01:entry_added:Cutean Vasile Emilian:639",
+      "id": "2026-10-01:entry_added:Cutean Vasile Emilian:637",
       "date": "2026-10-01",
       "kind": "entry_added",
       "politician": "Cutean Vasile Emilian",
       "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/57931"
     },
     {
-      "id": "2026-10-01:entry_added:Dascălu Viorel:618",
+      "id": "2026-10-01:entry_added:Dascălu Viorel:616",
       "date": "2026-10-01",
       "kind": "entry_added",
       "politician": "Dascălu Viorel",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=3316"
     },
     {
-      "id": "2026-10-01:entry_added:Dăneșan Ioan-Dorin:623",
+      "id": "2026-10-01:entry_added:Dăneșan Ioan-Dorin:621",
       "date": "2026-10-01",
       "kind": "entry_added",
       "politician": "Dăneșan Ioan-Dorin",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=3960"
     },
     {
-      "id": "2026-10-01:entry_added:Deaconu Lelioara:632",
+      "id": "2026-10-01:entry_added:Deaconu Lelioara:630",
       "date": "2026-10-01",
       "kind": "entry_added",
       "politician": "Deaconu Lelioara",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=5146"
     },
     {
-      "id": "2026-10-01:entry_added:Dicu Nicolae:624",
+      "id": "2026-10-01:entry_added:Dicu Nicolae:622",
       "date": "2026-10-01",
       "kind": "entry_added",
       "politician": "Dicu Nicolae",
       "source_url": "https://dm.primariavl.ro/dm/2004/hotarari.nsf/vwHotarariByAn/4F7683A37795F64BC22573FE004AAAC7/%24FILE/hotararea%20118%20-iulie%202004.htm"
     },
     {
-      "id": "2026-10-01:entry_added:Hojda Samson:716",
+      "id": "2026-10-01:entry_added:Hojda Samson:714",
       "date": "2026-10-01",
       "kind": "entry_added",
       "politician": "Hojda Samson",
       "source_url": "https://emol.ro/pluginfile.php/1/local_emol/statut_ro/2855/1.1%20STATUT%20Comuna%20Periam.pdf"
     },
     {
-      "id": "2026-10-01:entry_added:Ispas Gheorghe:717",
+      "id": "2026-10-01:entry_added:Ispas Gheorghe:715",
       "date": "2026-10-01",
       "kind": "entry_added",
       "politician": "Ispas Gheorghe",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=2272"
     },
     {
-      "id": "2026-10-01:entry_added:Lungu Cristina:615",
+      "id": "2026-10-01:entry_added:Lungu Cristina:613",
       "date": "2026-10-01",
       "kind": "entry_added",
       "politician": "Lungu Cristina",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=8988"
     },
     {
-      "id": "2026-10-01:entry_added:Mayer Marian:619",
+      "id": "2026-10-01:entry_added:Mayer Marian:617",
       "date": "2026-10-01",
       "kind": "entry_added",
       "politician": "Mayer Marian",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=2766"
     },
     {
-      "id": "2026-10-01:entry_added:Miculescu Ioan Cornel:620",
+      "id": "2026-10-01:entry_added:Miculescu Ioan Cornel:618",
       "date": "2026-10-01",
       "kind": "entry_added",
       "politician": "Miculescu Ioan Cornel",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=1951"
     },
     {
-      "id": "2026-10-01:entry_added:Mihai Marinaș:718",
+      "id": "2026-10-01:entry_added:Mihai Marinaș:716",
       "date": "2026-10-01",
       "kind": "entry_added",
       "politician": "Mihai Marinaș",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=4156"
     },
     {
-      "id": "2026-10-01:entry_added:Negreț Ioan:625",
+      "id": "2026-10-01:entry_added:Negreț Ioan:623",
       "date": "2026-10-01",
       "kind": "entry_added",
       "politician": "Negreț Ioan",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=4359"
     },
     {
-      "id": "2026-10-01:entry_added:Obrejan Radu-Iulian:759",
+      "id": "2026-10-01:entry_added:Obrejan Radu-Iulian:757",
       "date": "2026-10-01",
       "kind": "entry_added",
       "politician": "Obrejan Radu-Iulian",
       "source_url": "https://www.arr.ro/files/info-utile/transport%20marfa/marfuri.pdf"
     },
     {
-      "id": "2026-10-01:entry_added:Pîrvulescu Virgil:809",
+      "id": "2026-10-01:entry_added:Pîrvulescu Virgil:807",
       "date": "2026-10-01",
       "kind": "entry_added",
       "politician": "Pîrvulescu Virgil",
       "source_url": "https://old.integritate.eu/Comunicate.aspx?NewsID=3183&PID=20"
     },
     {
-      "id": "2026-10-01:entry_added:Rusan Vintilă:719",
+      "id": "2026-10-01:entry_added:Rusan Vintilă:717",
       "date": "2026-10-01",
       "kind": "entry_added",
       "politician": "Rusan Vintilă",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=5026"
     },
     {
-      "id": "2026-10-01:entry_added:Snae Florin:806",
+      "id": "2026-10-01:entry_added:Snae Florin:804",
       "date": "2026-10-01",
       "kind": "entry_added",
       "politician": "Snae Florin",
       "source_url": "https://old.integritate.eu/Comunicate.aspx?Action=1&M=NewsV2&NewsId=3147&PID=20&currentPage=7"
     },
     {
-      "id": "2026-10-01:entry_added:Stelian Traian:805",
+      "id": "2026-10-01:entry_added:Stelian Traian:803",
       "date": "2026-10-01",
       "kind": "entry_added",
       "politician": "Stelian Traian",
       "source_url": "https://old.integritate.eu/Comunicate.aspx?Action=1&M=NewsV2&NewsId=3147&PID=20&currentPage=7"
     },
     {
-      "id": "2026-10-01:entry_added:Tătar Ioan:807",
+      "id": "2026-10-01:entry_added:Tătar Ioan:805",
       "date": "2026-10-01",
       "kind": "entry_added",
       "politician": "Tătar Ioan",
       "source_url": "https://old.integritate.eu/Comunicate.aspx?Action=1&M=NewsV2&NewsId=3147&PID=20&currentPage=7"
     },
     {
-      "id": "2026-10-01:entry_added:Tătar Nistor:808",
+      "id": "2026-10-01:entry_added:Tătar Nistor:806",
       "date": "2026-10-01",
       "kind": "entry_added",
       "politician": "Tătar Nistor",
       "source_url": "https://old.integritate.eu/Comunicate.aspx?Action=1&M=NewsV2&NewsId=3147&PID=20&currentPage=7"
     },
     {
-      "id": "2026-10-01:entry_added:Țicheriu Ion:643",
+      "id": "2026-10-01:entry_added:Țicheriu Ion:641",
       "date": "2026-10-01",
       "kind": "entry_added",
       "politician": "Țicheriu Ion",
       "source_url": "https://www.acor.ro/comune-membre-acor-caras-severin/"
     },
     {
-      "id": "2026-10-01:entry_added:Ungureanu Daniel:720",
+      "id": "2026-10-01:entry_added:Ungureanu Daniel:718",
       "date": "2026-10-01",
       "kind": "entry_added",
       "politician": "Ungureanu Daniel",
       "source_url": "https://www.cjarges.ro/web/corbeni/ungureanu-daniel1"
     },
     {
-      "id": "2026-09-30:entry_added:Alexandru Lucian Igrișan:790",
+      "id": "2026-09-30:entry_added:Alexandru Lucian Igrișan:788",
       "date": "2026-09-30",
       "kind": "entry_added",
       "politician": "Alexandru Lucian Igrișan",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=11635"
     },
     {
-      "id": "2026-09-30:entry_added:Biserică Nicu:745",
+      "id": "2026-09-30:entry_added:Biserică Nicu:743",
       "date": "2026-09-30",
       "kind": "entry_added",
       "politician": "Biserică Nicu",
       "source_url": "https://www.ziuaconstanta.ro/images/stories/2024/07/01/DANIELA/sit-contrib-electorale-chelt-elect-competitori-aleg-loc-10-05-08-06-2024-site.pdf"
     },
     {
-      "id": "2026-09-30:entry_added:Butacu Simona Valentina:744",
+      "id": "2026-09-30:entry_added:Butacu Simona Valentina:742",
       "date": "2026-09-30",
       "kind": "entry_added",
       "politician": "Butacu Simona Valentina",
       "source_url": "https://integritate.eu/incidente-de-integritate-2-persoane-prevazute-de-legea-nr-176-2010-2/"
     },
     {
-      "id": "2026-09-30:entry_added:Chirciu Gheorghe:746",
+      "id": "2026-09-30:entry_added:Chirciu Gheorghe:744",
       "date": "2026-09-30",
       "kind": "entry_added",
       "politician": "Chirciu Gheorghe",
       "source_url": "https://integritate.eu/incidente-de-integritate-12-persoane-prevazute-de-legea-nr-176-2010/"
     },
     {
-      "id": "2026-09-30:entry_added:Ciotoianu Marian:742",
+      "id": "2026-09-30:entry_added:Ciotoianu Marian:740",
       "date": "2026-09-30",
       "kind": "entry_added",
       "politician": "Ciotoianu Marian",
       "source_url": "https://integritate.eu/incidente-de-integritate-7-alesi-locali-4/"
     },
     {
-      "id": "2026-09-30:entry_added:Ilie Gherman:791",
+      "id": "2026-09-30:entry_added:Ilie Gherman:789",
       "date": "2026-09-30",
       "kind": "entry_added",
       "politician": "Ilie Gherman",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=9651"
     },
     {
-      "id": "2026-09-30:entry_added:Ion Aliman:793",
+      "id": "2026-09-30:entry_added:Ion Aliman:791",
       "date": "2026-09-30",
       "kind": "entry_added",
       "politician": "Ion Aliman",
       "source_url": "https://locale2016.bec.ro/wp-content/uploads/2016/06/SIAL2016_Mandate_Nivel_P1.xlsx"
     },
     {
-      "id": "2026-09-30:entry_added:Păunică Adriana:743",
+      "id": "2026-09-30:entry_added:Păunică Adriana:741",
       "date": "2026-09-30",
       "kind": "entry_added",
       "politician": "Păunică Adriana",
       "source_url": "https://integritate.eu/incidente-de-integritate-8-persoane-prevazute-de-legea-nr-176-2010-3/"
     },
     {
-      "id": "2026-09-30:entry_added:Petru Ungur:794",
+      "id": "2026-09-30:entry_added:Petru Ungur:792",
       "date": "2026-09-30",
       "kind": "entry_added",
       "politician": "Petru Ungur",
       "source_url": "https://locale2016.bec.ro/wp-content/uploads/2016/06/SIAL2016_Mandate_Nivel_P1.xlsx"
     },
     {
-      "id": "2026-09-30:entry_added:Vasile Raica:792",
+      "id": "2026-09-30:entry_added:Vasile Raica:790",
       "date": "2026-09-30",
       "kind": "entry_added",
       "politician": "Vasile Raica",
       "source_url": "https://www.acor.ro/distinctii-acor/"
     },
     {
-      "id": "2026-09-29:entry_added:Achim Ionel:555",
+      "id": "2026-09-29:entry_added:Achim Ionel:553",
       "date": "2026-09-29",
       "kind": "entry_added",
       "politician": "Achim Ionel",
       "source_url": "https://integritate.eu/incidente-de-integritate-13-alesi-locali/"
     },
     {
-      "id": "2026-09-29:entry_added:Andone Ion:533",
+      "id": "2026-09-29:entry_added:Andone Ion:531",
       "date": "2026-09-29",
       "kind": "entry_added",
       "politician": "Andone Ion",
       "source_url": "https://integritate.eu/incidente-de-integritate-7-alesi-locali-2/"
     },
     {
-      "id": "2026-09-29:entry_added:Antochi Adrian:561",
+      "id": "2026-09-29:entry_added:Antochi Adrian:559",
       "date": "2026-09-29",
       "kind": "entry_added",
       "politician": "Antochi Adrian",
       "source_url": "https://integritate.eu/incidente-de-integritate-10-alesi-locali-2/"
     },
     {
-      "id": "2026-09-29:entry_added:Bălan Viorel:538",
+      "id": "2026-09-29:entry_added:Bălan Viorel:536",
       "date": "2026-09-29",
       "kind": "entry_added",
       "politician": "Bălan Viorel",
       "source_url": "https://integritate.eu/incidente-de-integritate-10-alesi-locali/"
     },
     {
-      "id": "2026-09-29:entry_added:Blejan Mihăiță-George:562",
+      "id": "2026-09-29:entry_added:Blejan Mihăiță-George:560",
       "date": "2026-09-29",
       "kind": "entry_added",
       "politician": "Blejan Mihăiță-George",
       "source_url": "https://integritate.eu/incidente-de-integritate-10-alesi-locali-2/"
     },
     {
-      "id": "2026-09-29:entry_added:Bradea Grigore:560",
+      "id": "2026-09-29:entry_added:Bradea Grigore:558",
       "date": "2026-09-29",
       "kind": "entry_added",
       "politician": "Bradea Grigore",
       "source_url": "https://integritate.eu/incidente-de-integritate-10-alesi-locali-2/"
     },
     {
-      "id": "2026-09-29:entry_added:Cândulețiu Daniel:545",
+      "id": "2026-09-29:entry_added:Cândulețiu Daniel:543",
       "date": "2026-09-29",
       "kind": "entry_added",
       "politician": "Cândulețiu Daniel",
       "source_url": "https://integritate.eu/incidente-de-integritate-13-alesi-locali-2/"
     },
     {
-      "id": "2026-09-29:entry_added:Cojocaru Gicu:540",
+      "id": "2026-09-29:entry_added:Cojocaru Gicu:538",
       "date": "2026-09-29",
       "kind": "entry_added",
       "politician": "Cojocaru Gicu",
       "source_url": "https://old.integritate.eu/Comunicate.aspx?Action=1&M=NewsV2&NewsId=3193&PID=20&currentPage=6"
     },
     {
-      "id": "2026-09-29:entry_added:Culcă Istrate:552",
+      "id": "2026-09-29:entry_added:Culcă Istrate:550",
       "date": "2026-09-29",
       "kind": "entry_added",
       "politician": "Culcă Istrate",
       "source_url": "https://integritate.eu/incidente-de-integritate-13-alesi-locali-2/"
     },
     {
-      "id": "2026-09-29:entry_added:Drugan Petru:527",
+      "id": "2026-09-29:entry_added:Drugan Petru:525",
       "date": "2026-09-29",
       "kind": "entry_added",
       "politician": "Drugan Petru",
       "source_url": "https://integritate.eu/incidente-de-integritate-16-alesi-locali/"
     },
     {
-      "id": "2026-09-29:entry_added:Duma Ovidiu Marius:570",
+      "id": "2026-09-29:entry_added:Duma Ovidiu Marius:568",
       "date": "2026-09-29",
       "kind": "entry_added",
       "politician": "Duma Ovidiu Marius",
       "source_url": "https://integritate.eu/incidente-de-integritate-10-persoane-prevazute-de-legea-nr-176-2010/"
     },
     {
-      "id": "2026-09-29:entry_added:Grasu Adrian-Nicolae:554",
+      "id": "2026-09-29:entry_added:Grasu Adrian-Nicolae:552",
       "date": "2026-09-29",
       "kind": "entry_added",
       "politician": "Grasu Adrian-Nicolae",
       "source_url": "https://integritate.eu/incidente-de-integritate-13-alesi-locali/"
     },
     {
-      "id": "2026-09-29:entry_added:Heler Sandu:530",
+      "id": "2026-09-29:entry_added:Heler Sandu:528",
       "date": "2026-09-29",
       "kind": "entry_added",
       "politician": "Heler Sandu",
       "source_url": "https://integritate.eu/incidente-de-integritate-7-alesi-locali-2/"
     },
     {
-      "id": "2026-09-29:entry_added:Hibais Leontin Dorin:544",
+      "id": "2026-09-29:entry_added:Hibais Leontin Dorin:542",
       "date": "2026-09-29",
       "kind": "entry_added",
       "politician": "Hibais Leontin Dorin",
       "source_url": "https://integritate.eu/incidente-de-integritate-13-alesi-locali-2/"
     },
     {
-      "id": "2026-09-29:entry_added:Hrițcușoru Fănică:551",
+      "id": "2026-09-29:entry_added:Hrițcușoru Fănică:549",
       "date": "2026-09-29",
       "kind": "entry_added",
       "politician": "Hrițcușoru Fănică",
       "source_url": "https://integritate.eu/incidente-de-integritate-13-alesi-locali-2/"
     },
     {
-      "id": "2026-09-29:entry_added:Hulea Ecaterina:536",
+      "id": "2026-09-29:entry_added:Hulea Ecaterina:534",
       "date": "2026-09-29",
       "kind": "entry_added",
       "politician": "Hulea Ecaterina",
       "source_url": "https://integritate.eu/incidente-de-integritate-7-alesi-locali-2/"
     },
     {
-      "id": "2026-09-29:entry_added:Lungu Victor:549",
+      "id": "2026-09-29:entry_added:Lungu Victor:547",
       "date": "2026-09-29",
       "kind": "entry_added",
       "politician": "Lungu Victor",
       "source_url": "https://integritate.eu/incidente-de-integritate-13-alesi-locali-2/"
     },
     {
-      "id": "2026-09-29:entry_added:Lupu Vasile:539",
+      "id": "2026-09-29:entry_added:Lupu Vasile:537",
       "date": "2026-09-29",
       "kind": "entry_added",
       "politician": "Lupu Vasile",
       "source_url": "https://old.integritate.eu/Comunicate.aspx?Action=1&M=NewsV2&NewsId=3193&PID=20&currentPage=6"
     },
     {
-      "id": "2026-09-29:entry_added:Mareș Florin:550",
+      "id": "2026-09-29:entry_added:Mareș Florin:548",
       "date": "2026-09-29",
       "kind": "entry_added",
       "politician": "Mareș Florin",
       "source_url": "https://integritate.eu/incidente-de-integritate-13-alesi-locali-2/"
     },
     {
-      "id": "2026-09-29:entry_added:Marghiolescu Lucia-Nicoleta:535",
+      "id": "2026-09-29:entry_added:Marghiolescu Lucia-Nicoleta:533",
       "date": "2026-09-29",
       "kind": "entry_added",
       "politician": "Marghiolescu Lucia-Nicoleta",
       "source_url": "https://integritate.eu/incidente-de-integritate-7-alesi-locali-2/"
     },
     {
-      "id": "2026-09-29:entry_added:Martin Eugen:563",
+      "id": "2026-09-29:entry_added:Martin Eugen:561",
       "date": "2026-09-29",
       "kind": "entry_added",
       "politician": "Martin Eugen",
       "source_url": "https://integritate.eu/incidente-de-integritate-10-alesi-locali-2/"
     },
     {
-      "id": "2026-09-29:entry_added:Mândrilaș Mihai:553",
+      "id": "2026-09-29:entry_added:Mândrilaș Mihai:551",
       "date": "2026-09-29",
       "kind": "entry_added",
       "politician": "Mândrilaș Mihai",
       "source_url": "https://integritate.eu/incidente-de-integritate-13-alesi-locali/"
     },
     {
-      "id": "2026-09-29:entry_added:Mihuț Gavril:543",
+      "id": "2026-09-29:entry_added:Mihuț Gavril:541",
       "date": "2026-09-29",
       "kind": "entry_added",
       "politician": "Mihuț Gavril",
       "source_url": "https://integritate.eu/incidente-de-integritate-13-alesi-locali-2/"
     },
     {
-      "id": "2026-09-29:entry_added:Mincan Marin:546",
+      "id": "2026-09-29:entry_added:Mincan Marin:544",
       "date": "2026-09-29",
       "kind": "entry_added",
       "politician": "Mincan Marin",
       "source_url": "https://integritate.eu/incidente-de-integritate-13-alesi-locali-2/"
     },
     {
-      "id": "2026-09-29:entry_added:Necula Samoilă:528",
+      "id": "2026-09-29:entry_added:Necula Samoilă:526",
       "date": "2026-09-29",
       "kind": "entry_added",
       "politician": "Necula Samoilă",
       "source_url": "https://integritate.eu/incidente-de-integritate-16-alesi-locali/"
     },
     {
-      "id": "2026-09-29:entry_added:Necula Valentin:556",
+      "id": "2026-09-29:entry_added:Necula Valentin:554",
       "date": "2026-09-29",
       "kind": "entry_added",
       "politician": "Necula Valentin",
       "source_url": "https://integritate.eu/incidente-de-integritate-13-alesi-locali/"
     },
     {
-      "id": "2026-09-29:entry_added:Niță Marius Daniel:537",
+      "id": "2026-09-29:entry_added:Niță Marius Daniel:535",
       "date": "2026-09-29",
       "kind": "entry_added",
       "politician": "Niță Marius Daniel",
       "source_url": "https://integritate.eu/incidente-de-integritate-10-alesi-locali/"
     },
     {
-      "id": "2026-09-29:entry_added:Novac Vasile:518",
+      "id": "2026-09-29:entry_added:Novac Vasile:516",
       "date": "2026-09-29",
       "kind": "entry_added",
       "politician": "Novac Vasile",
       "source_url": "https://integritate.eu/incidente-de-integritate-4-alesi-locali/"
     },
     {
-      "id": "2026-09-29:entry_added:Paliță Daniel:558",
+      "id": "2026-09-29:entry_added:Paliță Daniel:556",
       "date": "2026-09-29",
       "kind": "entry_added",
       "politician": "Paliță Daniel",
       "source_url": "https://integritate.eu/incidente-de-integritate-13-alesi-locali/"
     },
     {
-      "id": "2026-09-29:entry_added:Pavel Petre:525",
+      "id": "2026-09-29:entry_added:Pavel Petre:523",
       "date": "2026-09-29",
       "kind": "entry_added",
       "politician": "Pavel Petre",
       "source_url": "https://integritate.eu/incidente-de-integritate-16-alesi-locali/"
     },
     {
-      "id": "2026-09-29:entry_added:Popescu Ionuț-Gabriel:547",
+      "id": "2026-09-29:entry_added:Popescu Ionuț-Gabriel:545",
       "date": "2026-09-29",
       "kind": "entry_added",
       "politician": "Popescu Ionuț-Gabriel",
       "source_url": "https://integritate.eu/incidente-de-integritate-13-alesi-locali-2/"
     },
     {
-      "id": "2026-09-29:entry_added:Preoțescu Marian:534",
+      "id": "2026-09-29:entry_added:Preoțescu Marian:532",
       "date": "2026-09-29",
       "kind": "entry_added",
       "politician": "Preoțescu Marian",
       "source_url": "https://integritate.eu/incidente-de-integritate-7-alesi-locali-2/"
     },
     {
-      "id": "2026-09-29:entry_added:Rotaru Gheorghe:517",
+      "id": "2026-09-29:entry_added:Rotaru Gheorghe:515",
       "date": "2026-09-29",
       "kind": "entry_added",
       "politician": "Rotaru Gheorghe",
       "source_url": "https://integritate.eu/incidente-de-integritate-4-alesi-locali/"
     },
     {
-      "id": "2026-09-29:entry_added:Rugină Maria Tereza:567",
+      "id": "2026-09-29:entry_added:Rugină Maria Tereza:565",
       "date": "2026-09-29",
       "kind": "entry_added",
       "politician": "Rugină Maria Tereza",
       "source_url": "https://integritate.eu/incidente-de-integritate-7-alesi-locali-3/"
     },
     {
-      "id": "2026-09-29:entry_added:Simion Ionuț Stelian:521",
+      "id": "2026-09-29:entry_added:Simion Ionuț Stelian:519",
       "date": "2026-09-29",
       "kind": "entry_added",
       "politician": "Simion Ionuț Stelian",
       "source_url": "https://integritate.eu/incidente-de-integritate-7-alesi-locali/"
     },
     {
-      "id": "2026-09-29:entry_added:Solomencu Ciprian:542",
+      "id": "2026-09-29:entry_added:Solomencu Ciprian:540",
       "date": "2026-09-29",
       "kind": "entry_added",
       "politician": "Solomencu Ciprian",
       "source_url": "https://integritate.eu/incidente-de-integritate-13-alesi-locali-2/"
     },
     {
-      "id": "2026-09-29:entry_added:Ștefănescu Mihail:557",
+      "id": "2026-09-29:entry_added:Ștefănescu Mihail:555",
       "date": "2026-09-29",
       "kind": "entry_added",
       "politician": "Ștefănescu Mihail",
       "source_url": "https://integritate.eu/incidente-de-integritate-13-alesi-locali/"
     },
     {
-      "id": "2026-09-29:entry_added:Teodorescu Sergiu:548",
+      "id": "2026-09-29:entry_added:Teodorescu Sergiu:546",
       "date": "2026-09-29",
       "kind": "entry_added",
       "politician": "Teodorescu Sergiu",
       "source_url": "https://integritate.eu/incidente-de-integritate-13-alesi-locali-2/"
     },
     {
-      "id": "2026-09-29:entry_added:Toader Vasile:526",
+      "id": "2026-09-29:entry_added:Toader Vasile:524",
       "date": "2026-09-29",
       "kind": "entry_added",
       "politician": "Toader Vasile",
       "source_url": "https://integritate.eu/incidente-de-integritate-16-alesi-locali/"
     },
     {
-      "id": "2026-09-29:entry_added:Tudora Dorin:559",
+      "id": "2026-09-29:entry_added:Tudora Dorin:557",
       "date": "2026-09-29",
       "kind": "entry_added",
       "politician": "Tudora Dorin",
       "source_url": "https://integritate.eu/incidente-de-integritate-10-alesi-locali-2/"
     },
     {
-      "id": "2026-09-29:entry_added:Vatamanu Ionel:519",
+      "id": "2026-09-29:entry_added:Vatamanu Ionel:517",
       "date": "2026-09-29",
       "kind": "entry_added",
       "politician": "Vatamanu Ionel",
       "source_url": "https://integritate.eu/incidente-de-integritate-7-alesi-locali/"
     },
     {
-      "id": "2026-09-29:entry_added:Vezeteu Ioan:532",
+      "id": "2026-09-29:entry_added:Vezeteu Ioan:530",
       "date": "2026-09-29",
       "kind": "entry_added",
       "politician": "Vezeteu Ioan",
       "source_url": "https://integritate.eu/incidente-de-integritate-7-alesi-locali-2/"
     },
     {
-      "id": "2026-09-29:entry_added:Vizitiu Ion:541",
+      "id": "2026-09-29:entry_added:Vizitiu Ion:539",
       "date": "2026-09-29",
       "kind": "entry_added",
       "politician": "Vizitiu Ion",
       "source_url": "https://integritate.eu/incidente-de-integritate-13-alesi-locali-2/"
     },
     {
-      "id": "2026-09-28:entry_added:Adrian Sabin Neag:778",
+      "id": "2026-09-28:entry_added:Adrian Sabin Neag:776",
       "date": "2026-09-28",
       "kind": "entry_added",
       "politician": "Adrian Sabin Neag",
       "source_url": "https://portal.just.ro/42/Documents/LIST%C4%82%2006.10.2025-SALA%203.pdf"
     },
     {
-      "id": "2026-09-28:entry_added:Bocănel Marian:818",
+      "id": "2026-09-28:entry_added:Bocănel Marian:816",
       "date": "2026-09-28",
       "kind": "entry_added",
       "politician": "Bocănel Marian",
       "source_url": "https://old.integritate.eu/Comunicate.aspx?Action=1&M=NewsV2&NewsId=3027&PID=20&currentPage=8"
     },
     {
-      "id": "2026-09-28:entry_added:Buzdugan Dumitru Florin:516",
+      "id": "2026-09-28:entry_added:Buzdugan Dumitru Florin:514",
       "date": "2026-09-28",
       "kind": "entry_added",
       "politician": "Buzdugan Dumitru Florin",
       "source_url": "https://integritate.eu/incidente-de-integritate-18-persoane-prevazute-de-legea-nr-176-2010/"
     },
     {
-      "id": "2026-09-28:entry_added:Cătălin George Muntean:769",
+      "id": "2026-09-28:entry_added:Cătălin George Muntean:767",
       "date": "2026-09-28",
       "kind": "entry_added",
       "politician": "Cătălin George Muntean",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=8242"
     },
     {
-      "id": "2026-09-28:entry_added:Cosmin Ioan Leancu:779",
+      "id": "2026-09-28:entry_added:Cosmin Ioan Leancu:777",
       "date": "2026-09-28",
       "kind": "entry_added",
       "politician": "Cosmin Ioan Leancu",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=8242"
     },
     {
-      "id": "2026-09-28:entry_added:Cristinel Paltin:775",
+      "id": "2026-09-28:entry_added:Cristinel Paltin:773",
       "date": "2026-09-28",
       "kind": "entry_added",
       "politician": "Cristinel Paltin",
       "source_url": "https://acorbrasov.ro/comune-membre-acor/"
     },
     {
-      "id": "2026-09-28:entry_added:Dinu Iancu-Sălăjanu:760",
+      "id": "2026-09-28:entry_added:Dinu Iancu-Sălăjanu:758",
       "date": "2026-09-28",
       "kind": "entry_added",
       "politician": "Dinu Iancu-Sălăjanu",
       "source_url": "https://www.cjsj.ro/index.php/consiliul-judetean/conducerea-consiliului-judetean?id=55&view=article"
     },
     {
-      "id": "2026-09-28:entry_added:Dragoș Romulus Crăciun:770",
+      "id": "2026-09-28:entry_added:Dragoș Romulus Crăciun:768",
       "date": "2026-09-28",
       "kind": "entry_added",
       "politician": "Dragoș Romulus Crăciun",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=8242"
     },
     {
-      "id": "2026-09-28:entry_added:Gavril Matei:773",
+      "id": "2026-09-28:entry_added:Gavril Matei:771",
       "date": "2026-09-28",
       "kind": "entry_added",
       "politician": "Gavril Matei",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=8242"
     },
     {
-      "id": "2026-09-28:entry_added:Gheorghe Claudiu Cornea:774",
+      "id": "2026-09-28:entry_added:Gheorghe Claudiu Cornea:772",
       "date": "2026-09-28",
       "kind": "entry_added",
       "politician": "Gheorghe Claudiu Cornea",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=8242"
     },
     {
-      "id": "2026-09-28:entry_added:Hopșa Adrian Florin:747",
+      "id": "2026-09-28:entry_added:Hopșa Adrian Florin:745",
       "date": "2026-09-28",
       "kind": "entry_added",
       "politician": "Hopșa Adrian Florin",
       "source_url": "https://integritate.eu/fals-in-declaratii-nedeclarare-venituri-in-cuantum-total-de-peste-480-000-lei/"
     },
     {
-      "id": "2026-09-28:entry_added:Ioan Iancu Boeriu:776",
+      "id": "2026-09-28:entry_added:Ioan Iancu Boeriu:774",
       "date": "2026-09-28",
       "kind": "entry_added",
       "politician": "Ioan Iancu Boeriu",
       "source_url": "https://beclocale2012.roaep.ro/DOCUMENTE%20BEC/REZULTATE%20FINALE/PDF/Primari/P_lista_moc.pdf"
     },
     {
-      "id": "2026-09-28:entry_added:Ion Șerban:787",
+      "id": "2026-09-28:entry_added:Ion Șerban:785",
       "date": "2026-09-28",
       "kind": "entry_added",
       "politician": "Ion Șerban",
       "source_url": "https://portal.just.ro/64/Documents/lista%20sedinta%2027.09.2022%20-%20penal.pdf"
     },
     {
-      "id": "2026-09-28:entry_added:Janos Deszke:817",
+      "id": "2026-09-28:entry_added:Janos Deszke:815",
       "date": "2026-09-28",
       "kind": "entry_added",
       "politician": "Janos Deszke",
       "source_url": "https://old.integritate.eu/Comunicate.aspx?Action=1&M=NewsV2&NewsId=3027&PID=20&currentPage=8"
     },
     {
-      "id": "2026-09-28:entry_added:Lungu Bordea Petru:813",
+      "id": "2026-09-28:entry_added:Lungu Bordea Petru:811",
       "date": "2026-09-28",
       "kind": "entry_added",
       "politician": "Lungu Bordea Petru",
       "source_url": "https://old.integritate.eu/Comunicate.aspx?Action=1&M=NewsV2&NewsId=2734&PID=20&currentPage=48"
     },
     {
-      "id": "2026-09-28:entry_added:Morăraș Dana-Maria:750",
+      "id": "2026-09-28:entry_added:Morăraș Dana-Maria:748",
       "date": "2026-09-28",
       "kind": "entry_added",
       "politician": "Morăraș Dana-Maria",
       "source_url": "https://integritate.eu/incidente-de-integritate-12-persoane-prevazute-de-legea-nr-176-2010/"
     },
     {
-      "id": "2026-09-28:entry_added:Moțica Ana Lenuța:815",
+      "id": "2026-09-28:entry_added:Moțica Ana Lenuța:813",
       "date": "2026-09-28",
       "kind": "entry_added",
       "politician": "Moțica Ana Lenuța",
       "source_url": "https://old.integritate.eu/Comunicate.aspx?Action=1&M=NewsV2&NewsId=2788&PID=20&currentPage=16"
     },
     {
-      "id": "2026-09-28:entry_added:Negruț Costel:748",
+      "id": "2026-09-28:entry_added:Negruț Costel:746",
       "date": "2026-09-28",
       "kind": "entry_added",
       "politician": "Negruț Costel",
       "source_url": "https://integritate.eu/c-o-m-u-n-i-c-a-t-privind-primele-rezultate-ale-analizei-automate-a-declaratiilor-de-avere-si-de-interese/"
     },
     {
-      "id": "2026-09-28:entry_added:Pavel Teodor:819",
+      "id": "2026-09-28:entry_added:Pavel Teodor:817",
       "date": "2026-09-28",
       "kind": "entry_added",
       "politician": "Pavel Teodor",
       "source_url": "https://old.integritate.eu/Comunicate.aspx?Action=1&M=NewsV2&NewsId=2816&PID=20&currentPage=41"
     },
     {
-      "id": "2026-09-28:entry_added:Petru Nistor:762",
+      "id": "2026-09-28:entry_added:Petru Nistor:760",
       "date": "2026-09-28",
       "kind": "entry_added",
       "politician": "Petru Nistor",
       "source_url": "https://www.comunamalini.ro/primarie/declaratii/"
     },
     {
-      "id": "2026-09-28:entry_added:Porge Florin Ioan:810",
+      "id": "2026-09-28:entry_added:Porge Florin Ioan:808",
       "date": "2026-09-28",
       "kind": "entry_added",
       "politician": "Porge Florin Ioan",
       "source_url": "https://old.integritate.eu/Comunicate.aspx?NewsID=2783&PID=20"
     },
     {
-      "id": "2026-09-28:entry_added:Ruscovan Ioan:749",
+      "id": "2026-09-28:entry_added:Ruscovan Ioan:747",
       "date": "2026-09-28",
       "kind": "entry_added",
       "politician": "Ruscovan Ioan",
       "source_url": "https://integritate.eu/averi-nejustificate-in-cuantum-total-de-4-048-566-lei/"
     },
     {
-      "id": "2026-09-28:entry_added:Sandu Ion:814",
+      "id": "2026-09-28:entry_added:Sandu Ion:812",
       "date": "2026-09-28",
       "kind": "entry_added",
       "politician": "Sandu Ion",
       "source_url": "https://old.integritate.eu/Comunicate.aspx?Action=1&M=NewsV2&NewsId=2788&PID=20&currentPage=16"
     },
     {
-      "id": "2026-09-28:entry_added:Savu Luchian:811",
+      "id": "2026-09-28:entry_added:Savu Luchian:809",
       "date": "2026-09-28",
       "kind": "entry_added",
       "politician": "Savu Luchian",
       "source_url": "https://old.integritate.eu/Comunicate.aspx?Action=1&M=NewsV2&NewsId=2822&PID=20&currentPage=40"
     },
     {
-      "id": "2026-09-28:entry_added:Sebastian Grapă:777",
+      "id": "2026-09-28:entry_added:Sebastian Grapă:775",
       "date": "2026-09-28",
       "kind": "entry_added",
       "politician": "Sebastian Grapă",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=8242"
     },
     {
-      "id": "2026-09-28:entry_added:Sorin Hognogi:780",
+      "id": "2026-09-28:entry_added:Sorin Hognogi:778",
       "date": "2026-09-28",
       "kind": "entry_added",
       "politician": "Sorin Hognogi",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=11709"
     },
     {
-      "id": "2026-09-28:entry_added:Tănase Constantin:816",
+      "id": "2026-09-28:entry_added:Tănase Constantin:814",
       "date": "2026-09-28",
       "kind": "entry_added",
       "politician": "Tănase Constantin",
       "source_url": "https://old.integritate.eu/Comunicate.aspx?Action=1&M=NewsV2&NewsId=2984&PID=20&currentPage=10"
     },
     {
-      "id": "2026-09-28:entry_added:Valentin Olimpiu Șoneriu:771",
+      "id": "2026-09-28:entry_added:Valentin Olimpiu Șoneriu:769",
       "date": "2026-09-28",
       "kind": "entry_added",
       "politician": "Valentin Olimpiu Șoneriu",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=8242"
     },
     {
-      "id": "2026-09-28:entry_added:Vasile Ungureanu:772",
+      "id": "2026-09-28:entry_added:Vasile Ungureanu:770",
       "date": "2026-09-28",
       "kind": "entry_added",
       "politician": "Vasile Ungureanu",
       "source_url": "https://hcl.usr.ro/cjbrasov/2025/h137"
     },
     {
-      "id": "2026-09-28:entry_added:Violeta Cătălina Ionescu:761",
+      "id": "2026-09-28:entry_added:Violeta Cătălina Ionescu:759",
       "date": "2026-09-28",
       "kind": "entry_added",
       "politician": "Violeta Cătălina Ionescu",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=13349"
     },
     {
-      "id": "2026-09-28:entry_added:Virgil-Remo Mateescu:786",
+      "id": "2026-09-28:entry_added:Virgil-Remo Mateescu:784",
       "date": "2026-09-28",
       "kind": "entry_added",
       "politician": "Virgil-Remo Mateescu",
       "source_url": "https://portal.just.ro/46/Documents/Lista%20sedinta%20-%2004%20martie%202026%20-%20ora%2010.00sp.pdf"
     },
     {
-      "id": "2026-09-28:entry_added:Vișa Ionel:820",
+      "id": "2026-09-28:entry_added:Vișa Ionel:818",
       "date": "2026-09-28",
       "kind": "entry_added",
       "politician": "Vișa Ionel",
       "source_url": "https://old.integritate.eu/Comunicate.aspx?Action=1&M=NewsV2&NewsId=2859&PID=20&currentPage=35"
     },
     {
-      "id": "2026-09-28:entry_added:Vlăduți Constantin:812",
+      "id": "2026-09-28:entry_added:Vlăduți Constantin:810",
       "date": "2026-09-28",
       "kind": "entry_added",
       "politician": "Vlăduți Constantin",
@@ -40197,63 +40174,63 @@
       "source_url": "https://old.integritate.eu/Comunicate.aspx?PID=20&M=NewsV2&Action=1&NewsId=3193"
     },
     {
-      "id": "2026-09-25:entry_added:András Zoltán:490",
+      "id": "2026-09-25:entry_added:András Zoltán:488",
       "date": "2026-09-25",
       "kind": "entry_added",
       "politician": "András Zoltán",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=7875"
     },
     {
-      "id": "2026-09-25:entry_added:Angelica Ciaușu:475",
+      "id": "2026-09-25:entry_added:Angelica Ciaușu:473",
       "date": "2026-09-25",
       "kind": "entry_added",
       "politician": "Angelica Ciaușu",
       "source_url": "https://www.comunacostuleni.ro/ari_afisare_document.php?document=42852"
     },
     {
-      "id": "2026-09-25:entry_added:Aurel Miclea:478",
+      "id": "2026-09-25:entry_added:Aurel Miclea:476",
       "date": "2026-09-25",
       "kind": "entry_added",
       "politician": "Aurel Miclea",
       "source_url": "https://beclocale2008.roaep.ro/documm/locale_2008/Pales_moc1.pdf"
     },
     {
-      "id": "2026-09-25:entry_added:Constantin Apostol:482",
+      "id": "2026-09-25:entry_added:Constantin Apostol:480",
       "date": "2026-09-25",
       "kind": "entry_added",
       "politician": "Constantin Apostol",
       "source_url": "https://locale2020.bec.ro/wp-content/uploads/2020/08/IS.xls"
     },
     {
-      "id": "2026-09-25:entry_added:Constantin Rădeanu:488",
+      "id": "2026-09-25:entry_added:Constantin Rădeanu:486",
       "date": "2026-09-25",
       "kind": "entry_added",
       "politician": "Constantin Rădeanu",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=8266"
     },
     {
-      "id": "2026-09-25:entry_added:Dan Oloeriu:486",
+      "id": "2026-09-25:entry_added:Dan Oloeriu:484",
       "date": "2026-09-25",
       "kind": "entry_added",
       "politician": "Dan Oloeriu",
       "source_url": "https://locale2020.bec.ro/wp-content/uploads/2020/08/BT.xls"
     },
     {
-      "id": "2026-09-25:entry_added:Decebal-Gabriel Bacinschi:471",
+      "id": "2026-09-25:entry_added:Decebal-Gabriel Bacinschi:470",
       "date": "2026-09-25",
       "kind": "entry_added",
       "politician": "Decebal-Gabriel Bacinschi",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=10852"
     },
     {
-      "id": "2026-09-25:entry_added:Elena Curcudel:479",
+      "id": "2026-09-25:entry_added:Elena Curcudel:477",
       "date": "2026-09-25",
       "kind": "entry_added",
       "politician": "Elena Curcudel",
       "source_url": "https://beclocale2012.roaep.ro/DOCUMENTE%20BEC/REZULTATE%20FINALE/PDF/Primari/P_lista.pdf"
     },
     {
-      "id": "2026-09-25:entry_added:Elena Marian:476",
+      "id": "2026-09-25:entry_added:Elena Marian:474",
       "date": "2026-09-25",
       "kind": "entry_added",
       "politician": "Elena Marian",
@@ -40281,13 +40258,6 @@
       "source_url": "https://integritate.eu/incidente-de-integritate-10-persoane-prevazute-de-legea-nr-176-2010/"
     },
     {
-      "id": "2026-09-25:entry_added:Ion Buzdea:469",
-      "date": "2026-09-25",
-      "kind": "entry_added",
-      "politician": "Ion Buzdea",
-      "source_url": "https://locale2024.bec.ro/wp-content/uploads/2024/06/Candidaturi_locale_2024.xlsx"
-    },
-    {
       "id": "2026-09-25:entry_added:Iosif Kiss:484",
       "date": "2026-09-25",
       "kind": "entry_added",
@@ -40295,14 +40265,14 @@
       "source_url": "https://beclocale2012.roaep.ro/DOCUMENTE%20BEC/REZULTATE%20FINALE/PDF/Primari/P_lista.pdf"
     },
     {
-      "id": "2026-09-25:entry_added:Kelemen Zoltan:483",
+      "id": "2026-09-25:entry_added:Kelemen Zoltan:481",
       "date": "2026-09-25",
       "kind": "entry_added",
       "politician": "Kelemen Zoltan",
       "source_url": "https://locale2020.bec.ro/wp-content/uploads/2020/08/BH.xls"
     },
     {
-      "id": "2026-09-25:entry_added:Liviu-Cristian Negoiță:495",
+      "id": "2026-09-25:entry_added:Liviu-Cristian Negoiță:493",
       "date": "2026-09-25",
       "kind": "entry_added",
       "politician": "Liviu-Cristian Negoiță",
@@ -40316,42 +40286,35 @@
       "source_url": "https://old.integritate.eu/Comunicate.aspx?PID=20&M=NewsV2&Action=1&NewsId=3183"
     },
     {
-      "id": "2026-09-25:entry_added:Marin Puchin:473",
-      "date": "2026-09-25",
-      "kind": "entry_added",
-      "politician": "Marin Puchin",
-      "source_url": "https://beclocale2012.roaep.ro/DOCUMENTE%20BEC/REZULTATE%20FINALE/PDF/Primari/P_lista.pdf"
-    },
-    {
-      "id": "2026-09-25:entry_added:Mihăiță-Gabriel Troacă:491",
+      "id": "2026-09-25:entry_added:Mihăiță-Gabriel Troacă:489",
       "date": "2026-09-25",
       "kind": "entry_added",
       "politician": "Mihăiță-Gabriel Troacă",
       "source_url": "https://www.cjgorj.ro/Date%20site/Sedinte%20Consiliu/25.05.2026%20-%20Adoptate/134.%20HCJ%20aprobare%20plan%20ISU%20PAAR%202026.pdf"
     },
     {
-      "id": "2026-09-25:entry_added:Mircea Rus:480",
+      "id": "2026-09-25:entry_added:Mircea Rus:478",
       "date": "2026-09-25",
       "kind": "entry_added",
       "politician": "Mircea Rus",
       "source_url": "https://beclocale2012.roaep.ro/DOCUMENTE%20BEC/REZULTATE%20FINALE/PDF/Primari/P_lista.pdf"
     },
     {
-      "id": "2026-09-25:entry_added:Mircea-Traian Luca:496",
+      "id": "2026-09-25:entry_added:Mircea-Traian Luca:494",
       "date": "2026-09-25",
       "kind": "entry_added",
       "politician": "Mircea-Traian Luca",
       "source_url": "https://beclocale2008.roaep.ro/documm/locale_2008/Pales_moc123.pdf"
     },
     {
-      "id": "2026-09-25:entry_added:Nicușor Drugă:477",
+      "id": "2026-09-25:entry_added:Nicușor Drugă:475",
       "date": "2026-09-25",
       "kind": "entry_added",
       "politician": "Nicușor Drugă",
       "source_url": "https://beclocale2012.roaep.ro/DOCUMENTE%20BEC/REZULTATE%20FINALE/PDF/Primari/P_lista_moc.pdf"
     },
     {
-      "id": "2026-09-25:entry_added:Nistor Boricean:470",
+      "id": "2026-09-25:entry_added:Nistor Boricean:469",
       "date": "2026-09-25",
       "kind": "entry_added",
       "politician": "Nistor Boricean",
@@ -40372,21 +40335,21 @@
       "source_url": "https://beclocale2008.roaep.ro/documm/locale_2008/Pales_moc123.pdf"
     },
     {
-      "id": "2026-09-25:entry_added:Vasile Dima:474",
+      "id": "2026-09-25:entry_added:Vasile Dima:472",
       "date": "2026-09-25",
       "kind": "entry_added",
       "politician": "Vasile Dima",
       "source_url": "https://beclocale2012.roaep.ro/DOCUMENTE%20BEC/REZULTATE%20FINALE/PDF/Primari/P_lista.pdf"
     },
     {
-      "id": "2026-09-25:entry_added:Vasile-Marin Jurj:497",
+      "id": "2026-09-25:entry_added:Vasile-Marin Jurj:495",
       "date": "2026-09-25",
       "kind": "entry_added",
       "politician": "Vasile-Marin Jurj",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=12381"
     },
     {
-      "id": "2026-09-25:entry_added:Viorel-Adrian Stan:492",
+      "id": "2026-09-25:entry_added:Viorel-Adrian Stan:490",
       "date": "2026-09-25",
       "kind": "entry_added",
       "politician": "Viorel-Adrian Stan",
@@ -40463,7 +40426,7 @@
       "source_url": "https://locale2024.bec.ro/wp-content/uploads/2024/06/Candidaturi_locale_2024.xlsx"
     },
     {
-      "id": "2026-09-24:entry_added:Suciu Mircea:737",
+      "id": "2026-09-24:entry_added:Suciu Mircea:735",
       "date": "2026-09-24",
       "kind": "entry_added",
       "politician": "Suciu Mircea",
@@ -40477,7 +40440,7 @@
       "source_url": "https://locale2024.bec.ro/wp-content/uploads/2024/06/Candidaturi_locale_2024.xlsx"
     },
     {
-      "id": "2026-09-24:entry_added:Voinea George Mugur:738",
+      "id": "2026-09-24:entry_added:Voinea George Mugur:736",
       "date": "2026-09-24",
       "kind": "entry_added",
       "politician": "Voinea George Mugur",
@@ -40491,112 +40454,112 @@
       "source_url": "https://old.integritate.eu/Comunicate.aspx?PID=20&M=NewsV2&Action=1&NewsId=3165"
     },
     {
-      "id": "2026-09-23:entry_added:Pătrășcanu Dan-Mircea:734",
+      "id": "2026-09-23:entry_added:Pătrășcanu Dan-Mircea:732",
       "date": "2026-09-23",
       "kind": "entry_added",
       "politician": "Pătrășcanu Dan-Mircea",
       "source_url": "https://poduturcului.ro/continut/fisiere/2020/11/PATRASCANU-M.-DAN-MIRCEA.pdf"
     },
     {
-      "id": "2026-09-23:entry_added:Pesek Szilárd-Zoltán:735",
+      "id": "2026-09-23:entry_added:Pesek Szilárd-Zoltán:733",
       "date": "2026-09-23",
       "kind": "entry_added",
       "politician": "Pesek Szilárd-Zoltán",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=5140"
     },
     {
-      "id": "2026-09-23:entry_added:Turba Romulus-Sebastian:736",
+      "id": "2026-09-23:entry_added:Turba Romulus-Sebastian:734",
       "date": "2026-09-23",
       "kind": "entry_added",
       "politician": "Turba Romulus-Sebastian",
       "source_url": "https://primariasighisoara.ro/portal/mures/sighisoara/portal.nsf/AllByUNID/59CCDFFE9CB0ABD6C22585D00025118F/$FILE/P.v.%20ramanere%20definitiva%20a%20candidaturilor%20bec%20nr.%203%20sighisoara.pdf"
     },
     {
-      "id": "2026-09-20:entry_added:Cornoiu Ilie:733",
+      "id": "2026-09-20:entry_added:Cornoiu Ilie:731",
       "date": "2026-09-20",
       "kind": "entry_added",
       "politician": "Cornoiu Ilie",
       "source_url": "https://cjcluj.ro/cladire-turn-complex-sportiv-proiect-blocat/"
     },
     {
-      "id": "2026-09-18:entry_added:Cornel-Nicolae Cațavei:731",
+      "id": "2026-09-18:entry_added:Cornel-Nicolae Cațavei:729",
       "date": "2026-09-18",
       "kind": "entry_added",
       "politician": "Cornel-Nicolae Cațavei",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=3480"
     },
     {
-      "id": "2026-09-18:entry_added:Sofronie Ioviță:732",
+      "id": "2026-09-18:entry_added:Sofronie Ioviță:730",
       "date": "2026-09-18",
       "kind": "entry_added",
       "politician": "Sofronie Ioviță",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=3988"
     },
     {
-      "id": "2026-09-18:entry_added:Valeriu-Pavel Tudor:730",
+      "id": "2026-09-18:entry_added:Valeriu-Pavel Tudor:728",
       "date": "2026-09-18",
       "kind": "entry_added",
       "politician": "Valeriu-Pavel Tudor",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=4569"
     },
     {
-      "id": "2026-09-17:entry_added:Emanoil-Florin Crișan:715",
+      "id": "2026-09-17:entry_added:Emanoil-Florin Crișan:713",
       "date": "2026-09-17",
       "kind": "entry_added",
       "politician": "Emanoil-Florin Crișan",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=4173"
     },
     {
-      "id": "2026-09-17:entry_added:Iordache Bostan:723",
+      "id": "2026-09-17:entry_added:Iordache Bostan:721",
       "date": "2026-09-17",
       "kind": "entry_added",
       "politician": "Iordache Bostan",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=4762"
     },
     {
-      "id": "2026-09-17:entry_added:Mihai-Radu Deac:726",
+      "id": "2026-09-17:entry_added:Mihai-Radu Deac:724",
       "date": "2026-09-17",
       "kind": "entry_added",
       "politician": "Mihai-Radu Deac",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=4935"
     },
     {
-      "id": "2026-09-17:entry_added:Vasile Butnaru:724",
+      "id": "2026-09-17:entry_added:Vasile Butnaru:722",
       "date": "2026-09-17",
       "kind": "entry_added",
       "politician": "Vasile Butnaru",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=3305"
     },
     {
-      "id": "2026-09-17:entry_added:Vasile Ștrango:714",
+      "id": "2026-09-17:entry_added:Vasile Ștrango:712",
       "date": "2026-09-17",
       "kind": "entry_added",
       "politician": "Vasile Ștrango",
       "source_url": "https://locale2020.bec.ro/wp-content/uploads/2020/08/SM.xls"
     },
     {
-      "id": "2026-09-16:entry_added:Adrian-Mihail Drăgan:711",
+      "id": "2026-09-16:entry_added:Adrian-Mihail Drăgan:709",
       "date": "2026-09-16",
       "kind": "entry_added",
       "politician": "Adrian-Mihail Drăgan",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=3916"
     },
     {
-      "id": "2026-09-16:entry_added:Gheorghe Medințu:712",
+      "id": "2026-09-16:entry_added:Gheorghe Medințu:710",
       "date": "2026-09-16",
       "kind": "entry_added",
       "politician": "Gheorghe Medințu",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=3170"
     },
     {
-      "id": "2026-09-16:entry_added:Ilie-Adrian Damian:710",
+      "id": "2026-09-16:entry_added:Ilie-Adrian Damian:708",
       "date": "2026-09-16",
       "kind": "entry_added",
       "politician": "Ilie-Adrian Damian",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=3269"
     },
     {
-      "id": "2026-09-16:entry_added:Valentin-Teodor Muntean:713",
+      "id": "2026-09-16:entry_added:Valentin-Teodor Muntean:711",
       "date": "2026-09-16",
       "kind": "entry_added",
       "politician": "Valentin-Teodor Muntean",
@@ -40645,7 +40608,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=10106"
     },
     {
-      "id": "2026-09-15:entry_added:Corneliu Savin:703",
+      "id": "2026-09-15:entry_added:Corneliu Savin:701",
       "date": "2026-09-15",
       "kind": "entry_added",
       "politician": "Corneliu Savin",
@@ -40673,14 +40636,14 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=8320"
     },
     {
-      "id": "2026-09-15:entry_added:Dinu Apăvăloaei:707",
+      "id": "2026-09-15:entry_added:Dinu Apăvăloaei:705",
       "date": "2026-09-15",
       "kind": "entry_added",
       "politician": "Dinu Apăvăloaei",
       "source_url": "https://old.integritate.eu/Comunicate.aspx?Action=1&M=NewsV2&NewsId=1315&PID=20&currentPage=187"
     },
     {
-      "id": "2026-09-15:entry_added:Dorin Meran:700",
+      "id": "2026-09-15:entry_added:Dorin Meran:698",
       "date": "2026-09-15",
       "kind": "entry_added",
       "politician": "Dorin Meran",
@@ -40694,7 +40657,7 @@
       "source_url": "https://integritate.eu/incidente-de-integritate-4-alesi-locali-3/"
     },
     {
-      "id": "2026-09-15:entry_added:Gheorghe Balâc:708",
+      "id": "2026-09-15:entry_added:Gheorghe Balâc:706",
       "date": "2026-09-15",
       "kind": "entry_added",
       "politician": "Gheorghe Balâc",
@@ -40736,7 +40699,7 @@
       "source_url": "https://static.anaf.ro/static/1/Iasi/20260220131236_anunt_ajfpiasi_20260220_320146_20-02-2026.pdf"
     },
     {
-      "id": "2026-09-15:entry_added:Iulian Stănescu:704",
+      "id": "2026-09-15:entry_added:Iulian Stănescu:702",
       "date": "2026-09-15",
       "kind": "entry_added",
       "politician": "Iulian Stănescu",
@@ -40778,7 +40741,7 @@
       "source_url": "https://integritate.eu/incidente-de-integritate-4-alesi-locali-3/"
     },
     {
-      "id": "2026-09-15:entry_added:Mureșan Sorin-Liviu:701",
+      "id": "2026-09-15:entry_added:Mureșan Sorin-Liviu:699",
       "date": "2026-09-15",
       "kind": "entry_added",
       "politician": "Mureșan Sorin-Liviu",
@@ -40792,7 +40755,7 @@
       "source_url": "https://www.cjmures.ro/Decl_int2025/Consilieri/nagy_andras_i.pdf"
     },
     {
-      "id": "2026-09-15:entry_added:Nicolaie-Dan Tăbăcaru:705",
+      "id": "2026-09-15:entry_added:Nicolaie-Dan Tăbăcaru:703",
       "date": "2026-09-15",
       "kind": "entry_added",
       "politician": "Nicolaie-Dan Tăbăcaru",
@@ -40834,7 +40797,7 @@
       "source_url": "https://integritate.eu/incidente-de-integritate-4-alesi-locali-5/"
     },
     {
-      "id": "2026-09-15:entry_added:Radu Marian:702",
+      "id": "2026-09-15:entry_added:Radu Marian:700",
       "date": "2026-09-15",
       "kind": "entry_added",
       "politician": "Radu Marian",
@@ -40897,14 +40860,14 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=8222"
     },
     {
-      "id": "2026-09-15:entry_added:Vasile Vasilca:706",
+      "id": "2026-09-15:entry_added:Vasile Vasilca:704",
       "date": "2026-09-15",
       "kind": "entry_added",
       "politician": "Vasile Vasilca",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=4978"
     },
     {
-      "id": "2026-09-15:entry_added:Virgil Teodorescu Capriș:709",
+      "id": "2026-09-15:entry_added:Virgil Teodorescu Capriș:707",
       "date": "2026-09-15",
       "kind": "entry_added",
       "politician": "Virgil Teodorescu Capriș",
@@ -41345,7 +41308,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=4355"
     },
     {
-      "id": "2026-09-13:entry_added:Buga Stelică:698",
+      "id": "2026-09-13:entry_added:Buga Stelică:696",
       "date": "2026-09-13",
       "kind": "entry_added",
       "politician": "Buga Stelică",
@@ -41366,14 +41329,14 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=5738"
     },
     {
-      "id": "2026-09-13:entry_added:Dumitrescu Aristin:699",
+      "id": "2026-09-13:entry_added:Dumitrescu Aristin:697",
       "date": "2026-09-13",
       "kind": "entry_added",
       "politician": "Dumitrescu Aristin",
       "source_url": "https://cjvalcea.ro/images/sedinte/2011/09-30/ordinea/pct4.pdf"
     },
     {
-      "id": "2026-09-13:entry_added:Florea Adriana:696",
+      "id": "2026-09-13:entry_added:Florea Adriana:694",
       "date": "2026-09-13",
       "kind": "entry_added",
       "politician": "Florea Adriana",
@@ -41408,7 +41371,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=7260"
     },
     {
-      "id": "2026-09-13:entry_added:Marius-Cătălin Stăncescu:694",
+      "id": "2026-09-13:entry_added:Marius-Cătălin Stăncescu:692",
       "date": "2026-09-13",
       "kind": "entry_added",
       "politician": "Marius-Cătălin Stăncescu",
@@ -41422,7 +41385,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=8667"
     },
     {
-      "id": "2026-09-13:entry_added:Mihai Tănjală:697",
+      "id": "2026-09-13:entry_added:Mihai Tănjală:695",
       "date": "2026-09-13",
       "kind": "entry_added",
       "politician": "Mihai Tănjală",
@@ -41436,14 +41399,14 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=8745"
     },
     {
-      "id": "2026-09-13:entry_added:Mimi Tuță:695",
+      "id": "2026-09-13:entry_added:Mimi Tuță:693",
       "date": "2026-09-13",
       "kind": "entry_added",
       "politician": "Mimi Tuță",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=1929"
     },
     {
-      "id": "2026-09-13:entry_added:Paul Rusu:693",
+      "id": "2026-09-13:entry_added:Paul Rusu:691",
       "date": "2026-09-13",
       "kind": "entry_added",
       "politician": "Paul Rusu",
@@ -41457,427 +41420,427 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=8612"
     },
     {
-      "id": "2026-09-12:entry_added:Finichiu Cristian Gabriel:692",
+      "id": "2026-09-12:entry_added:Finichiu Cristian Gabriel:690",
       "date": "2026-09-12",
       "kind": "entry_added",
       "politician": "Finichiu Cristian Gabriel",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=2827"
     },
     {
-      "id": "2026-09-11:entry_added:Florentina-Rodica Pușcău:691",
+      "id": "2026-09-11:entry_added:Florentina-Rodica Pușcău:689",
       "date": "2026-09-11",
       "kind": "entry_added",
       "politician": "Florentina-Rodica Pușcău",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=3484"
     },
     {
-      "id": "2026-09-11:entry_added:Florin Costiniu:688",
+      "id": "2026-09-11:entry_added:Florin Costiniu:686",
       "date": "2026-09-11",
       "kind": "entry_added",
       "politician": "Florin Costiniu",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=4034"
     },
     {
-      "id": "2026-09-11:entry_added:Florin Iamandei:689",
+      "id": "2026-09-11:entry_added:Florin Iamandei:687",
       "date": "2026-09-11",
       "kind": "entry_added",
       "politician": "Florin Iamandei",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=4058"
     },
     {
-      "id": "2026-09-11:entry_added:Mihail Popescu:690",
+      "id": "2026-09-11:entry_added:Mihail Popescu:688",
       "date": "2026-09-11",
       "kind": "entry_added",
       "politician": "Mihail Popescu",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=3414"
     },
     {
-      "id": "2026-09-10:entry_added:Eugen Bădălan:687",
+      "id": "2026-09-10:entry_added:Eugen Bădălan:685",
       "date": "2026-09-10",
       "kind": "entry_added",
       "politician": "Eugen Bădălan",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=3414"
     },
     {
-      "id": "2026-09-10:entry_added:Voicu Ana Gabriela:683",
+      "id": "2026-09-10:entry_added:Voicu Ana Gabriela:681",
       "date": "2026-09-10",
       "kind": "entry_added",
       "politician": "Voicu Ana Gabriela",
       "source_url": "https://www.antena3.ro/pictures/documents/194-P_lista_vve_moc.pdf"
     },
     {
-      "id": "2026-09-10:entry_added:Vulpe Ion:684",
+      "id": "2026-09-10:entry_added:Vulpe Ion:682",
       "date": "2026-09-10",
       "kind": "entry_added",
       "politician": "Vulpe Ion",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=3434"
     },
     {
-      "id": "2026-09-10:entry_added:Zevri Senol:685",
+      "id": "2026-09-10:entry_added:Zevri Senol:683",
       "date": "2026-09-10",
       "kind": "entry_added",
       "politician": "Zevri Senol",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=4895"
     },
     {
-      "id": "2026-09-10:entry_added:Zicu Petre:686",
+      "id": "2026-09-10:entry_added:Zicu Petre:684",
       "date": "2026-09-10",
       "kind": "entry_added",
       "politician": "Zicu Petre",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=2291"
     },
     {
-      "id": "2026-09-09:entry_added:Șugaru Iulian:674",
+      "id": "2026-09-09:entry_added:Șugaru Iulian:672",
       "date": "2026-09-09",
       "kind": "entry_added",
       "politician": "Șugaru Iulian",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=3883"
     },
     {
-      "id": "2026-09-09:entry_added:Titi Petrea:675",
+      "id": "2026-09-09:entry_added:Titi Petrea:673",
       "date": "2026-09-09",
       "kind": "entry_added",
       "politician": "Titi Petrea",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=3101"
     },
     {
-      "id": "2026-09-09:entry_added:Truță Enea Ioan:678",
+      "id": "2026-09-09:entry_added:Truță Enea Ioan:676",
       "date": "2026-09-09",
       "kind": "entry_added",
       "politician": "Truță Enea Ioan",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=3268"
     },
     {
-      "id": "2026-09-09:entry_added:Țițirigă Ioan:676",
+      "id": "2026-09-09:entry_added:Țițirigă Ioan:674",
       "date": "2026-09-09",
       "kind": "entry_added",
       "politician": "Țițirigă Ioan",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=5157"
     },
     {
-      "id": "2026-09-09:entry_added:Țopa Dumitru:677",
+      "id": "2026-09-09:entry_added:Țopa Dumitru:675",
       "date": "2026-09-09",
       "kind": "entry_added",
       "politician": "Țopa Dumitru",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=3620"
     },
     {
-      "id": "2026-09-09:entry_added:Ulici Ioan:679",
+      "id": "2026-09-09:entry_added:Ulici Ioan:677",
       "date": "2026-09-09",
       "kind": "entry_added",
       "politician": "Ulici Ioan",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=4778"
     },
     {
-      "id": "2026-09-09:entry_added:Urucu Marian:680",
+      "id": "2026-09-09:entry_added:Urucu Marian:678",
       "date": "2026-09-09",
       "kind": "entry_added",
       "politician": "Urucu Marian",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=1939"
     },
     {
-      "id": "2026-09-09:entry_added:Vamanu Carmen Mariana:681",
+      "id": "2026-09-09:entry_added:Vamanu Carmen Mariana:679",
       "date": "2026-09-09",
       "kind": "entry_added",
       "politician": "Vamanu Carmen Mariana",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=3228"
     },
     {
-      "id": "2026-09-09:entry_added:Varga Gábor:682",
+      "id": "2026-09-09:entry_added:Varga Gábor:680",
       "date": "2026-09-09",
       "kind": "entry_added",
       "politician": "Varga Gábor",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=4196"
     },
     {
-      "id": "2026-09-08:entry_added:Eugen Romanescu:669",
+      "id": "2026-09-08:entry_added:Eugen Romanescu:667",
       "date": "2026-09-08",
       "kind": "entry_added",
       "politician": "Eugen Romanescu",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=4630"
     },
     {
-      "id": "2026-09-08:entry_added:Florica Șeicaru:673",
+      "id": "2026-09-08:entry_added:Florica Șeicaru:671",
       "date": "2026-09-08",
       "kind": "entry_added",
       "politician": "Florica Șeicaru",
       "source_url": "https://www.cicnet.ro/content/consilierii-judeteni-1992-1996"
     },
     {
-      "id": "2026-09-08:entry_added:Gheorghe Sămărghițan:671",
+      "id": "2026-09-08:entry_added:Gheorghe Sămărghițan:669",
       "date": "2026-09-08",
       "kind": "entry_added",
       "politician": "Gheorghe Sămărghițan",
       "source_url": "https://www.cjmures.ro/Hotariri/Hot2008/hot132_2008.htm"
     },
     {
-      "id": "2026-09-08:entry_added:Gheorghe Sârb:672",
+      "id": "2026-09-08:entry_added:Gheorghe Sârb:670",
       "date": "2026-09-08",
       "kind": "entry_added",
       "politician": "Gheorghe Sârb",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=4744"
     },
     {
-      "id": "2026-09-08:entry_added:Ianăș Roșeți:670",
+      "id": "2026-09-08:entry_added:Ianăș Roșeți:668",
       "date": "2026-09-08",
       "kind": "entry_added",
       "politician": "Ianăș Roșeți",
       "source_url": "https://www.cjcs.ro/data_files/activitate_sedinte/488.pdf"
     },
     {
-      "id": "2026-09-07:entry_added:Aurel-Mihăiță Manea:657",
+      "id": "2026-09-07:entry_added:Aurel-Mihăiță Manea:655",
       "date": "2026-09-07",
       "kind": "entry_added",
       "politician": "Aurel-Mihăiță Manea",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=4373"
     },
     {
-      "id": "2026-09-07:entry_added:Dorin Militaru:660",
+      "id": "2026-09-07:entry_added:Dorin Militaru:658",
       "date": "2026-09-07",
       "kind": "entry_added",
       "politician": "Dorin Militaru",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=3412"
     },
     {
-      "id": "2026-09-07:entry_added:Dumitru Lascu:654",
+      "id": "2026-09-07:entry_added:Dumitru Lascu:652",
       "date": "2026-09-07",
       "kind": "entry_added",
       "politician": "Dumitru Lascu",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=3119"
     },
     {
-      "id": "2026-09-07:entry_added:Gheorghe Rațiu:668",
+      "id": "2026-09-07:entry_added:Gheorghe Rațiu:666",
       "date": "2026-09-07",
       "kind": "entry_added",
       "politician": "Gheorghe Rațiu",
       "source_url": "https://www.dna.ro/faces/comunicat.xhtml?id=4988"
     },
     {
-      "id": "2026-09-07:entry_added:Ioan Lascău:653",
+      "id": "2026-09-07:entry_added:Ioan Lascău:651",
       "date": "2026-09-07",
       "kind": "entry_added",
       "politician": "Ioan Lascău",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=3961"
     },
     {
-      "id": "2026-09-07:entry_added:Ion Năbârgeac:662",
+      "id": "2026-09-07:entry_added:Ion Năbârgeac:660",
       "date": "2026-09-07",
       "kind": "entry_added",
       "politician": "Ion Năbârgeac",
       "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/25523"
     },
     {
-      "id": "2026-09-07:entry_added:Ionel Manțog:658",
+      "id": "2026-09-07:entry_added:Ionel Manțog:656",
       "date": "2026-09-07",
       "kind": "entry_added",
       "politician": "Ionel Manțog",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=3434"
     },
     {
-      "id": "2026-09-07:entry_added:Marius Lahman:652",
+      "id": "2026-09-07:entry_added:Marius Lahman:650",
       "date": "2026-09-07",
       "kind": "entry_added",
       "politician": "Marius Lahman",
       "source_url": "https://hudoc.echr.coe.int/app/conversion/docx/pdf?filename=VI%C8%98AN+v.+ROMANIA+-+%5BRomanian+translation%5D+by+the+SCM+Romania+and+IER.pdf&id=001-176164&library=ECHR&logEvent=False"
     },
     {
-      "id": "2026-09-07:entry_added:Mihai-Viorel Lohaza:655",
+      "id": "2026-09-07:entry_added:Mihai-Viorel Lohaza:653",
       "date": "2026-09-07",
       "kind": "entry_added",
       "politician": "Mihai-Viorel Lohaza",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=4091"
     },
     {
-      "id": "2026-09-07:entry_added:Nicolae Jurj:651",
+      "id": "2026-09-07:entry_added:Nicolae Jurj:649",
       "date": "2026-09-07",
       "kind": "entry_added",
       "politician": "Nicolae Jurj",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=3543"
     },
     {
-      "id": "2026-09-07:entry_added:Nistor Niculae:663",
+      "id": "2026-09-07:entry_added:Nistor Niculae:661",
       "date": "2026-09-07",
       "kind": "entry_added",
       "politician": "Nistor Niculae",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=4126"
     },
     {
-      "id": "2026-09-07:entry_added:Palamariu Petru Pavel:664",
+      "id": "2026-09-07:entry_added:Palamariu Petru Pavel:662",
       "date": "2026-09-07",
       "kind": "entry_added",
       "politician": "Palamariu Petru Pavel",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=4187"
     },
     {
-      "id": "2026-09-07:entry_added:Pompiliu-Radu Luncan:656",
+      "id": "2026-09-07:entry_added:Pompiliu-Radu Luncan:654",
       "date": "2026-09-07",
       "kind": "entry_added",
       "politician": "Pompiliu-Radu Luncan",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=2368"
     },
     {
-      "id": "2026-09-07:entry_added:Popescu Teodor:665",
+      "id": "2026-09-07:entry_added:Popescu Teodor:663",
       "date": "2026-09-07",
       "kind": "entry_added",
       "politician": "Popescu Teodor",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=2776"
     },
     {
-      "id": "2026-09-07:entry_added:Prundeanu Valeriu:666",
+      "id": "2026-09-07:entry_added:Prundeanu Valeriu:664",
       "date": "2026-09-07",
       "kind": "entry_added",
       "politician": "Prundeanu Valeriu",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=3917"
     },
     {
-      "id": "2026-09-07:entry_added:Rachieru Ilie:667",
+      "id": "2026-09-07:entry_added:Rachieru Ilie:665",
       "date": "2026-09-07",
       "kind": "entry_added",
       "politician": "Rachieru Ilie",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=4994"
     },
     {
-      "id": "2026-09-07:entry_added:Remus Mitrea:661",
+      "id": "2026-09-07:entry_added:Remus Mitrea:659",
       "date": "2026-09-07",
       "kind": "entry_added",
       "politician": "Remus Mitrea",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=4826"
     },
     {
-      "id": "2026-09-07:entry_added:Traian Mariș:659",
+      "id": "2026-09-07:entry_added:Traian Mariș:657",
       "date": "2026-09-07",
       "kind": "entry_added",
       "politician": "Traian Mariș",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=5052"
     },
     {
-      "id": "2026-09-06:entry_added:Gîdea Vasile:648",
+      "id": "2026-09-06:entry_added:Gîdea Vasile:646",
       "date": "2026-09-06",
       "kind": "entry_added",
       "politician": "Gîdea Vasile",
       "source_url": "https://www.calarasi.ro/conducerea-deliberativa/"
     },
     {
-      "id": "2026-09-06:entry_added:Godîncă Dumitru:649",
+      "id": "2026-09-06:entry_added:Godîncă Dumitru:647",
       "date": "2026-09-06",
       "kind": "entry_added",
       "politician": "Godîncă Dumitru",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=5536"
     },
     {
-      "id": "2026-09-06:entry_added:Ioniță Flavius Leonard:650",
+      "id": "2026-09-06:entry_added:Ioniță Flavius Leonard:648",
       "date": "2026-09-06",
       "kind": "entry_added",
       "politician": "Ioniță Flavius Leonard",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=4990"
     },
     {
-      "id": "2026-09-03:entry_added:Dumitru Ion:647",
+      "id": "2026-09-03:entry_added:Dumitru Ion:645",
       "date": "2026-09-03",
       "kind": "entry_added",
       "politician": "Dumitru Ion",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=4124"
     },
     {
-      "id": "2026-09-02:entry_added:Florentin Scalețchi:645",
+      "id": "2026-09-02:entry_added:Florentin Scalețchi:643",
       "date": "2026-09-02",
       "kind": "entry_added",
       "politician": "Florentin Scalețchi",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=3938"
     },
     {
-      "id": "2026-09-02:entry_added:Liviu Deoșlea:640",
+      "id": "2026-09-02:entry_added:Liviu Deoșlea:638",
       "date": "2026-09-02",
       "kind": "entry_added",
       "politician": "Liviu Deoșlea",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=4630"
     },
     {
-      "id": "2026-09-02:entry_added:Petru Andronache:646",
+      "id": "2026-09-02:entry_added:Petru Andronache:644",
       "date": "2026-09-02",
       "kind": "entry_added",
       "politician": "Petru Andronache",
       "source_url": "https://portal.csjbacau.ro/dm_cj/portalweb.nsf/AllByUNID/lista-consilierilor-judeteni-in-perioada-20042024-00026c3e"
     },
     {
-      "id": "2026-09-02:entry_added:Silviu Bian:641",
+      "id": "2026-09-02:entry_added:Silviu Bian:639",
       "date": "2026-09-02",
       "kind": "entry_added",
       "politician": "Silviu Bian",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=4811"
     },
     {
-      "id": "2026-08-31:entry_added:Ciobanu Marius:635",
+      "id": "2026-08-31:entry_added:Ciobanu Marius:633",
       "date": "2026-08-31",
       "kind": "entry_added",
       "politician": "Ciobanu Marius",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=2710"
     },
     {
-      "id": "2026-08-31:entry_added:Ciobotea Petre:636",
+      "id": "2026-08-31:entry_added:Ciobotea Petre:634",
       "date": "2026-08-31",
       "kind": "entry_added",
       "politician": "Ciobotea Petre",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=1891"
     },
     {
-      "id": "2026-08-31:entry_added:Cornelia Gheorghina Corescu:637",
+      "id": "2026-08-31:entry_added:Cornelia Gheorghina Corescu:635",
       "date": "2026-08-31",
       "kind": "entry_added",
       "politician": "Cornelia Gheorghina Corescu",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=3485"
     },
     {
-      "id": "2026-08-31:entry_added:Silviu Viorel Cotigă:638",
+      "id": "2026-08-31:entry_added:Silviu Viorel Cotigă:636",
       "date": "2026-08-31",
       "kind": "entry_added",
       "politician": "Silviu Viorel Cotigă",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=3270"
     },
     {
-      "id": "2026-08-28:entry_added:Bălan Paustin:626",
+      "id": "2026-08-28:entry_added:Bălan Paustin:624",
       "date": "2026-08-28",
       "kind": "entry_added",
       "politician": "Bălan Paustin",
       "source_url": "https://www.csjbacau.ro/dm_cj/portalweb.nsf/AllByUNID/1A0D1F0F698DC820C2258684003EC926/$FILE/1971_Proces_verbal_sedinta_ordinara_din_luna_20_decembrie_2013.pdf"
     },
     {
-      "id": "2026-08-28:entry_added:Bica Radu Vasile:629",
+      "id": "2026-08-28:entry_added:Bica Radu Vasile:627",
       "date": "2026-08-28",
       "kind": "entry_added",
       "politician": "Bica Radu Vasile",
       "source_url": "https://storage.googleapis.com/stateless-cjcluj-ro/2022/02/1_Statut-Judet-Cluj_HCJ-si-anexe.pdf"
     },
     {
-      "id": "2026-08-28:entry_added:Copos Gheorghe:630",
+      "id": "2026-08-28:entry_added:Copos Gheorghe:628",
       "date": "2026-08-28",
       "kind": "entry_added",
       "politician": "Copos Gheorghe",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=5200"
     },
     {
-      "id": "2026-08-28:entry_added:Dinel Staicu:634",
+      "id": "2026-08-28:entry_added:Dinel Staicu:632",
       "date": "2026-08-28",
       "kind": "entry_added",
       "politician": "Dinel Staicu",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=5307"
     },
     {
-      "id": "2026-08-28:entry_added:Dragan Daniel:617",
+      "id": "2026-08-28:entry_added:Dragan Daniel:615",
       "date": "2026-08-28",
       "kind": "entry_added",
       "politician": "Dragan Daniel",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=1957"
     },
     {
-      "id": "2026-08-28:entry_added:Hanaru Ioan Lucian:633",
+      "id": "2026-08-28:entry_added:Hanaru Ioan Lucian:631",
       "date": "2026-08-28",
       "kind": "entry_added",
       "politician": "Hanaru Ioan Lucian",
       "source_url": "https://www.cicnet.ro/sites/www.cicnet.ro/files/sedinte-cji/2017-12-04/1596/198-anexa.pdf"
     },
     {
-      "id": "2026-08-28:entry_added:Țepoi Magda:627",
+      "id": "2026-08-28:entry_added:Țepoi Magda:625",
       "date": "2026-08-28",
       "kind": "entry_added",
       "politician": "Țepoi Magda",
@@ -41905,7 +41868,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=7939"
     },
     {
-      "id": "2026-08-26:entry_added:Blaga Lucian:568",
+      "id": "2026-08-26:entry_added:Blaga Lucian:566",
       "date": "2026-08-26",
       "kind": "entry_added",
       "politician": "Blaga Lucian",
@@ -41940,7 +41903,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=2776"
     },
     {
-      "id": "2026-08-26:entry_added:Dima Ionuț-Lucian:564",
+      "id": "2026-08-26:entry_added:Dima Ionuț-Lucian:562",
       "date": "2026-08-26",
       "kind": "entry_added",
       "politician": "Dima Ionuț-Lucian",
@@ -41961,7 +41924,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=7383"
     },
     {
-      "id": "2026-08-26:entry_added:Gălățanu Ionel:522",
+      "id": "2026-08-26:entry_added:Gălățanu Ionel:520",
       "date": "2026-08-26",
       "kind": "entry_added",
       "politician": "Gălățanu Ionel",
@@ -41982,7 +41945,7 @@
       "source_url": "https://www.dna.ro/faces/comunicat.xhtml?id=3116"
     },
     {
-      "id": "2026-08-26:entry_added:Lulciuc Adrian Răzvan:524",
+      "id": "2026-08-26:entry_added:Lulciuc Adrian Răzvan:522",
       "date": "2026-08-26",
       "kind": "entry_added",
       "politician": "Lulciuc Adrian Răzvan",
@@ -41996,7 +41959,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=10714"
     },
     {
-      "id": "2026-08-26:entry_added:Oanea Ioan:565",
+      "id": "2026-08-26:entry_added:Oanea Ioan:563",
       "date": "2026-08-26",
       "kind": "entry_added",
       "politician": "Oanea Ioan",
@@ -42010,7 +41973,7 @@
       "source_url": "https://ccir.ro/2025/09/05/ccir-preluat-un-nou-mandat-ca-membru-consiliul-general-al-federatiei-mondiale-camerelor-de-comert/"
     },
     {
-      "id": "2026-08-26:entry_added:Panfil Gelu Ionuț:569",
+      "id": "2026-08-26:entry_added:Panfil Gelu Ionuț:567",
       "date": "2026-08-26",
       "kind": "entry_added",
       "politician": "Panfil Gelu Ionuț",
@@ -42045,14 +42008,14 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=8870"
     },
     {
-      "id": "2026-08-26:entry_added:Timofciuc Răzvan:566",
+      "id": "2026-08-26:entry_added:Timofciuc Răzvan:564",
       "date": "2026-08-26",
       "kind": "entry_added",
       "politician": "Timofciuc Răzvan",
       "source_url": "https://integritate.eu/incidente-de-integritate-10-alesi-locali/"
     },
     {
-      "id": "2026-08-26:entry_added:Vintilă Dumitru:523",
+      "id": "2026-08-26:entry_added:Vintilă Dumitru:521",
       "date": "2026-08-26",
       "kind": "entry_added",
       "politician": "Vintilă Dumitru",
@@ -42080,7 +42043,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=13067"
     },
     {
-      "id": "2026-08-25:entry_added:Alin Simota:508",
+      "id": "2026-08-25:entry_added:Alin Simota:506",
       "date": "2026-08-25",
       "kind": "entry_added",
       "politician": "Alin Simota",
@@ -42206,14 +42169,14 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=9315"
     },
     {
-      "id": "2026-08-25:entry_added:Constantin Octavian Boșcodeală:507",
+      "id": "2026-08-25:entry_added:Constantin Octavian Boșcodeală:505",
       "date": "2026-08-25",
       "kind": "entry_added",
       "politician": "Constantin Octavian Boșcodeală",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=4930"
     },
     {
-      "id": "2026-08-25:entry_added:Constantin Ostaficiuc:506",
+      "id": "2026-08-25:entry_added:Constantin Ostaficiuc:504",
       "date": "2026-08-25",
       "kind": "entry_added",
       "politician": "Constantin Ostaficiuc",
@@ -42311,7 +42274,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=7532"
     },
     {
-      "id": "2026-08-25:entry_added:Dorinel Ursărescu:505",
+      "id": "2026-08-25:entry_added:Dorinel Ursărescu:503",
       "date": "2026-08-25",
       "kind": "entry_added",
       "politician": "Dorinel Ursărescu",
@@ -42626,14 +42589,14 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=10471"
     },
     {
-      "id": "2026-08-25:entry_added:Nica Alin Adrian:514",
+      "id": "2026-08-25:entry_added:Nica Alin Adrian:512",
       "date": "2026-08-25",
       "kind": "entry_added",
       "politician": "Nica Alin Adrian",
       "source_url": "https://integritate.eu/incidente-de-integritate-2-persoane-prevazute-de-legea-nr-176-2010-2/"
     },
     {
-      "id": "2026-08-25:entry_added:Nicolae Gavrilescu:509",
+      "id": "2026-08-25:entry_added:Nicolae Gavrilescu:507",
       "date": "2026-08-25",
       "kind": "entry_added",
       "politician": "Nicolae Gavrilescu",
@@ -42906,7 +42869,7 @@
       "source_url": "https://www.cdep.ro/ords/pls/parlam/structura2015.mp?idm=248&cam=2&leg=2024"
     },
     {
-      "id": "2026-08-25:entry_added:Viorel-Daniel Chirvasă:503",
+      "id": "2026-08-25:entry_added:Viorel-Daniel Chirvasă:501",
       "date": "2026-08-25",
       "kind": "entry_added",
       "politician": "Viorel-Daniel Chirvasă",
@@ -42927,7 +42890,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=4992"
     },
     {
-      "id": "2026-08-24:entry_added:Preda Ion:531",
+      "id": "2026-08-24:entry_added:Preda Ion:529",
       "date": "2026-08-24",
       "kind": "entry_added",
       "politician": "Preda Ion",
@@ -42941,7 +42904,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=12117"
     },
     {
-      "id": "2026-08-21:details_update:Constantin Dascălu:848",
+      "id": "2026-08-21:details_update:Constantin Dascălu:846",
       "date": "2026-08-21",
       "kind": "details_update",
       "title": "Profilul a fost separat de fostul deputat omonim din Dolj",
@@ -42950,7 +42913,7 @@
       "source_url": "https://jurnalul.ro/bani-afaceri/economia/consilierii-lui-ariton-experti-in-energie-576895.html"
     },
     {
-      "id": "2026-08-20:entry_added:Andra Luminița Râșnoveanu:502",
+      "id": "2026-08-20:entry_added:Andra Luminița Râșnoveanu:500",
       "date": "2026-08-20",
       "kind": "entry_added",
       "politician": "Andra Luminița Râșnoveanu",
@@ -42978,21 +42941,21 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=6717"
     },
     {
-      "id": "2026-08-20:entry_added:Ionita Nistor:499",
+      "id": "2026-08-20:entry_added:Ionita Nistor:497",
       "date": "2026-08-20",
       "kind": "entry_added",
       "politician": "Ionita Nistor",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=4768"
     },
     {
-      "id": "2026-08-20:entry_added:Jean-Cătălin Sandu:501",
+      "id": "2026-08-20:entry_added:Jean-Cătălin Sandu:499",
       "date": "2026-08-20",
       "kind": "entry_added",
       "politician": "Jean-Cătălin Sandu",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=5173"
     },
     {
-      "id": "2026-08-20:entry_added:Medesan Vasile:500",
+      "id": "2026-08-20:entry_added:Medesan Vasile:498",
       "date": "2026-08-20",
       "kind": "entry_added",
       "politician": "Medesan Vasile",
@@ -43034,7 +42997,7 @@
       "source_url": "https://www.cjarad.ro/hotarari/hotararea-nr-290-din-28-10-2011-privind-validarea-mandatului-de-consilier-judetean-al-domnului-cristea-pavel-gheorghe/"
     },
     {
-      "id": "2026-08-13:entry_added:Constantin Gheorghe Nicorici:584",
+      "id": "2026-08-13:entry_added:Constantin Gheorghe Nicorici:582",
       "date": "2026-08-13",
       "kind": "entry_added",
       "politician": "Constantin Gheorghe Nicorici",
@@ -43104,7 +43067,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=6001"
     },
     {
-      "id": "2026-08-13:entry_added:Deaconu Alexandru-Ștefan:740",
+      "id": "2026-08-13:entry_added:Deaconu Alexandru-Ștefan:738",
       "date": "2026-08-13",
       "kind": "entry_added",
       "politician": "Deaconu Alexandru-Ștefan",
@@ -43132,7 +43095,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=12402"
     },
     {
-      "id": "2026-08-13:entry_added:Florică Bîrsășteanu:739",
+      "id": "2026-08-13:entry_added:Florică Bîrsășteanu:737",
       "date": "2026-08-13",
       "kind": "entry_added",
       "politician": "Florică Bîrsășteanu",
@@ -43146,7 +43109,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=13645"
     },
     {
-      "id": "2026-08-13:entry_added:Georgeta Huțanu:602",
+      "id": "2026-08-13:entry_added:Georgeta Huțanu:600",
       "date": "2026-08-13",
       "kind": "entry_added",
       "politician": "Georgeta Huțanu",
@@ -43188,7 +43151,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=4660"
     },
     {
-      "id": "2026-08-13:entry_added:Ion Horăscu:487",
+      "id": "2026-08-13:entry_added:Ion Horăscu:485",
       "date": "2026-08-13",
       "kind": "entry_added",
       "politician": "Ion Horăscu",
@@ -43209,7 +43172,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=4562"
     },
     {
-      "id": "2026-08-13:entry_added:Laurențiu Bădescu:511",
+      "id": "2026-08-13:entry_added:Laurențiu Bădescu:509",
       "date": "2026-08-13",
       "kind": "entry_added",
       "politician": "Laurențiu Bădescu",
@@ -43237,7 +43200,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=13752"
     },
     {
-      "id": "2026-08-13:entry_added:Mihai Ioan Lasca:571",
+      "id": "2026-08-13:entry_added:Mihai Ioan Lasca:569",
       "date": "2026-08-13",
       "kind": "entry_added",
       "politician": "Mihai Ioan Lasca",
@@ -43258,7 +43221,7 @@
       "source_url": "https://old.integritate.eu/Comunicate.aspx?Action=1&M=NewsV2&NewsId=658&PID=20&currentPage=76"
     },
     {
-      "id": "2026-08-13:entry_added:Mircea Popescu:512",
+      "id": "2026-08-13:entry_added:Mircea Popescu:510",
       "date": "2026-08-13",
       "kind": "entry_added",
       "politician": "Mircea Popescu",
@@ -43272,7 +43235,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=4709"
     },
     {
-      "id": "2026-08-13:entry_added:Năftănăilă Ion:752",
+      "id": "2026-08-13:entry_added:Năftănăilă Ion:750",
       "date": "2026-08-13",
       "kind": "entry_added",
       "politician": "Năftănăilă Ion",
@@ -43286,7 +43249,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=5155"
     },
     {
-      "id": "2026-08-13:entry_added:Nicolae Gheorghe:481",
+      "id": "2026-08-13:entry_added:Nicolae Gheorghe:479",
       "date": "2026-08-13",
       "kind": "entry_added",
       "politician": "Nicolae Gheorghe",
@@ -43370,14 +43333,14 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=4121"
     },
     {
-      "id": "2026-08-11:entry_added:Alin-Silviu Trășculescu:504",
+      "id": "2026-08-11:entry_added:Alin-Silviu Trășculescu:502",
       "date": "2026-08-11",
       "kind": "entry_added",
       "politician": "Alin-Silviu Trășculescu",
       "source_url": "https://www.cdep.ro/ords/pls/parlam/structura.mp?cam=2&idl=233&idm=304&leg=2008&pag=1&prn=1"
     },
     {
-      "id": "2026-08-11:entry_added:Amarandei Mihai:513",
+      "id": "2026-08-11:entry_added:Amarandei Mihai:511",
       "date": "2026-08-11",
       "kind": "entry_added",
       "politician": "Amarandei Mihai",
@@ -43398,7 +43361,7 @@
       "source_url": "https://www.cjbotosani.ro/portal/files/RAPORTUL%20DE%20ACTIVITATE%20AL%20PRESEDINTELUI%20CONSILIULUI%20JUDETEAN%20BOTOSANI%20PE%20ANII%202004%20SI%202005.pdf"
     },
     {
-      "id": "2026-08-11:entry_added:Cozma Ioan:758",
+      "id": "2026-08-11:entry_added:Cozma Ioan:756",
       "date": "2026-08-11",
       "kind": "entry_added",
       "politician": "Cozma Ioan",
@@ -43426,7 +43389,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=4932"
     },
     {
-      "id": "2026-08-11:entry_added:Gheorghe Juravlea:574",
+      "id": "2026-08-11:entry_added:Gheorghe Juravlea:572",
       "date": "2026-08-11",
       "kind": "entry_added",
       "politician": "Gheorghe Juravlea",
@@ -43447,7 +43410,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=3688"
     },
     {
-      "id": "2026-08-11:entry_added:Ionuț Bogdan Iagăru:572",
+      "id": "2026-08-11:entry_added:Ionuț Bogdan Iagăru:570",
       "date": "2026-08-11",
       "kind": "entry_added",
       "politician": "Ionuț Bogdan Iagăru",
@@ -43461,7 +43424,7 @@
       "source_url": "https://locale2020.bec.ro/wp-content/uploads/2020/08/TL.xls"
     },
     {
-      "id": "2026-08-11:entry_added:Lungu Romeo-Daniel:751",
+      "id": "2026-08-11:entry_added:Lungu Romeo-Daniel:749",
       "date": "2026-08-11",
       "kind": "entry_added",
       "politician": "Lungu Romeo-Daniel",
@@ -43503,7 +43466,7 @@
       "source_url": "https://www.cdep.ro/ords/pls/parlam/structura2015.mp?cam=2&idl=14&idm=239&leg=2008"
     },
     {
-      "id": "2026-08-11:entry_added:Voicu Florinel:754",
+      "id": "2026-08-11:entry_added:Voicu Florinel:752",
       "date": "2026-08-11",
       "kind": "entry_added",
       "politician": "Voicu Florinel",
@@ -43538,7 +43501,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=13434"
     },
     {
-      "id": "2026-08-10:entry_added:Cazacu Iordache:494",
+      "id": "2026-08-10:entry_added:Cazacu Iordache:492",
       "date": "2026-08-10",
       "kind": "entry_added",
       "politician": "Cazacu Iordache",
@@ -43559,21 +43522,21 @@
       "source_url": "https://old.integritate.eu/Comunicate.aspx?Action=1&M=NewsV2&NewsId=2033&PID=20&currentPage=98"
     },
     {
-      "id": "2026-08-10:entry_added:Cristian-Octavian Matei:515",
+      "id": "2026-08-10:entry_added:Cristian-Octavian Matei:513",
       "date": "2026-08-10",
       "kind": "entry_added",
       "politician": "Cristian-Octavian Matei",
       "source_url": "https://integritate.eu/incidente-de-integritate-4-persoane-prevazute-de-legea-nr-176-2010/"
     },
     {
-      "id": "2026-08-10:entry_added:Cristinel-Mihai Martin:529",
+      "id": "2026-08-10:entry_added:Cristinel-Mihai Martin:527",
       "date": "2026-08-10",
       "kind": "entry_added",
       "politician": "Cristinel-Mihai Martin",
       "source_url": "https://integritate.eu/incidente-de-integritate-16-alesi-locali/"
     },
     {
-      "id": "2026-08-10:entry_added:Dan-Mihai Toader:631",
+      "id": "2026-08-10:entry_added:Dan-Mihai Toader:629",
       "date": "2026-08-10",
       "kind": "entry_added",
       "politician": "Dan-Mihai Toader",
@@ -43671,14 +43634,14 @@
       "source_url": "https://www.dna.ro/faces/comunicat.xhtml?id=12700"
     },
     {
-      "id": "2026-08-10:entry_added:Nicolae Matei:493",
+      "id": "2026-08-10:entry_added:Nicolae Matei:491",
       "date": "2026-08-10",
       "kind": "entry_added",
       "politician": "Nicolae Matei",
       "source_url": "https://beclocale2012.roaep.ro/DOCUMENTE%20BEC/REZULTATE%20FINALE/PDF/Primari/P_lista.pdf"
     },
     {
-      "id": "2026-08-10:entry_added:Nicolae-Marius Manole:520",
+      "id": "2026-08-10:entry_added:Nicolae-Marius Manole:518",
       "date": "2026-08-10",
       "kind": "entry_added",
       "politician": "Nicolae-Marius Manole",
@@ -43713,7 +43676,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=4990"
     },
     {
-      "id": "2026-08-10:entry_added:Remus-Virgil Baciu:628",
+      "id": "2026-08-10:entry_added:Remus-Virgil Baciu:626",
       "date": "2026-08-10",
       "kind": "entry_added",
       "politician": "Remus-Virgil Baciu",
@@ -43741,14 +43704,14 @@
       "source_url": "https://old.integritate.eu/Comunicate.aspx?Action=1&M=NewsV2&NewsId=1514&PID=20&currentPage=57"
     },
     {
-      "id": "2026-08-10:entry_added:Ștefan Ilie:741",
+      "id": "2026-08-10:entry_added:Ștefan Ilie:739",
       "date": "2026-08-10",
       "kind": "entry_added",
       "politician": "Ștefan Ilie",
       "source_url": "https://integritate.eu/incidente-de-integritate-8-persoane-prevazute-de-legea-nr-176-2010-5/"
     },
     {
-      "id": "2026-08-10:entry_added:Toma-Ioan Cârnaț:644",
+      "id": "2026-08-10:entry_added:Toma-Ioan Cârnaț:642",
       "date": "2026-08-10",
       "kind": "entry_added",
       "politician": "Toma-Ioan Cârnaț",
@@ -43997,7 +43960,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=7817"
     },
     {
-      "id": "2026-08-03:entry_added:Mihai Gabriel Neacșu:573",
+      "id": "2026-08-03:entry_added:Mihai Gabriel Neacșu:571",
       "date": "2026-08-03",
       "kind": "entry_added",
       "politician": "Mihai Gabriel Neacșu",
@@ -44173,28 +44136,28 @@
       "source_url": "https://www.cdep.ro/ords/pls/steno/steno2015.stenograma?idl=1&idm=1&ids=7270"
     },
     {
-      "id": "2026-07-07:entry_added:Zaharii Petrica:498",
+      "id": "2026-07-07:entry_added:Zaharii Petrica:496",
       "date": "2026-07-07",
       "kind": "entry_added",
       "politician": "Zaharii Petrica",
       "source_url": "https://locale2024.bec.ro/wp-content/uploads/2024/06/Candidaturi_locale_2024.xlsx"
     },
     {
-      "id": "2026-06-28:entry_added:Anghel Cristian:756",
+      "id": "2026-06-28:entry_added:Anghel Cristian:754",
       "date": "2026-06-28",
       "kind": "entry_added",
       "politician": "Anghel Cristian",
       "source_url": "https://locale2020.bec.ro/wp-content/uploads/2020/08/MM.xls"
     },
     {
-      "id": "2026-06-28:entry_added:Nicolaescu Daniel:757",
+      "id": "2026-06-28:entry_added:Nicolaescu Daniel:755",
       "date": "2026-06-28",
       "kind": "entry_added",
       "politician": "Nicolaescu Daniel",
       "source_url": "https://locale2020.bec.ro/wp-content/uploads/2020/08/VL.xls"
     },
     {
-      "id": "2026-06-28:entry_added:Rașit Beinur:753",
+      "id": "2026-06-28:entry_added:Rașit Beinur:751",
       "date": "2026-06-28",
       "kind": "entry_added",
       "politician": "Rașit Beinur",
@@ -44222,7 +44185,7 @@
       "source_url": "https://integritate.eu/incidente-de-integritate-11-persoane-prevazute-de-legea-nr-176-2010/"
     },
     {
-      "id": "2026-06-09:entry_added:Drăgan Nicolae:510",
+      "id": "2026-06-09:entry_added:Drăgan Nicolae:508",
       "date": "2026-06-09",
       "kind": "entry_added",
       "politician": "Drăgan Nicolae",
@@ -44313,7 +44276,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=4900"
     },
     {
-      "id": "2026-03-22:details_update:Daniel Tudorache:851",
+      "id": "2026-03-22:details_update:Daniel Tudorache:849",
       "date": "2026-03-22",
       "kind": "details_update",
       "title": "Cronologia dosarului a fost completată",
@@ -44336,7 +44299,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=10233"
     },
     {
-      "id": "2026-03-21:details_update:Marian-Daniel Vanghelie:852",
+      "id": "2026-03-21:details_update:Marian-Daniel Vanghelie:850",
       "date": "2026-03-21",
       "kind": "details_update",
       "title": "Soluția definitivă din 2025 este explicată mai clar",
@@ -46041,6 +46004,138 @@
                 "source": {
                   "url": "https://portal.just.ro/3/SitePages/dosare.aspx",
                   "label": "Tribunalul București – 30372/3/2026/a1 și 30372/3/2026/a1.1"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "Gheorghe Haliță": {
+        "status": "indicted",
+        "verifiedAt": "2026-12-26",
+        "reviewedAt": "2026-12-26",
+        "statusSource": {
+          "url": "https://portal.just.ro/86/SitePages/dosare.aspx",
+          "label": "Tribunalul Suceava – dosarul 80/86/2023"
+        },
+        "chronologies": [
+          {
+            "title": "Dosarul privind plățile APIA din Siminicea",
+            "events": [
+              {
+                "date": "2023-03-01",
+                "label": "DNA a anunțat trimiterea în judecată",
+                "source": {
+                  "url": "https://www.dna.ro/comunicat.xhtml?id=11910",
+                  "label": "DNA - comunicat 11910"
+                }
+              },
+              {
+                "date": "2026-11-16",
+                "label": "Amânare pentru audierea martorilor",
+                "note": "În dosarul de fond nr. 80/86/2023, Tribunalul Suceava a amânat judecata la 16 noiembrie 2026 pentru audierea martorilor. Pentru termenul din 14 decembrie 2026, portalul afișa data ședinței fără soluție la reverificare.",
+                "source": {
+                  "url": "https://portal.just.ro/86/SitePages/dosare.aspx",
+                  "label": "Tribunalul Suceava – dosarul 80/86/2023"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "Iosif Kiss": {
+        "status": "closed",
+        "verifiedAt": "2026-12-26",
+        "reviewedAt": "2026-12-26",
+        "statusSource": {
+          "url": "https://portal.just.ro/64/SitePages/dosare.aspx",
+          "label": "Curtea de Apel Brașov – decizia 376/AP, dosarul 632/62/2022"
+        },
+        "chronologies": [
+          {
+            "title": "Dosarul privind proiectul de infrastructură din Tărlungeni",
+            "events": [
+              {
+                "date": "2022-03-07",
+                "label": "DNA a anunțat trimiterea în judecată",
+                "source": {
+                  "url": "https://www.dna.ro/comunicat.xhtml?id=11038",
+                  "label": "DNA - comunicat 11038"
+                }
+              },
+              {
+                "date": "2024-05-17",
+                "label": "Încetare definitivă a procesului penal",
+                "note": "Prin decizia definitivă nr. 376/AP din 17 mai 2024, în dosarul nr. 632/62/2022, Curtea de Apel Brașov a dispus încetarea procesului penal față de Iosif Kiss și l-a obligat la plata a 44.081,02 lei către AFIR, reprezentând accesorii. Minuta publicată indică temeiul legal al încetării fără să precizeze motivul concret.",
+                "source": {
+                  "url": "https://portal.just.ro/64/SitePages/dosare.aspx",
+                  "label": "Curtea de Apel Brașov – decizia 376/AP, dosarul 632/62/2022"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "Ștefan Condu": {
+        "status": "indicted",
+        "verifiedAt": "2026-12-26",
+        "reviewedAt": "2026-12-26",
+        "statusSource": {
+          "url": "https://portal.just.ro/93/SitePages/dosare.aspx",
+          "label": "Tribunalul Ilfov – dosarul 3390/93/2021"
+        },
+        "chronologies": [
+          {
+            "title": "Dosarul privind imobilul din Dobroești",
+            "events": [
+              {
+                "date": "2022-01-07",
+                "label": "DNA a anunțat trimiterea în judecată",
+                "source": {
+                  "url": "https://www.dna.ro/comunicat.xhtml?id=10787",
+                  "label": "DNA - comunicat 10787"
+                }
+              },
+              {
+                "date": "2026-12-22",
+                "label": "Amânare privind obiecțiunile la expertize",
+                "note": "În dosarul de fond nr. 3390/93/2021, Tribunalul Ilfov a amânat la 22 decembrie 2026 pronunțarea cu privire la obiecțiunile la rapoartele de expertiză pentru 29 decembrie 2026. Registrul nu afișa o soluție pe fond la reverificare.",
+                "source": {
+                  "url": "https://portal.just.ro/93/SitePages/dosare.aspx",
+                  "label": "Tribunalul Ilfov – dosarul 3390/93/2021"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "Tănase Pelivan": {
+        "status": "convicted",
+        "verifiedAt": "2026-12-26",
+        "reviewedAt": "2026-12-26",
+        "statusSource": {
+          "url": "https://www.dna.ro/comunicat.xhtml?id=9444",
+          "label": "DNA – hotărârea definitivă nr. 414 din 23 aprilie 2019"
+        },
+        "chronologies": [
+          {
+            "title": "Dosarul privind subvențiile APIA din Mihai Bravu",
+            "events": [
+              {
+                "date": "2016-12-09",
+                "label": "DNA a anunțat trimiterea în judecată",
+                "source": {
+                  "url": "https://www.dna.ro/comunicat.xhtml?id=7875",
+                  "label": "DNA - comunicat 7875"
+                }
+              },
+              {
+                "date": "2019-04-23",
+                "label": "Condamnare definitivă cu suspendare",
+                "note": "DNA publică soluția definitivă a Curții de Apel Constanța din 23 aprilie 2019. Pedeapsa de 2 ani și 6 luni este cu suspendare sub supraveghere. Decizia a dispus separat trimiterea acțiunii civile la Tribunalul Tulcea.",
+                "source": {
+                  "url": "https://www.dna.ro/comunicat.xhtml?id=9444",
+                  "label": "DNA – hotărârea definitivă nr. 414 din 23 aprilie 2019"
                 }
               }
             ]

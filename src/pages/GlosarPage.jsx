@@ -66,13 +66,11 @@ Prescripția NU echivalează cu o achitare și nu înseamnă că fapta nu a exis
   },
   {
     key: 'closed',
-    label: 'Clasat',
-    summary: 'Ce înseamnă clasarea sau închiderea cauzei fără trimitere în judecată?',
-    explanation: `„Clasat” înseamnă că procurorul a dispus clasarea cauzei sau că dosarul s-a închis fără a ajunge la judecată. Motivele pot varia: fapta nu este prevăzută de legea penală, nu există probe suficiente, lipsește o condiție procedurală ori intervine un impediment legal.
+    label: 'Dosar închis',
+    summary: 'Ce soluții de închidere sunt afișate în arhivă?',
+    explanation: `Această categorie cuprinde clasările dispuse de procuror și alte soluții oficiale de închidere a cauzei, cum ar fi încetarea definitivă a procesului penal. Fișa precizează soluția și, dacă sursa o indică, motivul închiderii.
 
-Această soluție NU este o condamnare și NU echivalează automat cu o achitare pronunțată de instanță. Este însă o soluție terminală la nivelul urmăririi penale sau al sesizării instanței.
-
-În arhivă, folosim acest status pentru cazurile în care există o soluție oficială de clasare sau o închidere procedurală clară, fără trimitere în judecată.`,
+Arhiva afișează separat achitările și prescripțiile confirmate.`,
   },
   {
     key: 'acquitted',
@@ -90,7 +88,7 @@ export function GlosarPage() {
   useSEO({
     title: 'Glosar juridic — Ce înseamnă condamnat definitiv, trimis în judecată, cercetat | Politicieni Corupți',
     description:
-      'Explică termenii juridici și administrativi folosiți în arhivă: condamnat definitiv, trimis în judecată, cercetat penal, incident de integritate, prescris, clasat și achitat.',
+      'Explică termenii juridici și administrativi folosiți în arhivă, inclusiv condamnarea definitivă, trimiterea în judecată, cercetarea penală, incidentele de integritate, prescripția, închiderea dosarului și achitarea.',
     url: `${BASE_URL}/glosar`,
   });
 

@@ -35,8 +35,8 @@ const STATUS_DEFS = [
   },
   {
     key: 'closed',
-    label: 'Clasat',
-    legal: 'Parchetul a dispus clasarea sau cauza a fost închisă fără trimitere în judecată. Nu există o condamnare și nici o soluție de achitare pronunțată de instanță.',
+    label: 'Dosar închis',
+    legal: 'O sursă oficială confirmă clasarea ori o altă soluție de închidere a cauzei, inclusiv încetarea definitivă a procesului penal. Fișa precizează soluția documentată.',
   },
   {
     key: 'acquitted',

@@ -19,7 +19,7 @@ export const STATUS_LABELS = {
   investigated: 'Cercetat penal',
   integrity: 'Incident de integritate',
   prescribed: 'Prescris',
-  closed: 'Clasat',
+  closed: 'Dosar închis',
   acquitted: 'Achitat',
 };
 
