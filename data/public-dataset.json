@@ -38473,9 +38473,117 @@
         "locality": "Lerești",
         "note": null
       }
+    },
+    {
+      "name": "Daniel Răboj",
+      "party": "PNL",
+      "party_label": "PNL",
+      "party_context": null,
+      "position": "Fost primar al comunei Bragadiru, reales din partea PNL în 2012",
+      "position_type": "mayor",
+      "crime": "Dare de mită",
+      "sentence": "6 luni de închisoare cu suspendare",
+      "sentence_years": 0.5,
+      "conviction_year": 2016,
+      "status": "convicted",
+      "verified_at": "2026-12-27",
+      "county": "Teleorman",
+      "execution_type": "Cu suspendare",
+      "role_at_time": "Primar PNL al comunei Bragadiru",
+      "case_name": "Dosarul referendumului din 2012",
+      "sources": [
+        {
+          "label": "DNA – soluția definitivă a ÎCCJ",
+          "kind": "official",
+          "url": "https://www.dna.ro/comunicat.xhtml?id=7368"
+        },
+        {
+          "label": "DNA – trimiterea în judecată în dosarul referendumului",
+          "kind": "official",
+          "url": "https://www.dna.ro/comunicat.xhtml?id=4342"
+        },
+        {
+          "label": "Prefectura Teleorman – ordinul care identifică primarul din Bragadiru",
+          "kind": "official",
+          "url": "https://tr.prefectura.mai.gov.ro/wp-content/uploads/sites/24/2017/12/ACTUALIZARE-Comisii-locale-pt-inventariere-2013.pdf#page=13"
+        },
+        {
+          "label": "Adevărul – rezultatele alegerilor locale din Teleorman în 2012",
+          "kind": "press",
+          "url": "https://adevarul.ro/stiri-locale/alexandria/rezultate-oficiale-lista-completa-a-tuturor-1253521.html"
+        },
+        {
+          "label": "Adevărul – soluția definitivă și afilierea la data referendumului",
+          "kind": "press",
+          "url": "https://adevarul.ro/stiri-locale/alexandria/pentru-teleormanenii-condamnati-in-dosarul-frauda-1704361.html"
+        }
+      ],
+      "source_url": "https://www.dna.ro/comunicat.xhtml?id=7368",
+      "details": "ÎCCJ a menținut, prin decizia definitivă nr. 114 din 22 aprilie 2016, pedeapsa de șase luni de închisoare cu suspendare și un termen de încercare de trei ani și șase luni pentru dare de mită în dosarul referendumului din 2012. În acel an a fost reales primar din partea PNL. La momentul soluției definitive, Adevărul îl menționa ca trecut între timp la PSD.",
+      "geography": {
+        "county": "Teleorman",
+        "basis": "political_base",
+        "locality": "Bragadiru",
+        "note": null
+      }
+    },
+    {
+      "name": "Romică Nițu",
+      "party": "PSD",
+      "party_label": "PSD",
+      "party_context": null,
+      "position": "Fost primar PSD al comunei Robănești (2012–2016)",
+      "position_type": "mayor",
+      "crime": "Trei infracțiuni de fals intelectual",
+      "sentence": "1 an și 8 luni de închisoare cu suspendare sub supraveghere",
+      "sentence_years": 1.67,
+      "conviction_year": 2020,
+      "status": "convicted",
+      "verified_at": "2026-12-27",
+      "county": "Dolj",
+      "execution_type": "Suspendare sub supraveghere",
+      "role_at_time": "Primar PSD al comunei Robănești",
+      "case_name": "Dosarul documentelor pentru subvențiile APIA Gorj",
+      "sources": [
+        {
+          "label": "DNA – soluția definitivă a Curții de Apel Craiova",
+          "kind": "official",
+          "url": "https://www.dna.ro/comunicat.xhtml?id=9908"
+        },
+        {
+          "label": "DNA – trimiterea în judecată, punctul 9 al buletinului",
+          "kind": "official",
+          "url": "https://www.dna.ro/comunicat.xhtml?id=9911"
+        },
+        {
+          "label": "Primăria Craiova – documentul din 2013 care identifică primarul din Robănești",
+          "kind": "official",
+          "url": "https://primariacraiova.ro/pozearticole/userfiles/files/dispozitii-convocare/dispozitii-de-convocare-2013/2013-10-31/pct_28.pdf#page=40"
+        },
+        {
+          "label": "Cuvântul Libertății – rezultatele alegerilor locale din Dolj în 2012",
+          "kind": "press",
+          "url": "https://cvlpress.ro/12.06.2012/usl-dolj-77-de-primarii-si-consiliul-judetean-cu-ion-prioteasa-presedinte/"
+        }
+      ],
+      "source_url": "https://www.dna.ro/comunicat.xhtml?id=9908",
+      "details": "Curtea de Apel Craiova l-a condamnat definitiv prin decizia nr. 902 din 23 iulie 2020 la un an și opt luni de închisoare cu suspendare sub supraveghere, pe un termen de doi ani, pentru trei infracțiuni de fals intelectual. Dosarul privește documente întocmite în 2014, când era primar la Robănești, și depuse ulterior la APIA.",
+      "geography": {
+        "county": "Dolj",
+        "basis": "political_base",
+        "locality": "Robănești",
+        "note": null
+      }
     }
   ],
   "changeLog": [
+    {
+      "id": "2026-12-27:entry_added:Daniel Răboj:850",
+      "date": "2026-12-27",
+      "kind": "entry_added",
+      "politician": "Daniel Răboj",
+      "source_url": "https://www.dna.ro/comunicat.xhtml?id=7368"
+    },
     {
       "id": "2026-12-27:entry_added:Gheorghe Costin:846",
       "date": "2026-12-27",
@@ -38498,6 +38606,13 @@
       "source_url": "https://www.arsacis.ro/docuri/ACTUL_ADITIONAL_NR_22.pdf#page=2"
     },
     {
+      "id": "2026-12-27:entry_added:Romică Nițu:851",
+      "date": "2026-12-27",
+      "kind": "entry_added",
+      "politician": "Romică Nițu",
+      "source_url": "https://www.dna.ro/comunicat.xhtml?id=9908"
+    },
+    {
       "id": "2026-12-27:entry_added:Victor Chiriloaie:848",
       "date": "2026-12-27",
       "kind": "entry_added",
@@ -38505,7 +38620,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=8171"
     },
     {
-      "id": "2026-12-26:status_change:Iosif Kiss:858",
+      "id": "2026-12-26:status_change:Iosif Kiss:860",
       "date": "2026-12-26",
       "kind": "status_change",
       "title": "Încetare definitivă a procesului penal",
@@ -38516,7 +38631,7 @@
       "source_url": "https://portal.just.ro/64/SitePages/dosare.aspx"
     },
     {
-      "id": "2026-12-26:status_change:Tănase Pelivan:859",
+      "id": "2026-12-26:status_change:Tănase Pelivan:861",
       "date": "2026-12-26",
       "kind": "status_change",
       "title": "Condamnare definitivă cu suspendare",
@@ -43116,7 +43231,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=12117"
     },
     {
-      "id": "2026-08-21:details_update:Constantin Dascălu:850",
+      "id": "2026-08-21:details_update:Constantin Dascălu:852",
       "date": "2026-08-21",
       "kind": "details_update",
       "title": "Profilul a fost separat de fostul deputat omonim din Dolj",
@@ -44488,7 +44603,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=4900"
     },
     {
-      "id": "2026-03-22:details_update:Daniel Tudorache:853",
+      "id": "2026-03-22:details_update:Daniel Tudorache:855",
       "date": "2026-03-22",
       "kind": "details_update",
       "title": "Cronologia dosarului a fost completată",
@@ -44511,7 +44626,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=10233"
     },
     {
-      "id": "2026-03-21:details_update:Marian-Daniel Vanghelie:854",
+      "id": "2026-03-21:details_update:Marian-Daniel Vanghelie:856",
       "date": "2026-03-21",
       "kind": "details_update",
       "title": "Soluția definitivă din 2025 este explicată mai clar",
@@ -46480,6 +46595,72 @@
                 "source": {
                   "url": "https://www.dna.ro/comunicat.xhtml?id=8137",
                   "label": "DNA – încetarea definitivă a procesului penal"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "Daniel Răboj": {
+        "status": "convicted",
+        "verifiedAt": "2026-12-27",
+        "reviewedAt": "2026-12-27",
+        "statusSource": {
+          "url": "https://www.dna.ro/comunicat.xhtml?id=7368",
+          "label": "DNA – soluția definitivă a ÎCCJ"
+        },
+        "chronologies": [
+          {
+            "title": "Dosarul referendumului din 2012",
+            "events": [
+              {
+                "date": "2013-09-27",
+                "label": "Trimitere în judecată",
+                "source": {
+                  "url": "https://www.dna.ro/comunicat.xhtml?id=4342",
+                  "label": "DNA – trimiterea în judecată în dosarul referendumului"
+                }
+              },
+              {
+                "date": "2016-04-22",
+                "label": "Condamnare definitivă",
+                "note": "Decizia nr. 114/22.04.2016, dosar 2795/1/2015.",
+                "source": {
+                  "url": "https://www.dna.ro/comunicat.xhtml?id=7368",
+                  "label": "DNA – soluția definitivă a ÎCCJ"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "Romică Nițu": {
+        "status": "convicted",
+        "verifiedAt": "2026-12-27",
+        "reviewedAt": "2026-12-27",
+        "statusSource": {
+          "url": "https://www.dna.ro/comunicat.xhtml?id=9908",
+          "label": "DNA – soluția definitivă a Curții de Apel Craiova"
+        },
+        "chronologies": [
+          {
+            "title": "Dosarul documentelor pentru subvențiile APIA Gorj",
+            "events": [
+              {
+                "date": "2017-07-18",
+                "label": "Trimitere în judecată",
+                "source": {
+                  "url": "https://www.dna.ro/comunicat.xhtml?id=9911",
+                  "label": "DNA – trimiterea în judecată, punctul 9 al buletinului"
+                }
+              },
+              {
+                "date": "2020-07-23",
+                "label": "Condamnare definitivă",
+                "note": "Decizia nr. 902/23.07.2020.",
+                "source": {
+                  "url": "https://www.dna.ro/comunicat.xhtml?id=9908",
+                  "label": "DNA – soluția definitivă a Curții de Apel Craiova"
                 }
               }
             ]
