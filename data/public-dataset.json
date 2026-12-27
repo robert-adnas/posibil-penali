@@ -38772,6 +38772,103 @@
         "locality": "Bumbești-Pițic",
         "note": null
       }
+    },
+    {
+      "name": "Radu Florea Nistor",
+      "party": "PDL",
+      "party_label": "PDL",
+      "party_context": null,
+      "position": "Fost primar al municipiului Săcele, reales din partea PDL în 2012",
+      "position_type": "mayor",
+      "crime": "Două acuzații de instigare la abuz în serviciu",
+      "status": "acquitted",
+      "verified_at": "2026-12-27",
+      "county": "Brașov",
+      "role_at_time": "Primar al municipiului Săcele",
+      "case_name": "Dosarul locuințelor ANL din Săcele",
+      "sources": [
+        {
+          "label": "Consiliul Local Săcele – HCL nr. 70/2015 și documentul care identifică primarul",
+          "kind": "official",
+          "url": "https://www.municipiulsacele.ro/documente/2015/consiliul_local/hotarari_CL_2015/hcl_mai_2015/hcl_70_21_05_2015.pdf#page=3"
+        },
+        {
+          "label": "DNA – achitarea definitivă în dosarul ANL",
+          "kind": "official",
+          "url": "https://www.dna.ro/comunicat.xhtml?id=8708"
+        },
+        {
+          "label": "DNA – trimiterea în judecată, punctul 1 al buletinului",
+          "kind": "official",
+          "url": "https://www.dna.ro/comunicat.xhtml?id=6507"
+        },
+        {
+          "label": "Aleșii – rezultatele alegerilor locale din Săcele în 2012",
+          "kind": "press",
+          "url": "https://alesii.ro/localitate/brasov/sacele"
+        },
+        {
+          "label": "Săceleanul – schimbarea afilierii și candidatura la Consiliul Local în 2016",
+          "kind": "press",
+          "url": "https://www.saceleanul.ro/pnl-sacele-ii-retrage-sprijinul-politic-florea-radu-nistor/"
+        }
+      ],
+      "source_url": "https://www.municipiulsacele.ro/documente/2015/consiliul_local/hotarari_CL_2015/hcl_mai_2015/hcl_70_21_05_2015.pdf#page=3",
+      "details": "Curtea de Apel Brașov l-a achitat definitiv, prin decizia nr. 32 din 30 ianuarie 2018, pentru ambele acuzații de instigare la abuz în serviciu în dosarul locuințelor ANL din Săcele. Acuzațiile îl priveau în legătură cu prelungirea unor contracte de închiriere. A fost reales primar din partea PDL în 2012. În 2016, presa locală a consemnat plecarea sa din PNL și candidatura la Consiliul Local pe lista ALDE.",
+      "geography": {
+        "county": "Brașov",
+        "basis": "political_base",
+        "locality": "Săcele",
+        "note": null
+      }
+    },
+    {
+      "name": "Florin-Georgel Onescu",
+      "party": "PSD",
+      "party_label": "PSD",
+      "party_context": null,
+      "position": "Fost primar PSD al comunei Lipnița (2004–2015)",
+      "position_type": "mayor",
+      "crime": "Abuz în serviciu",
+      "sentence": "3 ani de închisoare cu suspendare sub supraveghere",
+      "sentence_years": 3,
+      "conviction_year": 2019,
+      "status": "convicted",
+      "verified_at": "2026-12-27",
+      "county": "Constanța",
+      "execution_type": "Suspendare sub supraveghere",
+      "role_at_time": "Primar al comunei Lipnița",
+      "case_name": "Dosarul Portului Izvoarele",
+      "sources": [
+        {
+          "label": "DNA – soluția definitivă a ÎCCJ",
+          "kind": "official",
+          "url": "https://www.dna.ro/comunicat.xhtml?id=9583"
+        },
+        {
+          "label": "DNA – trimiterea în judecată și fapta din dosarul Portului Izvoarele",
+          "kind": "official",
+          "url": "https://www.dna.ro/comunicat.xhtml?id=5508"
+        },
+        {
+          "label": "Cuget Liber – mandatele la Primăria Lipnița și afilierea PSD",
+          "kind": "press",
+          "url": "https://cugetliber.ro/mobile/stiri-politica-administratie-inca-un-primar-psd-din-judetul-constanta-a-ales-demisia-260497"
+        },
+        {
+          "label": "Ziua de Constanța – numărul dosarului și soluția căii extraordinare din 2020",
+          "kind": "press",
+          "url": "https://www.ziuaconstanta.ro/stiri/deschidere-editie/directori-din-cjc-si-oameni-de-afaceri-condamnati-definitiv-s-a-cerut-rejudecarea-dosarului-care-este-raspunsul-judecatorilor-de-la-inalta-curte-731485.html"
+        }
+      ],
+      "source_url": "https://www.dna.ro/comunicat.xhtml?id=9583",
+      "details": "ÎCCJ l-a condamnat definitiv prin decizia nr. 239/A din 11 iulie 2019 la trei ani de închisoare cu suspendare sub supraveghere, pe un termen de patru ani, pentru abuz în serviciu. Cauza îl privește în calitate de primar al comunei Lipnița, pentru includerea Portului Izvoarele în domeniul privat al comunei în 2007, deși bunul făcea parte din domeniul public al statului.",
+      "geography": {
+        "county": "Constanța",
+        "basis": "political_base",
+        "locality": "Lipnița",
+        "note": null
+      }
     }
   ],
   "changeLog": [
@@ -38788,6 +38885,13 @@
       "kind": "entry_added",
       "politician": "Daniel Răboj",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=7368"
+    },
+    {
+      "id": "2026-12-27:entry_added:Florin-Georgel Onescu:857",
+      "date": "2026-12-27",
+      "kind": "entry_added",
+      "politician": "Florin-Georgel Onescu",
+      "source_url": "https://www.dna.ro/comunicat.xhtml?id=9583"
     },
     {
       "id": "2026-12-27:entry_added:Gheorghe Costin:846",
@@ -38825,6 +38929,13 @@
       "source_url": "https://www.arsacis.ro/docuri/ACTUL_ADITIONAL_NR_22.pdf#page=2"
     },
     {
+      "id": "2026-12-27:entry_added:Radu Florea Nistor:856",
+      "date": "2026-12-27",
+      "kind": "entry_added",
+      "politician": "Radu Florea Nistor",
+      "source_url": "https://www.municipiulsacele.ro/documente/2015/consiliul_local/hotarari_CL_2015/hcl_mai_2015/hcl_70_21_05_2015.pdf#page=3"
+    },
+    {
       "id": "2026-12-27:entry_added:Radu-Florin Negrescu:854",
       "date": "2026-12-27",
       "kind": "entry_added",
@@ -38846,7 +38957,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=8171"
     },
     {
-      "id": "2026-12-26:status_change:Iosif Kiss:864",
+      "id": "2026-12-26:status_change:Iosif Kiss:866",
       "date": "2026-12-26",
       "kind": "status_change",
       "title": "Încetare definitivă a procesului penal",
@@ -38857,7 +38968,7 @@
       "source_url": "https://portal.just.ro/64/SitePages/dosare.aspx"
     },
     {
-      "id": "2026-12-26:status_change:Tănase Pelivan:865",
+      "id": "2026-12-26:status_change:Tănase Pelivan:867",
       "date": "2026-12-26",
       "kind": "status_change",
       "title": "Condamnare definitivă cu suspendare",
@@ -43457,7 +43568,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=12117"
     },
     {
-      "id": "2026-08-21:details_update:Constantin Dascălu:856",
+      "id": "2026-08-21:details_update:Constantin Dascălu:858",
       "date": "2026-08-21",
       "kind": "details_update",
       "title": "Profilul a fost separat de fostul deputat omonim din Dolj",
@@ -44829,7 +44940,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=4900"
     },
     {
-      "id": "2026-03-22:details_update:Daniel Tudorache:859",
+      "id": "2026-03-22:details_update:Daniel Tudorache:861",
       "date": "2026-03-22",
       "kind": "details_update",
       "title": "Cronologia dosarului a fost completată",
@@ -44852,7 +44963,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=10233"
     },
     {
-      "id": "2026-03-21:details_update:Marian-Daniel Vanghelie:860",
+      "id": "2026-03-21:details_update:Marian-Daniel Vanghelie:862",
       "date": "2026-03-21",
       "kind": "details_update",
       "title": "Soluția definitivă din 2025 este explicată mai clar",
@@ -47019,6 +47130,72 @@
                 "source": {
                   "url": "https://www.dna.ro/comunicat.xhtml?id=10396",
                   "label": "DNA – soluția definitivă a Curții de Apel Craiova și actualizarea din 2023"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "Radu Florea Nistor": {
+        "status": "acquitted",
+        "verifiedAt": "2026-12-27",
+        "reviewedAt": "2026-12-27",
+        "statusSource": {
+          "url": "https://www.dna.ro/comunicat.xhtml?id=8708",
+          "label": "DNA – achitarea definitivă în dosarul ANL"
+        },
+        "chronologies": [
+          {
+            "title": "Dosarul locuințelor ANL din Săcele",
+            "events": [
+              {
+                "date": "2015-06-29",
+                "label": "Trimitere în judecată",
+                "source": {
+                  "url": "https://www.dna.ro/comunicat.xhtml?id=6507",
+                  "label": "DNA – trimiterea în judecată, punctul 1 al buletinului"
+                }
+              },
+              {
+                "date": "2018-01-30",
+                "label": "Achitare definitivă",
+                "note": "Decizia nr. 32/30.01.2018.",
+                "source": {
+                  "url": "https://www.dna.ro/comunicat.xhtml?id=8708",
+                  "label": "DNA – achitarea definitivă în dosarul ANL"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "Florin-Georgel Onescu": {
+        "status": "convicted",
+        "verifiedAt": "2026-12-27",
+        "reviewedAt": "2026-12-27",
+        "statusSource": {
+          "url": "https://www.dna.ro/comunicat.xhtml?id=9583",
+          "label": "DNA – soluția definitivă a ÎCCJ"
+        },
+        "chronologies": [
+          {
+            "title": "Dosarul Portului Izvoarele",
+            "events": [
+              {
+                "date": "2014-11-11",
+                "label": "Trimitere în judecată",
+                "source": {
+                  "url": "https://www.dna.ro/comunicat.xhtml?id=5508",
+                  "label": "DNA – trimiterea în judecată și fapta din dosarul Portului Izvoarele"
+                }
+              },
+              {
+                "date": "2019-07-11",
+                "label": "Condamnare definitivă",
+                "note": "Decizia nr. 239/A/11.07.2019.",
+                "source": {
+                  "url": "https://www.dna.ro/comunicat.xhtml?id=9583",
+                  "label": "DNA – soluția definitivă a ÎCCJ"
                 }
               }
             ]
