@@ -38680,6 +38680,98 @@
         "locality": "Câmpulung",
         "note": null
       }
+    },
+    {
+      "name": "Radu-Florin Negrescu",
+      "party": "PDL",
+      "party_label": "PDL",
+      "party_context": null,
+      "position": "Fost consilier local PDL în municipiul Iași",
+      "position_type": "local_official",
+      "crime": "Incompatibilitate administrativă",
+      "status": "integrity",
+      "verified_at": "2026-12-27",
+      "county": "Iași",
+      "role_at_time": "Consilier local PDL în municipiul Iași",
+      "case_name": "Constatarea ANI privind cumulul de funcții",
+      "sources": [
+        {
+          "label": "ANI – actul nr. 470/I.I./2009 în registrul oficial",
+          "kind": "official",
+          "url": "https://old.integritate.eu/A.N.I/Rapoarte-%C8%99i-audit.aspx#:~:text=Negrescu%20Radu%20Florin"
+        },
+        {
+          "label": "ANI – comunicatul privind rămânerea definitivă a actului",
+          "kind": "official",
+          "url": "https://old.integritate.eu/Comunicate.aspx?Action=1&M=NewsV2&NewsId=209&PID=20&currentPage=101"
+        },
+        {
+          "label": "Ziarul de Iași – mandatul la Consiliul Local și afilierea PDL în 2009",
+          "kind": "press",
+          "url": "https://www.ziaruldeiasi.ro/stiri/consilieri-care-sug-la-doua-tite--5ilo.html"
+        }
+      ],
+      "source_url": "https://old.integritate.eu/A.N.I/Rapoarte-%C8%99i-audit.aspx#:~:text=Negrescu%20Radu%20Florin",
+      "details": "Agenția Națională de Integritate a stabilit, prin actul nr. 470/I.I./2009 din 24 noiembrie 2009, că Radu-Florin Negrescu se afla în incompatibilitate începând cu 9 iunie 2009. Ocupa simultan funcția de consilier local în municipiul Iași și pe cea de director coordonator al Comisariatului Regional pentru Protecția Consumatorilor Iași. La 29 martie 2010, ANI a anunțat că actul administrativ a rămas definitiv prin necontestare.",
+      "geography": {
+        "county": "Iași",
+        "basis": "political_base",
+        "locality": "Iași",
+        "note": null
+      }
+    },
+    {
+      "name": "Michy Nioață",
+      "party": "PSD",
+      "party_label": "PSD",
+      "party_context": null,
+      "position": "Fost primar al comunei Bumbești-Pițic, reales din partea PSD în 2020",
+      "position_type": "mayor",
+      "crime": "Complicitate la folosirea de documente false pentru fonduri europene și fals în înscrisuri sub semnătură privată",
+      "sentence": "2 ani și 3 luni de închisoare cu executare",
+      "sentence_years": 2.25,
+      "conviction_year": 2021,
+      "status": "convicted",
+      "verified_at": "2026-12-27",
+      "county": "Gorj",
+      "execution_type": "Cu executare",
+      "role_at_time": "Primar al comunei Bumbești-Pițic",
+      "case_name": "Dosarul finanțării europene pentru o fermă zootehnică",
+      "sources": [
+        {
+          "label": "DNA – soluția definitivă a Curții de Apel Craiova și actualizarea din 2023",
+          "kind": "official",
+          "url": "https://www.dna.ro/comunicat.xhtml?id=10396"
+        },
+        {
+          "label": "DNA – trimiterea în judecată, punctul 4 al buletinului",
+          "kind": "official",
+          "url": "https://www.dna.ro/comunicat.xhtml?id=8541"
+        },
+        {
+          "label": "Gorj Express – confirmarea liberării condiționate în 2022",
+          "kind": "press",
+          "url": "https://www.gorjexpress.ro/primarul-nioata-eliberat-din-penitenciar/"
+        },
+        {
+          "label": "Pandurul – realegerea în funcția de primar în 2020",
+          "kind": "press",
+          "url": "https://www.pandurul.ro/articol/13-i-a-purtat-ghinion-unui-candidat-la-alegerile-l_127900.html"
+        },
+        {
+          "label": "Pandurul – trecerea de la PC la PSD în martie 2016",
+          "kind": "press",
+          "url": "https://www.pandurul.ro/articol/psd-a-luat-primari-de-la-unpr-si-pc_76984.html"
+        }
+      ],
+      "source_url": "https://www.dna.ro/comunicat.xhtml?id=10396",
+      "details": "Curtea de Apel Craiova l-a condamnat definitiv prin decizia nr. 691 din 21 aprilie 2021 la doi ani și trei luni de închisoare cu executare. Cauza privește complicitatea la folosirea de documente false pentru fonduri europene destinate unei ferme zootehnice și falsul în înscrisuri sub semnătură privată. Tribunalul Gorj a confirmat liberarea condiționată la 31 mai 2022, potrivit presei locale. Decizia din 4 mai 2023 privind prescripția i-a vizat pe alți doi inculpați din dosar. Nioață a trecut de la PC la PSD în 2016 și a fost reales primar din partea PSD în 2020.",
+      "geography": {
+        "county": "Gorj",
+        "basis": "political_base",
+        "locality": "Bumbești-Pițic",
+        "note": null
+      }
     }
   ],
   "changeLog": [
@@ -38719,11 +38811,25 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=5737"
     },
     {
+      "id": "2026-12-27:entry_added:Michy Nioață:855",
+      "date": "2026-12-27",
+      "kind": "entry_added",
+      "politician": "Michy Nioață",
+      "source_url": "https://www.dna.ro/comunicat.xhtml?id=10396"
+    },
+    {
       "id": "2026-12-27:entry_added:Mihai Bîzdîgă:847",
       "date": "2026-12-27",
       "kind": "entry_added",
       "politician": "Mihai Bîzdîgă",
       "source_url": "https://www.arsacis.ro/docuri/ACTUL_ADITIONAL_NR_22.pdf#page=2"
+    },
+    {
+      "id": "2026-12-27:entry_added:Radu-Florin Negrescu:854",
+      "date": "2026-12-27",
+      "kind": "entry_added",
+      "politician": "Radu-Florin Negrescu",
+      "source_url": "https://old.integritate.eu/A.N.I/Rapoarte-%C8%99i-audit.aspx#:~:text=Negrescu%20Radu%20Florin"
     },
     {
       "id": "2026-12-27:entry_added:Romică Nițu:851",
@@ -38740,7 +38846,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=8171"
     },
     {
-      "id": "2026-12-26:status_change:Iosif Kiss:862",
+      "id": "2026-12-26:status_change:Iosif Kiss:864",
       "date": "2026-12-26",
       "kind": "status_change",
       "title": "Încetare definitivă a procesului penal",
@@ -38751,7 +38857,7 @@
       "source_url": "https://portal.just.ro/64/SitePages/dosare.aspx"
     },
     {
-      "id": "2026-12-26:status_change:Tănase Pelivan:863",
+      "id": "2026-12-26:status_change:Tănase Pelivan:865",
       "date": "2026-12-26",
       "kind": "status_change",
       "title": "Condamnare definitivă cu suspendare",
@@ -43351,7 +43457,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=12117"
     },
     {
-      "id": "2026-08-21:details_update:Constantin Dascălu:854",
+      "id": "2026-08-21:details_update:Constantin Dascălu:856",
       "date": "2026-08-21",
       "kind": "details_update",
       "title": "Profilul a fost separat de fostul deputat omonim din Dolj",
@@ -44723,7 +44829,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=4900"
     },
     {
-      "id": "2026-03-22:details_update:Daniel Tudorache:857",
+      "id": "2026-03-22:details_update:Daniel Tudorache:859",
       "date": "2026-03-22",
       "kind": "details_update",
       "title": "Cronologia dosarului a fost completată",
@@ -44746,7 +44852,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=10233"
     },
     {
-      "id": "2026-03-21:details_update:Marian-Daniel Vanghelie:858",
+      "id": "2026-03-21:details_update:Marian-Daniel Vanghelie:860",
       "date": "2026-03-21",
       "kind": "details_update",
       "title": "Soluția definitivă din 2025 este explicată mai clar",
@@ -46847,6 +46953,72 @@
                 "source": {
                   "url": "https://www.dna.ro/comunicat.xhtml?id=6000",
                   "label": "DNA – soluția definitivă a Curții de Apel București"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "Radu-Florin Negrescu": {
+        "status": "integrity",
+        "verifiedAt": "2026-12-27",
+        "reviewedAt": "2026-12-27",
+        "statusSource": {
+          "url": "https://old.integritate.eu/Comunicate.aspx?Action=1&M=NewsV2&NewsId=209&PID=20&currentPage=101",
+          "label": "ANI – comunicatul privind rămânerea definitivă a actului"
+        },
+        "chronologies": [
+          {
+            "title": "Constatarea ANI privind cumulul de funcții",
+            "events": [
+              {
+                "date": "2009-11-24",
+                "label": "ANI emite actul de constatare a incompatibilității",
+                "source": {
+                  "url": "https://old.integritate.eu/A.N.I/Rapoarte-%C8%99i-audit.aspx#:~:text=Negrescu%20Radu%20Florin",
+                  "label": "ANI – actul nr. 470/I.I./2009 în registrul oficial"
+                }
+              },
+              {
+                "date": "2010-03-29",
+                "label": "ANI confirmă că actul a rămas definitiv",
+                "note": "Decizia nr. 470/I.I./2009.",
+                "source": {
+                  "url": "https://old.integritate.eu/Comunicate.aspx?Action=1&M=NewsV2&NewsId=209&PID=20&currentPage=101",
+                  "label": "ANI – comunicatul privind rămânerea definitivă a actului"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "Michy Nioață": {
+        "status": "convicted",
+        "verifiedAt": "2026-12-27",
+        "reviewedAt": "2026-12-27",
+        "statusSource": {
+          "url": "https://www.dna.ro/comunicat.xhtml?id=10396",
+          "label": "DNA – soluția definitivă a Curții de Apel Craiova și actualizarea din 2023"
+        },
+        "chronologies": [
+          {
+            "title": "Dosarul finanțării europene pentru o fermă zootehnică",
+            "events": [
+              {
+                "date": "2017-12-06",
+                "label": "Trimitere în judecată",
+                "source": {
+                  "url": "https://www.dna.ro/comunicat.xhtml?id=8541",
+                  "label": "DNA – trimiterea în judecată, punctul 4 al buletinului"
+                }
+              },
+              {
+                "date": "2021-04-21",
+                "label": "Condamnare definitivă",
+                "note": "Decizia nr. 691/21.04.2021.",
+                "source": {
+                  "url": "https://www.dna.ro/comunicat.xhtml?id=10396",
+                  "label": "DNA – soluția definitivă a Curții de Apel Craiova și actualizarea din 2023"
                 }
               }
             ]
