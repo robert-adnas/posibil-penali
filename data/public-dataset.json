@@ -39254,6 +39254,49 @@
         "locality": "Săcele",
         "note": null
       }
+    },
+    {
+      "name": "Gheorghe Dumitriu",
+      "party": "PC",
+      "party_label": "PC",
+      "party_context": null,
+      "position": "Fost consilier local al comunei Valea Lupului",
+      "position_type": "local_official",
+      "crime": "Trafic de influență",
+      "sentence": "3 ani de închisoare cu suspendare, cu termen de supraveghere de 5 ani",
+      "sentence_years": 3,
+      "conviction_year": 2016,
+      "status": "convicted",
+      "verified_at": "2026-12-27",
+      "county": "Iași",
+      "execution_type": "Suspendare sub supraveghere",
+      "role_at_time": "Consilier local al comunei Valea Lupului",
+      "case_name": "Dosarul terenului din Valea Lupului",
+      "sources": [
+        {
+          "label": "Consiliul Local Valea Lupului – hotărârea nr. 70 din 21 decembrie 2015",
+          "kind": "official",
+          "url": "https://comuna-valealupului.ro/wp-content/uploads/2016/03/Hotararea-Consiliului-Local-Valea-Lupului-21-decembrie-2015.pdf#page=1"
+        },
+        {
+          "label": "DNA – decizia definitivă a Curții de Apel Iași",
+          "kind": "official",
+          "url": "https://www.dna.ro/comunicat.xhtml?id=7821"
+        },
+        {
+          "label": "DNA – trimiterea în judecată, punctul 5",
+          "kind": "official",
+          "url": "https://www.dna.ro/comunicat.xhtml?id=5075"
+        }
+      ],
+      "source_url": "https://comuna-valealupului.ro/wp-content/uploads/2016/03/Hotararea-Consiliului-Local-Valea-Lupului-21-decembrie-2015.pdf#page=1",
+      "details": "Curtea de Apel Iași l-a condamnat definitiv pentru trafic de influență, prin decizia nr. 701 din 26 octombrie 2016, la trei ani de închisoare cu suspendarea executării pe durata unui termen de supraveghere de cinci ani. Instanța l-a obligat și la plata a 5.000 de lei daune morale către partea civilă. Dosarul privea o tranzacție imobiliară în Valea Lupului în 2012, când Dumitriu era consilier local. În declarația de interese din aprilie 2013, el a menționat că era președintele organizației locale a Partidului Conservator.",
+      "geography": {
+        "county": "Iași",
+        "basis": "political_base",
+        "locality": "Valea Lupului",
+        "note": null
+      }
     }
   ],
   "changeLog": [
@@ -39319,6 +39362,13 @@
       "kind": "entry_added",
       "politician": "Gheorghe Costin",
       "source_url": "https://www.cdep.ro/ords/pls/parlam/interpelari2015.detalii?idi=44134&idl=0"
+    },
+    {
+      "id": "2026-12-27:entry_added:Gheorghe Dumitriu:866",
+      "date": "2026-12-27",
+      "kind": "entry_added",
+      "politician": "Gheorghe Dumitriu",
+      "source_url": "https://comuna-valealupului.ro/wp-content/uploads/2016/03/Hotararea-Consiliului-Local-Valea-Lupului-21-decembrie-2015.pdf#page=1"
     },
     {
       "id": "2026-12-27:entry_added:Gheorghe Nicuț:852",
@@ -39398,7 +39448,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=8171"
     },
     {
-      "id": "2026-12-26:status_change:Iosif Kiss:874",
+      "id": "2026-12-26:status_change:Iosif Kiss:875",
       "date": "2026-12-26",
       "kind": "status_change",
       "title": "Încetare definitivă a procesului penal",
@@ -39409,7 +39459,7 @@
       "source_url": "https://portal.just.ro/64/SitePages/dosare.aspx"
     },
     {
-      "id": "2026-12-26:status_change:Tănase Pelivan:875",
+      "id": "2026-12-26:status_change:Tănase Pelivan:876",
       "date": "2026-12-26",
       "kind": "status_change",
       "title": "Condamnare definitivă cu suspendare",
@@ -44009,7 +44059,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=12117"
     },
     {
-      "id": "2026-08-21:details_update:Constantin Dascălu:866",
+      "id": "2026-08-21:details_update:Constantin Dascălu:867",
       "date": "2026-08-21",
       "kind": "details_update",
       "title": "Profilul a fost separat de fostul deputat omonim din Dolj",
@@ -45381,7 +45431,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=4900"
     },
     {
-      "id": "2026-03-22:details_update:Daniel Tudorache:869",
+      "id": "2026-03-22:details_update:Daniel Tudorache:870",
       "date": "2026-03-22",
       "kind": "details_update",
       "title": "Cronologia dosarului a fost completată",
@@ -45404,7 +45454,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=10233"
     },
     {
-      "id": "2026-03-21:details_update:Marian-Daniel Vanghelie:870",
+      "id": "2026-03-21:details_update:Marian-Daniel Vanghelie:871",
       "date": "2026-03-21",
       "kind": "details_update",
       "title": "Soluția definitivă din 2025 este explicată mai clar",
@@ -47900,6 +47950,39 @@
                 "source": {
                   "url": "https://www.dna.ro/comunicat.xhtml?id=8708",
                   "label": "DNA – achitarea definitivă și amenda administrativă"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "Gheorghe Dumitriu": {
+        "status": "convicted",
+        "verifiedAt": "2026-12-27",
+        "reviewedAt": "2026-12-27",
+        "statusSource": {
+          "url": "https://www.dna.ro/comunicat.xhtml?id=7821",
+          "label": "DNA – decizia definitivă a Curții de Apel Iași"
+        },
+        "chronologies": [
+          {
+            "title": "Dosarul terenului din Valea Lupului",
+            "events": [
+              {
+                "date": "2014-06-27",
+                "label": "Trimitere în judecată",
+                "source": {
+                  "url": "https://www.dna.ro/comunicat.xhtml?id=5075",
+                  "label": "DNA – trimiterea în judecată, punctul 5"
+                }
+              },
+              {
+                "date": "2016-10-26",
+                "label": "Condamnare definitivă pentru trafic de influență",
+                "note": "Decizia nr. 701/26.10.2016.",
+                "source": {
+                  "url": "https://www.dna.ro/comunicat.xhtml?id=7821",
+                  "label": "DNA – decizia definitivă a Curții de Apel Iași"
                 }
               }
             ]
