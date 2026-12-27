@@ -39345,6 +39345,65 @@
         "locality": "Botoșani",
         "note": null
       }
+    },
+    {
+      "name": "Victor Prodan",
+      "party": "PNL",
+      "party_label": "PNL",
+      "party_context": null,
+      "position": "Fost primar al orașului Ungheni, județul Mureș",
+      "position_type": "local_official",
+      "crime": "Acuzații de abuz în serviciu, spălare de bani și conflict de interese",
+      "status": "prescribed",
+      "verified_at": "2026-12-27",
+      "county": "Mureș",
+      "role_at_time": "Primar al orașului Ungheni (mandatul 2012–2016)",
+      "case_name": "Dosarul terenului pentru parcul fotovoltaic din Ungheni (3046/102/2015)",
+      "sources": [
+        {
+          "label": "Curtea de Apel Târgu Mureș – respingerea definitivă a recursului în dosarul de suspendare",
+          "kind": "official",
+          "url": "https://portal.csm1909.ro/dosar/20010200119613"
+        },
+        {
+          "label": "DNA – trimiterea în judecată și soluția definitivă",
+          "kind": "official",
+          "url": "https://www.dna.ro/faces/comunicat.xhtml?id=6920"
+        },
+        {
+          "label": "Prefectura Mureș – raportul ANI definitiv și sancțiunea disciplinară",
+          "kind": "official",
+          "url": "https://ms.prefectura.mai.gov.ro/masura-disciplinara-aplicata-primarului-orasului-ungheni/"
+        },
+        {
+          "label": "Primăria Ungheni – documentele alegerilor locale din 2024",
+          "kind": "official",
+          "url": "https://www.primariaungheni.ro/acasa/alegeri-locale-2024/"
+        },
+        {
+          "label": "Tribunalul Mureș – acțiunea privind încetarea mandatului",
+          "kind": "official",
+          "url": "https://portal.csm1909.ro/dosar/708010200119538"
+        },
+        {
+          "label": "Tribunalul Mureș – cererea de suspendare a ordinului prefectului",
+          "kind": "official",
+          "url": "https://portal.csm1909.ro/dosar/708010200119613"
+        },
+        {
+          "label": "Zi de Zi – candidatura PNL pentru Primăria Ungheni în 2024",
+          "kind": "press",
+          "url": "https://www.zi-de-zi.ro/2024/04/30/victor-prodan-pnl-candidat-pentru-un-nou-mandat-de-primar-la-ungheni/"
+        }
+      ],
+      "source_url": "https://portal.csm1909.ro/dosar/20010200119613",
+      "details": "Prin decizia nr. 123 din 17 februarie 2023, Curtea de Apel Târgu Mureș a dispus definitiv încetarea procesului penal față de Victor Prodan ca urmare a prescripției răspunderii penale. Pe latura civilă, instanța l-a obligat la plata a 1.097.357 de lei către orașul Ungheni, cu titlu de prejudiciu material. În procedura administrativă de integritate, raportul ANI care a constatat un conflict de interese a rămas definitiv la Înalta Curte la 20 martie 2025, iar prefectul a dispus în aprilie 2025 reducerea indemnizației cu 10% timp de trei luni. La 14 decembrie 2026, Tribunalul Mureș a respins definitiv acțiunea lui Prodan împotriva prefectului în dosarul privind încetarea mandatului.",
+      "geography": {
+        "county": "Mureș",
+        "basis": "political_base",
+        "locality": "Ungheni",
+        "note": null
+      }
     }
   ],
   "changeLog": [
@@ -39503,7 +39562,14 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=8171"
     },
     {
-      "id": "2026-12-26:status_change:Iosif Kiss:876",
+      "id": "2026-12-27:entry_added:Victor Prodan:868",
+      "date": "2026-12-27",
+      "kind": "entry_added",
+      "politician": "Victor Prodan",
+      "source_url": "https://portal.csm1909.ro/dosar/20010200119613"
+    },
+    {
+      "id": "2026-12-26:status_change:Iosif Kiss:877",
       "date": "2026-12-26",
       "kind": "status_change",
       "title": "Încetare definitivă a procesului penal",
@@ -39514,7 +39580,7 @@
       "source_url": "https://portal.just.ro/64/SitePages/dosare.aspx"
     },
     {
-      "id": "2026-12-26:status_change:Tănase Pelivan:877",
+      "id": "2026-12-26:status_change:Tănase Pelivan:878",
       "date": "2026-12-26",
       "kind": "status_change",
       "title": "Condamnare definitivă cu suspendare",
@@ -44114,7 +44180,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=12117"
     },
     {
-      "id": "2026-08-21:details_update:Constantin Dascălu:868",
+      "id": "2026-08-21:details_update:Constantin Dascălu:869",
       "date": "2026-08-21",
       "kind": "details_update",
       "title": "Profilul a fost separat de fostul deputat omonim din Dolj",
@@ -45486,7 +45552,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=4900"
     },
     {
-      "id": "2026-03-22:details_update:Daniel Tudorache:871",
+      "id": "2026-03-22:details_update:Daniel Tudorache:872",
       "date": "2026-03-22",
       "kind": "details_update",
       "title": "Cronologia dosarului a fost completată",
@@ -45509,7 +45575,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=10233"
     },
     {
-      "id": "2026-03-21:details_update:Marian-Daniel Vanghelie:872",
+      "id": "2026-03-21:details_update:Marian-Daniel Vanghelie:873",
       "date": "2026-03-21",
       "kind": "details_update",
       "title": "Soluția definitivă din 2025 este explicată mai clar",
@@ -48071,6 +48137,93 @@
                 "source": {
                   "url": "https://www.scj.ro/1093/Detalii-jurisprudenta?customQuery%5B0%5D.Key=id&customQuery%5B0%5D.Value=172097",
                   "label": "ÎCCJ – decizia 6/A/2021, care redă hotărârea definitivă a Curții de Apel Suceava"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "Victor Prodan": {
+        "status": "prescribed",
+        "verifiedAt": "2026-12-27",
+        "reviewedAt": "2026-12-27",
+        "statusSource": {
+          "url": "https://www.dna.ro/faces/comunicat.xhtml?id=6920",
+          "label": "DNA – trimiterea în judecată și soluția definitivă"
+        },
+        "chronologies": [
+          {
+            "title": "Dosarul terenului pentru parcul fotovoltaic din Ungheni (3046/102/2015)",
+            "events": [
+              {
+                "date": "2015-12-09",
+                "label": "DNA anunță trimiterea în judecată",
+                "source": {
+                  "url": "https://www.dna.ro/faces/comunicat.xhtml?id=6920",
+                  "label": "DNA – trimiterea în judecată și soluția definitivă"
+                }
+              },
+              {
+                "date": "2023-02-17",
+                "label": "Încetarea definitivă a procesului penal prin prescripție",
+                "note": "Decizia nr. 123/17.02.2023.",
+                "source": {
+                  "url": "https://www.dna.ro/faces/comunicat.xhtml?id=6920",
+                  "label": "DNA – trimiterea în judecată și soluția definitivă"
+                }
+              }
+            ]
+          },
+          {
+            "title": "Raportul ANI privind conflictul de interese administrativ",
+            "events": [
+              {
+                "date": "2025-03-20",
+                "label": "Raportul ANI rămâne definitiv la Înalta Curte",
+                "note": "Decizia nr. 1641/20.03.2025.",
+                "source": {
+                  "url": "https://ms.prefectura.mai.gov.ro/masura-disciplinara-aplicata-primarului-orasului-ungheni/",
+                  "label": "Prefectura Mureș – raportul ANI definitiv și sancțiunea disciplinară"
+                }
+              },
+              {
+                "date": "2025-04-14",
+                "label": "Prefectul dispune reducerea indemnizației cu 10% timp de trei luni",
+                "note": "Ordinul nr. 146/14.04.2025.",
+                "source": {
+                  "url": "https://ms.prefectura.mai.gov.ro/masura-disciplinara-aplicata-primarului-orasului-ungheni/",
+                  "label": "Prefectura Mureș – raportul ANI definitiv și sancțiunea disciplinară"
+                }
+              }
+            ]
+          },
+          {
+            "title": "Litigiile privind încetarea mandatului de primar",
+            "events": [
+              {
+                "date": "2026-10-22",
+                "label": "Tribunalul respinge cererea de suspendare a ordinului prefectului",
+                "note": "Sentința nr. 772/22.10.2026 privind Ordinul nr. 376/29.09.2026, dosarul 4376/102/2026.",
+                "source": {
+                  "url": "https://portal.csm1909.ro/dosar/708010200119613",
+                  "label": "Tribunalul Mureș – cererea de suspendare a ordinului prefectului"
+                }
+              },
+              {
+                "date": "2026-11-17",
+                "label": "Curtea de Apel respinge definitiv recursul privind suspendarea",
+                "source": {
+                  "url": "https://portal.csm1909.ro/dosar/20010200119613",
+                  "label": "Curtea de Apel Târgu Mureș – respingerea definitivă a recursului în dosarul de suspendare"
+                }
+              },
+              {
+                "date": "2026-12-14",
+                "label": "Tribunalul respinge definitiv acțiunea privind încetarea mandatului",
+                "note": "Dosarul 4325/102/2026.",
+                "source": {
+                  "url": "https://portal.csm1909.ro/dosar/708010200119538",
+                  "label": "Tribunalul Mureș – acțiunea privind încetarea mandatului"
                 }
               }
             ]
