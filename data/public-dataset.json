@@ -39297,6 +39297,54 @@
         "locality": "Valea Lupului",
         "note": null
       }
+    },
+    {
+      "name": "Cătălin Virgil Alexa",
+      "party": "PDL",
+      "party_label": "PDL",
+      "party_context": null,
+      "position": "Fost viceprimar PD-L al municipiului Botoșani (2008–2012)",
+      "position_type": "local_official",
+      "crime": "Abuz în serviciu contra intereselor publice în formă calificată și conflict de interese",
+      "sentence": "2 ani de închisoare cu suspendare condiționată pe un termen de încercare de 4 ani",
+      "sentence_years": 2,
+      "conviction_year": 2019,
+      "status": "convicted",
+      "verified_at": "2026-12-27",
+      "county": "Botoșani",
+      "execution_type": "Suspendare condiționată",
+      "role_at_time": "Viceprimar al municipiului Botoșani și președinte al comisiei de evaluare a ofertelor",
+      "case_name": "Dosarul contractului de asistență tehnică pentru reabilitarea termoficării din Botoșani",
+      "sources": [
+        {
+          "label": "Consiliul Local Botoșani – procesul-verbal al ședinței din 30 aprilie 2014, p. 16",
+          "kind": "official",
+          "url": "https://www1.primariabt.ro/pv/2014/pv30.04.2014.pdf#page=16"
+        },
+        {
+          "label": "DNA – trimiterea în judecată",
+          "kind": "official",
+          "url": "https://www.dna.ro/comunicat.xhtml?id=6988"
+        },
+        {
+          "label": "ÎCCJ – decizia 6/A/2021, care redă hotărârea definitivă a Curții de Apel Suceava",
+          "kind": "official",
+          "url": "https://www.scj.ro/1093/Detalii-jurisprudenta?customQuery%5B0%5D.Key=id&customQuery%5B0%5D.Value=172097"
+        },
+        {
+          "label": "Prospectul emisiunii de obligațiuni a municipiului Botoșani – viceprimarul și afilierea PD-L, p. 43",
+          "kind": "official",
+          "url": "https://www.bvb.ro/infocont/infocont10/Prospect_OPPV_BTS26.pdf#page=43"
+        }
+      ],
+      "source_url": "https://www1.primariabt.ro/pv/2014/pv30.04.2014.pdf#page=16",
+      "details": "Curtea de Apel Suceava l-a condamnat definitiv pe Cătălin Virgil Alexa prin decizia nr. 245 din 5 martie 2019 la doi ani de închisoare cu suspendare condiționată pe un termen de încercare de patru ani. Dosarul privea atribuirea în 2011 a unui contract de asistență tehnică pentru lucrările de reabilitare a termoficării din Botoșani, când era viceprimar și prezida comisia de evaluare a ofertelor. Instanța de apel a înlăturat interdicția de zece ani de a ocupa o funcție publică stabilită la fond pentru infracțiunea de conflict de interese.",
+      "geography": {
+        "county": "Botoșani",
+        "basis": "political_base",
+        "locality": "Botoșani",
+        "note": null
+      }
     }
   ],
   "changeLog": [
@@ -39313,6 +39361,13 @@
       "kind": "entry_added",
       "politician": "Călin Ioan Andrei",
       "source_url": "https://www.primariacampulung.ro/file-zone/registre/HCL/2011/HCL%20nr.%20182%20din%2029.12.2011.pdf#page=2"
+    },
+    {
+      "id": "2026-12-27:entry_added:Cătălin Virgil Alexa:867",
+      "date": "2026-12-27",
+      "kind": "entry_added",
+      "politician": "Cătălin Virgil Alexa",
+      "source_url": "https://www1.primariabt.ro/pv/2014/pv30.04.2014.pdf#page=16"
     },
     {
       "id": "2026-12-27:entry_added:Daniel Ciurea:865",
@@ -39448,7 +39503,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=8171"
     },
     {
-      "id": "2026-12-26:status_change:Iosif Kiss:875",
+      "id": "2026-12-26:status_change:Iosif Kiss:876",
       "date": "2026-12-26",
       "kind": "status_change",
       "title": "Încetare definitivă a procesului penal",
@@ -39459,7 +39514,7 @@
       "source_url": "https://portal.just.ro/64/SitePages/dosare.aspx"
     },
     {
-      "id": "2026-12-26:status_change:Tănase Pelivan:876",
+      "id": "2026-12-26:status_change:Tănase Pelivan:877",
       "date": "2026-12-26",
       "kind": "status_change",
       "title": "Condamnare definitivă cu suspendare",
@@ -44059,7 +44114,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=12117"
     },
     {
-      "id": "2026-08-21:details_update:Constantin Dascălu:867",
+      "id": "2026-08-21:details_update:Constantin Dascălu:868",
       "date": "2026-08-21",
       "kind": "details_update",
       "title": "Profilul a fost separat de fostul deputat omonim din Dolj",
@@ -45431,7 +45486,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=4900"
     },
     {
-      "id": "2026-03-22:details_update:Daniel Tudorache:870",
+      "id": "2026-03-22:details_update:Daniel Tudorache:871",
       "date": "2026-03-22",
       "kind": "details_update",
       "title": "Cronologia dosarului a fost completată",
@@ -45454,7 +45509,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=10233"
     },
     {
-      "id": "2026-03-21:details_update:Marian-Daniel Vanghelie:871",
+      "id": "2026-03-21:details_update:Marian-Daniel Vanghelie:872",
       "date": "2026-03-21",
       "kind": "details_update",
       "title": "Soluția definitivă din 2025 este explicată mai clar",
@@ -47983,6 +48038,39 @@
                 "source": {
                   "url": "https://www.dna.ro/comunicat.xhtml?id=7821",
                   "label": "DNA – decizia definitivă a Curții de Apel Iași"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "Cătălin Virgil Alexa": {
+        "status": "convicted",
+        "verifiedAt": "2026-12-27",
+        "reviewedAt": "2026-12-27",
+        "statusSource": {
+          "url": "https://www.scj.ro/1093/Detalii-jurisprudenta?customQuery%5B0%5D.Key=id&customQuery%5B0%5D.Value=172097",
+          "label": "ÎCCJ – decizia 6/A/2021, care redă hotărârea definitivă a Curții de Apel Suceava"
+        },
+        "chronologies": [
+          {
+            "title": "Dosarul contractului de asistență tehnică pentru reabilitarea termoficării din Botoșani",
+            "events": [
+              {
+                "date": "2015-12-23",
+                "label": "DNA anunță trimiterea în judecată",
+                "source": {
+                  "url": "https://www.dna.ro/comunicat.xhtml?id=6988",
+                  "label": "DNA – trimiterea în judecată"
+                }
+              },
+              {
+                "date": "2019-03-05",
+                "label": "Condamnare definitivă cu suspendare condiționată",
+                "note": "Decizia nr. 245/05.03.2019.",
+                "source": {
+                  "url": "https://www.scj.ro/1093/Detalii-jurisprudenta?customQuery%5B0%5D.Key=id&customQuery%5B0%5D.Value=172097",
+                  "label": "ÎCCJ – decizia 6/A/2021, care redă hotărârea definitivă a Curții de Apel Suceava"
                 }
               }
             ]
