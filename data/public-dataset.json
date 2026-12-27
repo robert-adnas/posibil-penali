@@ -38967,6 +38967,107 @@
         "locality": "Câmpulung Moldovenesc",
         "note": null
       }
+    },
+    {
+      "name": "Octavian Mircea Florian Codreanu",
+      "party": "PD",
+      "party_label": "PD",
+      "party_context": null,
+      "position": "Fost primar al municipiului Beiuș (1996–2000) și ulterior consilier local PD",
+      "position_type": "mayor",
+      "crime": "Complicitate la abuz în serviciu și fals intelectual",
+      "sentence": "2 ani și 3 luni de închisoare cu suspendare sub supraveghere",
+      "sentence_years": 2.25,
+      "conviction_year": 2016,
+      "status": "convicted",
+      "verified_at": "2026-12-27",
+      "county": "Bihor",
+      "execution_type": "Suspendare sub supraveghere",
+      "role_at_time": "Membru al comisiei de recepție a lucrărilor din Beiuș",
+      "case_name": "Dosarul lucrărilor de apă și canalizare din Beiuș",
+      "sources": [
+        {
+          "label": "DNA – soluția definitivă a ÎCCJ",
+          "kind": "official",
+          "url": "https://www.dna.ro/comunicat.xhtml?id=7518"
+        },
+        {
+          "label": "DNA – trimiterea în judecată în dosarul Beiuș",
+          "kind": "official",
+          "url": "https://www.dna.ro/comunicat.xhtml?id=4271"
+        },
+        {
+          "label": "Primăria Beiuș – istoricul local care identifică primarul din 1996",
+          "kind": "official",
+          "url": "https://www.municipiulbeius.ro/sport/"
+        },
+        {
+          "label": "BIHOREANUL – condamnările și procedurile de executare care au urmat",
+          "kind": "press",
+          "url": "https://www.ebihoreanul.ro/stiri/la-inchisoare-din-greseala-fostul-subprefect-psd-nicu-odobasianu-si-inca-trei-colegi-de-dosar-penal-bagati-in-puscarie-pentru-a-doua-oara-din-neglijenta-140577.html"
+        },
+        {
+          "label": "Crișana – validarea mandatului la Consiliul Local Beiuș",
+          "kind": "press",
+          "url": "https://www.crisana.ro/stiri/actualitate-2/beius-consilierii-municipali-s-au-adunat-si-s-au-validat-105231.html"
+        }
+      ],
+      "source_url": "https://www.dna.ro/comunicat.xhtml?id=7518",
+      "details": "ÎCCJ l-a condamnat definitiv prin decizia nr. 131 din 3 iunie 2016 la doi ani și trei luni de închisoare cu suspendare sub supraveghere, pe un termen de patru ani. Condamnarea privește complicitatea la abuz în serviciu și falsul intelectual în calitate de membru al comisiei de recepție a lucrărilor de apă și canalizare. Fusese primar al municipiului Beiuș în perioada 1996–2000. Ulterior, presa locală a consemnat validarea mandatului său de consilier local PD.",
+      "geography": {
+        "county": "Bihor",
+        "basis": "political_base",
+        "locality": "Beiuș",
+        "note": null
+      }
+    },
+    {
+      "name": "Dávid Bölöni",
+      "party": "UDMR",
+      "party_label": "UDMR",
+      "party_context": null,
+      "position": "Fost primar UDMR al comunei Cernat",
+      "position_type": "mayor",
+      "crime": "Folosirea de documente false sau inexacte pentru obținerea pe nedrept de fonduri europene",
+      "sentence": "1 an și 4 luni de închisoare cu suspendare",
+      "sentence_years": 1.33,
+      "conviction_year": 2017,
+      "status": "convicted",
+      "verified_at": "2026-12-27",
+      "county": "Covasna",
+      "execution_type": "Cu suspendare",
+      "role_at_time": "Primar UDMR al comunei Cernat",
+      "case_name": "Dosarul subvențiilor pentru pășunile din Cernat",
+      "sources": [
+        {
+          "label": "Consiliul Județean Covasna – confirmarea condamnării și a soluției în apel",
+          "kind": "official",
+          "url": "https://www.cjcv.ro/ro/stiri_pagina17.html#:~:text=Prefectul%20Sebastian%20Cucu"
+        },
+        {
+          "label": "DNA – trimiterea în judecată, punctul 10 al buletinului",
+          "kind": "official",
+          "url": "https://www.dna.ro/comunicat.xhtml?id=7875"
+        },
+        {
+          "label": "Monitorul Oficial al Județului Covasna – primarul UDMR al comunei Cernat",
+          "kind": "official",
+          "url": "https://www.cjcv.ro/_f/arhiva_hotarari/2006/MONITORUL_OFICIAL2006iulie4bis.pdf#page=6"
+        },
+        {
+          "label": "MyTex – data deciziei definitive și încetarea mandatului",
+          "kind": "press",
+          "url": "https://mytex.ro/delicte/primar-condamnat-definitiv-la-curtea-de-apel-brasov-intr-un-dosar-privind-fraude-cu-fonduri-europene/"
+        }
+      ],
+      "source_url": "https://www.cjcv.ro/ro/stiri_pagina17.html#:~:text=Prefectul%20Sebastian%20Cucu",
+      "details": "La 15 septembrie 2017, Curtea de Apel Brașov a menținut definitiv pedeapsa de un an și patru luni de închisoare cu suspendare, pronunțată de Tribunalul Covasna. Dosarul privește documentele depuse la APIA în perioada 2008–2009 pentru subvenții pe suprafața de pășune, când Dávid Bölöni era primar al comunei Cernat. În octombrie 2017, după soluția definitivă, prefectul a emis ordinul de încetare a mandatului.",
+      "geography": {
+        "county": "Covasna",
+        "basis": "political_base",
+        "locality": "Cernat",
+        "note": null
+      }
     }
   ],
   "changeLog": [
@@ -38983,6 +39084,13 @@
       "kind": "entry_added",
       "politician": "Daniel Răboj",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=7368"
+    },
+    {
+      "id": "2026-12-27:entry_added:Dávid Bölöni:861",
+      "date": "2026-12-27",
+      "kind": "entry_added",
+      "politician": "Dávid Bölöni",
+      "source_url": "https://www.cjcv.ro/ro/stiri_pagina17.html#:~:text=Prefectul%20Sebastian%20Cucu"
     },
     {
       "id": "2026-12-27:entry_added:Florin-Georgel Onescu:857",
@@ -39041,6 +39149,13 @@
       "source_url": "https://www.arsacis.ro/docuri/ACTUL_ADITIONAL_NR_22.pdf#page=2"
     },
     {
+      "id": "2026-12-27:entry_added:Octavian Mircea Florian Codreanu:860",
+      "date": "2026-12-27",
+      "kind": "entry_added",
+      "politician": "Octavian Mircea Florian Codreanu",
+      "source_url": "https://www.dna.ro/comunicat.xhtml?id=7518"
+    },
+    {
       "id": "2026-12-27:entry_added:Radu Florea Nistor:856",
       "date": "2026-12-27",
       "kind": "entry_added",
@@ -39069,7 +39184,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=8171"
     },
     {
-      "id": "2026-12-26:status_change:Iosif Kiss:868",
+      "id": "2026-12-26:status_change:Iosif Kiss:870",
       "date": "2026-12-26",
       "kind": "status_change",
       "title": "Încetare definitivă a procesului penal",
@@ -39080,7 +39195,7 @@
       "source_url": "https://portal.just.ro/64/SitePages/dosare.aspx"
     },
     {
-      "id": "2026-12-26:status_change:Tănase Pelivan:869",
+      "id": "2026-12-26:status_change:Tănase Pelivan:871",
       "date": "2026-12-26",
       "kind": "status_change",
       "title": "Condamnare definitivă cu suspendare",
@@ -43680,7 +43795,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=12117"
     },
     {
-      "id": "2026-08-21:details_update:Constantin Dascălu:860",
+      "id": "2026-08-21:details_update:Constantin Dascălu:862",
       "date": "2026-08-21",
       "kind": "details_update",
       "title": "Profilul a fost separat de fostul deputat omonim din Dolj",
@@ -45052,7 +45167,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=4900"
     },
     {
-      "id": "2026-03-22:details_update:Daniel Tudorache:863",
+      "id": "2026-03-22:details_update:Daniel Tudorache:865",
       "date": "2026-03-22",
       "kind": "details_update",
       "title": "Cronologia dosarului a fost completată",
@@ -45075,7 +45190,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=10233"
     },
     {
-      "id": "2026-03-21:details_update:Marian-Daniel Vanghelie:864",
+      "id": "2026-03-21:details_update:Marian-Daniel Vanghelie:866",
       "date": "2026-03-21",
       "kind": "details_update",
       "title": "Soluția definitivă din 2025 este explicată mai clar",
@@ -47374,6 +47489,71 @@
                 "source": {
                   "url": "https://www.dna.ro/comunicat.xhtml?id=8476",
                   "label": "DNA – trimiterea în judecată și soluția definitivă, punctul 2"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "Octavian Mircea Florian Codreanu": {
+        "status": "convicted",
+        "verifiedAt": "2026-12-27",
+        "reviewedAt": "2026-12-27",
+        "statusSource": {
+          "url": "https://www.dna.ro/comunicat.xhtml?id=7518",
+          "label": "DNA – soluția definitivă a ÎCCJ"
+        },
+        "chronologies": [
+          {
+            "title": "Dosarul lucrărilor de apă și canalizare din Beiuș",
+            "events": [
+              {
+                "date": "2013-08-13",
+                "label": "Trimitere în judecată",
+                "source": {
+                  "url": "https://www.dna.ro/comunicat.xhtml?id=4271",
+                  "label": "DNA – trimiterea în judecată în dosarul Beiuș"
+                }
+              },
+              {
+                "date": "2016-06-03",
+                "label": "Condamnare definitivă",
+                "note": "Decizia nr. 131/03.06.2016.",
+                "source": {
+                  "url": "https://www.dna.ro/comunicat.xhtml?id=7518",
+                  "label": "DNA – soluția definitivă a ÎCCJ"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "Dávid Bölöni": {
+        "status": "convicted",
+        "verifiedAt": "2026-12-27",
+        "reviewedAt": "2026-12-27",
+        "statusSource": {
+          "url": "https://www.cjcv.ro/ro/stiri_pagina17.html#:~:text=Prefectul%20Sebastian%20Cucu",
+          "label": "Consiliul Județean Covasna – confirmarea condamnării și a soluției în apel"
+        },
+        "chronologies": [
+          {
+            "title": "Dosarul subvențiilor pentru pășunile din Cernat",
+            "events": [
+              {
+                "date": "2016-12-09",
+                "label": "DNA anunță trimiterea în judecată",
+                "source": {
+                  "url": "https://www.dna.ro/comunicat.xhtml?id=7875",
+                  "label": "DNA – trimiterea în judecată, punctul 10 al buletinului"
+                }
+              },
+              {
+                "date": "2017-09-15",
+                "label": "Curtea de Apel menține condamnarea",
+                "source": {
+                  "url": "https://www.cjcv.ro/ro/stiri_pagina17.html#:~:text=Prefectul%20Sebastian%20Cucu",
+                  "label": "Consiliul Județean Covasna – confirmarea condamnării și a soluției în apel"
                 }
               }
             ]
