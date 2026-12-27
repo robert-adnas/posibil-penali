@@ -39068,9 +39068,114 @@
         "locality": "Cernat",
         "note": null
       }
+    },
+    {
+      "name": "Alexandru-Iosif-Francisc Kiss",
+      "party": "UDMR",
+      "party_label": "UDMR",
+      "party_context": null,
+      "position": "Fost președinte al Consiliului Județean Bihor (2004–2008) și ulterior vicepreședinte UDMR",
+      "position_type": "county_council_president",
+      "crime": "Acuzații de spălare a banilor, abuz în serviciu, trafic de influență și luare de mită",
+      "status": "closed",
+      "verified_at": "2026-12-27",
+      "county": "Bihor",
+      "role_at_time": "Ales județean în cadrul Consiliului Județean Bihor",
+      "case_name": "Dosarul contractelor și tranzacțiilor Consiliului Județean Bihor",
+      "sources": [
+        {
+          "label": "Consiliul Județean Bihor – lista președinților și mandatele",
+          "kind": "official",
+          "url": "https://www.cjbihor.ro/mircea-malan-a-preluat-functia-de-presedinte-al-consiliului-judetean-bihor/"
+        },
+        {
+          "label": "Curtea de Apel Oradea – copia deciziei nr. 236/A/2023, dispozitiv",
+          "kind": "official",
+          "url": "https://www.luju.ro/static/files/2023/martie/26/DECIZIE_KISS.PDF#page=93"
+        },
+        {
+          "label": "DNA – trimiterea în judecată și soluția definitivă",
+          "kind": "official",
+          "url": "https://www.dna.ro/comunicat.xhtml?id=6428"
+        },
+        {
+          "label": "Crișana – alegerea vicepreședinților CJ Bihor și componența pe partide",
+          "kind": "press",
+          "url": "https://www.crisana.ro/stiri/eveniment-1/consilierii-judeteni-si-au-inceput-oficial-mandatul-146620.html"
+        }
+      ],
+      "source_url": "https://www.cjbihor.ro/mircea-malan-a-preluat-functia-de-presedinte-al-consiliului-judetean-bihor/",
+      "details": "Prin decizia definitivă nr. 236/A din 23 martie 2023, Curtea de Apel Oradea a menținut achitările pentru cele patru acuzații de spălare a banilor și pentru acuzația de abuz în serviciu. Pentru trafic de influență și luare de mită, procesul penal a încetat prin prescripție. Instanța a menținut și confiscarea sumelor de 561.832,63 euro și 582.600 euro. Dosarul nr. 2022/111/2015* s-a încheiat fără o condamnare penală pentru Alexandru Kiss.",
+      "geography": {
+        "county": "Bihor",
+        "basis": "political_base",
+        "locality": "Oradea",
+        "note": null
+      }
+    },
+    {
+      "name": "Ioan Onufrei",
+      "party": "PSD",
+      "party_label": "PSD",
+      "party_context": null,
+      "position": "Fost primar al comunei Marginea (2012–2016), revenit la PSD în 2014",
+      "position_type": "mayor",
+      "crime": "Acuzații de complicitate la abuz în serviciu și două infracțiuni de fals intelectual",
+      "status": "acquitted",
+      "verified_at": "2026-12-27",
+      "county": "Suceava",
+      "role_at_time": "Primar al comunei Marginea",
+      "case_name": "Dosarul actelor privind o tranzacție imobiliară din Marginea",
+      "sources": [
+        {
+          "label": "DNA – comunicatul de trimitere în judecată",
+          "kind": "official",
+          "url": "https://www.dna.ro/comunicat.xhtml?id=5339"
+        },
+        {
+          "label": "ÎCCJ – copia deciziei nr. 197/A, dispozitivul",
+          "kind": "official",
+          "url": "https://luju.ro/static/files/2024/iulie/21/Hotarare_Barbuta.pdf#page=326"
+        },
+        {
+          "label": "ÎCCJ – copia deciziei, soluțiile de achitare în primă instanță",
+          "kind": "official",
+          "url": "https://luju.ro/static/files/2024/iulie/21/Hotarare_Barbuta.pdf#page=26"
+        },
+        {
+          "label": "Primăria Marginea – lista primarilor și a mandatelor",
+          "kind": "official",
+          "url": "https://comuna-marginea.ro/primari/"
+        },
+        {
+          "label": "Monitorul de Suceava – alegerile din 2012 și revenirea la PSD",
+          "kind": "press",
+          "url": "https://www.monitorulsv.ro/psd-si-liberalii-suceveni-si-au-schimbat-intre-ei-primarii-precum-fotbalistii-tricourile_72b7c1/"
+        },
+        {
+          "label": "Monitorul de Suceava – confirmarea achitării definitive",
+          "kind": "press",
+          "url": "https://v3.monitorulsv.ro/Local/2024-07-18/Achitare-pe-linie-in-procesul-unui-cunoscut-procuror-sucevean-si-al-unui-judecator-din-Radauti"
+        }
+      ],
+      "source_url": "https://www.dna.ro/comunicat.xhtml?id=5339",
+      "details": "ÎCCJ a menținut prin decizia definitivă nr. 197/A din 17 iulie 2024 achitarea lui Ioan Onufrei pentru acuzația de complicitate la abuz în serviciu și pentru cele două acuzații de fals intelectual din dosarul nr. 1486/1/2023. Cauza privește două adeverințe folosite într-un litigiu imobiliar, din perioada în care era primar al comunei Marginea. A câștigat mandatul din 2012 ca liberal și a revenit la PSD în 2014.",
+      "geography": {
+        "county": "Suceava",
+        "basis": "political_base",
+        "locality": "Marginea",
+        "note": null
+      }
     }
   ],
   "changeLog": [
+    {
+      "id": "2026-12-27:entry_added:Alexandru-Iosif-Francisc Kiss:862",
+      "date": "2026-12-27",
+      "kind": "entry_added",
+      "politician": "Alexandru-Iosif-Francisc Kiss",
+      "source_url": "https://www.cjbihor.ro/mircea-malan-a-preluat-functia-de-presedinte-al-consiliului-judetean-bihor/"
+    },
     {
       "id": "2026-12-27:entry_added:Călin Ioan Andrei:853",
       "date": "2026-12-27",
@@ -39126,6 +39231,13 @@
       "kind": "entry_added",
       "politician": "Gheorghe Tonghioiu",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=5737"
+    },
+    {
+      "id": "2026-12-27:entry_added:Ioan Onufrei:863",
+      "date": "2026-12-27",
+      "kind": "entry_added",
+      "politician": "Ioan Onufrei",
+      "source_url": "https://www.dna.ro/comunicat.xhtml?id=5339"
     },
     {
       "id": "2026-12-27:entry_added:Ioan Piticari:859",
@@ -39184,7 +39296,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=8171"
     },
     {
-      "id": "2026-12-26:status_change:Iosif Kiss:870",
+      "id": "2026-12-26:status_change:Iosif Kiss:872",
       "date": "2026-12-26",
       "kind": "status_change",
       "title": "Încetare definitivă a procesului penal",
@@ -39195,7 +39307,7 @@
       "source_url": "https://portal.just.ro/64/SitePages/dosare.aspx"
     },
     {
-      "id": "2026-12-26:status_change:Tănase Pelivan:871",
+      "id": "2026-12-26:status_change:Tănase Pelivan:873",
       "date": "2026-12-26",
       "kind": "status_change",
       "title": "Condamnare definitivă cu suspendare",
@@ -43795,7 +43907,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=12117"
     },
     {
-      "id": "2026-08-21:details_update:Constantin Dascălu:862",
+      "id": "2026-08-21:details_update:Constantin Dascălu:864",
       "date": "2026-08-21",
       "kind": "details_update",
       "title": "Profilul a fost separat de fostul deputat omonim din Dolj",
@@ -45167,7 +45279,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=4900"
     },
     {
-      "id": "2026-03-22:details_update:Daniel Tudorache:865",
+      "id": "2026-03-22:details_update:Daniel Tudorache:867",
       "date": "2026-03-22",
       "kind": "details_update",
       "title": "Cronologia dosarului a fost completată",
@@ -45190,7 +45302,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=10233"
     },
     {
-      "id": "2026-03-21:details_update:Marian-Daniel Vanghelie:866",
+      "id": "2026-03-21:details_update:Marian-Daniel Vanghelie:868",
       "date": "2026-03-21",
       "kind": "details_update",
       "title": "Soluția definitivă din 2025 este explicată mai clar",
@@ -47554,6 +47666,72 @@
                 "source": {
                   "url": "https://www.cjcv.ro/ro/stiri_pagina17.html#:~:text=Prefectul%20Sebastian%20Cucu",
                   "label": "Consiliul Județean Covasna – confirmarea condamnării și a soluției în apel"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "Alexandru-Iosif-Francisc Kiss": {
+        "status": "closed",
+        "verifiedAt": "2026-12-27",
+        "reviewedAt": "2026-12-27",
+        "statusSource": {
+          "url": "https://www.dna.ro/comunicat.xhtml?id=6428",
+          "label": "DNA – trimiterea în judecată și soluția definitivă"
+        },
+        "chronologies": [
+          {
+            "title": "Dosarul contractelor și tranzacțiilor Consiliului Județean Bihor",
+            "events": [
+              {
+                "date": "2015-06-18",
+                "label": "DNA anunță trimiterea în judecată",
+                "source": {
+                  "url": "https://www.dna.ro/comunicat.xhtml?id=6428",
+                  "label": "DNA – trimiterea în judecată și soluția definitivă"
+                }
+              },
+              {
+                "date": "2023-03-23",
+                "label": "Soluție definitivă: achitări, încetare prin prescripție și confiscări",
+                "note": "Decizia nr. 236/A/2023, dosar 2022/111/2015*.",
+                "source": {
+                  "url": "https://www.dna.ro/comunicat.xhtml?id=6428",
+                  "label": "DNA – trimiterea în judecată și soluția definitivă"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "Ioan Onufrei": {
+        "status": "acquitted",
+        "verifiedAt": "2026-12-27",
+        "reviewedAt": "2026-12-27",
+        "statusSource": {
+          "url": "https://luju.ro/static/files/2024/iulie/21/Hotarare_Barbuta.pdf#page=326",
+          "label": "ÎCCJ – copia deciziei nr. 197/A, dispozitivul"
+        },
+        "chronologies": [
+          {
+            "title": "Dosarul actelor privind o tranzacție imobiliară din Marginea",
+            "events": [
+              {
+                "date": "2014-10-07",
+                "label": "DNA anunță trimiterea în judecată",
+                "source": {
+                  "url": "https://www.dna.ro/comunicat.xhtml?id=5339",
+                  "label": "DNA – comunicatul de trimitere în judecată"
+                }
+              },
+              {
+                "date": "2024-07-17",
+                "label": "ÎCCJ menține achitarea definitivă",
+                "note": "Decizia nr. 197/A/17.07.2024, dosar 1486/1/2023.",
+                "source": {
+                  "url": "https://luju.ro/static/files/2024/iulie/21/Hotarare_Barbuta.pdf#page=326",
+                  "label": "ÎCCJ – copia deciziei nr. 197/A, dispozitivul"
                 }
               }
             ]
