@@ -12,7 +12,7 @@
       "https://www.g4media.ro",
       "https://www.hotnews.ro"
     ],
-    "last_updated": "2026-12-26",
+    "last_updated": "2026-12-27",
     "notes": "Statusuri: convicted (condamnare definitivă), first_instance (condamnat în primă instanță), indicted (trimis în judecată), investigated (cercetat penal), integrity (incident administrativ de integritate constatat de ANI), prescribed (proces închis prin prescripție), closed (cauză clasată sau închisă fără trimitere în judecată), acquitted (achitat). Fiecare persoană inclusă are cel puțin o sursă oficială verificabilă; unde contextul o cere, am adăugat și presă de referință pentru clarificarea evoluției procedurale. Lista rămâne deschisă și nu este exhaustivă."
   },
   "politicians": [
@@ -38289,11 +38289,121 @@
         "locality": "Târgu Lăpuș",
         "note": "Mandatul de consilier local al orașului Târgu Lăpuș, județul Maramureș, a fost validat după alegerile locale din 2024."
       }
+    },
+    {
+      "name": "Gheorghe Costin",
+      "party": "PNL",
+      "party_label": "PNL",
+      "party_context": null,
+      "position": "Fost viceprimar al municipiului Beiuș (2008–2012) și fost deputat PNL",
+      "position_type": "deputy",
+      "crime": "Înșelăciune, fals intelectual și fals în înscrisuri sub semnătură privată",
+      "sentence": "2 ani și 8 luni de închisoare cu suspendare sub supraveghere",
+      "sentence_years": 2.67,
+      "conviction_year": 2016,
+      "status": "convicted",
+      "verified_at": "2026-12-27",
+      "county": "Bihor",
+      "execution_type": "Suspendare sub supraveghere",
+      "role_at_time": "Viceprimar al municipiului Beiuș",
+      "case_name": "Dosarul lucrărilor de apă și canalizare din Beiuș",
+      "sources": [
+        {
+          "label": "Camera Deputaților – interpelarea deputatului PNL Gheorghe Costin",
+          "kind": "official",
+          "url": "https://www.cdep.ro/ords/pls/parlam/interpelari2015.detalii?idi=44134&idl=0"
+        },
+        {
+          "label": "DNA – soluția definitivă a ÎCCJ",
+          "kind": "official",
+          "url": "https://www.dna.ro/comunicat.xhtml?id=7518"
+        },
+        {
+          "label": "DNA – trimiterea în judecată în dosarul Beiuș",
+          "kind": "official",
+          "url": "https://www.dna.ro/comunicat.xhtml?id=4271"
+        },
+        {
+          "label": "Mediafax – rezultate parlamentare Bihor 2012",
+          "kind": "press",
+          "url": "https://www.mediafax.ro/politica/rezultate-alegeri-parlamentare-2012-bihor-10380046"
+        }
+      ],
+      "source_url": "https://www.cdep.ro/ords/pls/parlam/interpelari2015.detalii?idi=44134&idl=0",
+      "details": "Prin decizia definitivă nr. 131 din 3 iunie 2016, ÎCCJ l-a condamnat la 2 ani și 8 luni de închisoare cu suspendare sub supraveghere, pe un termen de supraveghere de 4 ani. Condamnarea privește înșelăciunea și falsurile în legătură cu lucrările de apă și canalizare din Beiuș, unde era viceprimar la data faptelor. Documentele Camerei Deputaților îl identifică drept deputat PNL în 2015.",
+      "geography": {
+        "county": "Bihor",
+        "basis": "political_base",
+        "locality": "Beiuș",
+        "note": null
+      }
+    },
+    {
+      "name": "Mihai Bîzdîgă",
+      "party": "PSD",
+      "party_label": "PSD",
+      "party_context": null,
+      "position": "Fost primar al comunei Golăiești, reales din partea PSD în 2016",
+      "position_type": "mayor",
+      "crime": "Folosire de documente false pentru fonduri europene, complicitate și patru infracțiuni de fals intelectual",
+      "sentence": "3 ani de închisoare cu suspendare",
+      "sentence_years": 3,
+      "conviction_year": 2020,
+      "status": "convicted",
+      "verified_at": "2026-12-27",
+      "county": "Iași",
+      "execution_type": "Cu suspendare",
+      "role_at_time": "Primar al comunei Golăiești",
+      "case_name": "Dosarul subvențiilor pentru pășunea din Golăiești",
+      "sources": [
+        {
+          "label": "ARSACIS – act adițional cu reprezentantul comunei Golăiești",
+          "kind": "official",
+          "url": "https://www.arsacis.ro/docuri/ACTUL_ADITIONAL_NR_22.pdf#page=2"
+        },
+        {
+          "label": "DNA – soluția definitivă a ÎCCJ",
+          "kind": "official",
+          "url": "https://www.dna.ro/comunicat.xhtml?id=9861"
+        },
+        {
+          "label": "DNA – trimiterea în judecată în dosarul Golăiești",
+          "kind": "official",
+          "url": "https://www.dna.ro/comunicat.xhtml?id=4159"
+        },
+        {
+          "label": "Aleșii – rezultatele alegerilor locale din Golăiești, 2016",
+          "kind": "press",
+          "url": "https://alesii.ro/localitate/iasi/golaiesti"
+        }
+      ],
+      "source_url": "https://www.arsacis.ro/docuri/ACTUL_ADITIONAL_NR_22.pdf#page=2",
+      "details": "ÎCCJ l-a condamnat definitiv prin decizia nr. 169 din 26 iunie 2020 la 3 ani de închisoare cu suspendare, cu termen de încercare de 8 ani. Dosarul privește documentele folosite pentru obținerea de subvenții pe suprafața de pășune în comuna Golăiești. În 2016 a fost reales primar din partea PSD.",
+      "geography": {
+        "county": "Iași",
+        "basis": "political_base",
+        "locality": "Golăiești",
+        "note": null
+      }
     }
   ],
   "changeLog": [
     {
-      "id": "2026-12-26:status_change:Iosif Kiss:854",
+      "id": "2026-12-27:entry_added:Gheorghe Costin:846",
+      "date": "2026-12-27",
+      "kind": "entry_added",
+      "politician": "Gheorghe Costin",
+      "source_url": "https://www.cdep.ro/ords/pls/parlam/interpelari2015.detalii?idi=44134&idl=0"
+    },
+    {
+      "id": "2026-12-27:entry_added:Mihai Bîzdîgă:847",
+      "date": "2026-12-27",
+      "kind": "entry_added",
+      "politician": "Mihai Bîzdîgă",
+      "source_url": "https://www.arsacis.ro/docuri/ACTUL_ADITIONAL_NR_22.pdf#page=2"
+    },
+    {
+      "id": "2026-12-26:status_change:Iosif Kiss:856",
       "date": "2026-12-26",
       "kind": "status_change",
       "title": "Încetare definitivă a procesului penal",
@@ -38304,7 +38414,7 @@
       "source_url": "https://portal.just.ro/64/SitePages/dosare.aspx"
     },
     {
-      "id": "2026-12-26:status_change:Tănase Pelivan:855",
+      "id": "2026-12-26:status_change:Tănase Pelivan:857",
       "date": "2026-12-26",
       "kind": "status_change",
       "title": "Condamnare definitivă cu suspendare",
@@ -42904,7 +43014,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=12117"
     },
     {
-      "id": "2026-08-21:details_update:Constantin Dascălu:846",
+      "id": "2026-08-21:details_update:Constantin Dascălu:848",
       "date": "2026-08-21",
       "kind": "details_update",
       "title": "Profilul a fost separat de fostul deputat omonim din Dolj",
@@ -44276,7 +44386,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=4900"
     },
     {
-      "id": "2026-03-22:details_update:Daniel Tudorache:849",
+      "id": "2026-03-22:details_update:Daniel Tudorache:851",
       "date": "2026-03-22",
       "kind": "details_update",
       "title": "Cronologia dosarului a fost completată",
@@ -44299,7 +44409,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=10233"
     },
     {
-      "id": "2026-03-21:details_update:Marian-Daniel Vanghelie:850",
+      "id": "2026-03-21:details_update:Marian-Daniel Vanghelie:852",
       "date": "2026-03-21",
       "kind": "details_update",
       "title": "Soluția definitivă din 2025 este explicată mai clar",
@@ -46136,6 +46246,72 @@
                 "source": {
                   "url": "https://www.dna.ro/comunicat.xhtml?id=9444",
                   "label": "DNA – hotărârea definitivă nr. 414 din 23 aprilie 2019"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "Gheorghe Costin": {
+        "status": "convicted",
+        "verifiedAt": "2026-12-27",
+        "reviewedAt": "2026-12-27",
+        "statusSource": {
+          "url": "https://www.dna.ro/comunicat.xhtml?id=7518",
+          "label": "DNA – soluția definitivă a ÎCCJ"
+        },
+        "chronologies": [
+          {
+            "title": "Dosarul lucrărilor de apă și canalizare din Beiuș",
+            "events": [
+              {
+                "date": "2013-08-13",
+                "label": "Trimitere în judecată",
+                "source": {
+                  "url": "https://www.dna.ro/comunicat.xhtml?id=4271",
+                  "label": "DNA – trimiterea în judecată în dosarul Beiuș"
+                }
+              },
+              {
+                "date": "2016-06-03",
+                "label": "Condamnare definitivă",
+                "note": "ÎCCJ, decizia nr. 131/03.06.2016.",
+                "source": {
+                  "url": "https://www.dna.ro/comunicat.xhtml?id=7518",
+                  "label": "DNA – soluția definitivă a ÎCCJ"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "Mihai Bîzdîgă": {
+        "status": "convicted",
+        "verifiedAt": "2026-12-27",
+        "reviewedAt": "2026-12-27",
+        "statusSource": {
+          "url": "https://www.dna.ro/comunicat.xhtml?id=9861",
+          "label": "DNA – soluția definitivă a ÎCCJ"
+        },
+        "chronologies": [
+          {
+            "title": "Dosarul subvențiilor pentru pășunea din Golăiești",
+            "events": [
+              {
+                "date": "2013-06-17",
+                "label": "Trimitere în judecată",
+                "source": {
+                  "url": "https://www.dna.ro/comunicat.xhtml?id=4159",
+                  "label": "DNA – trimiterea în judecată în dosarul Golăiești"
+                }
+              },
+              {
+                "date": "2020-06-26",
+                "label": "Condamnare definitivă",
+                "note": "ÎCCJ, decizia nr. 169/26.06.2020.",
+                "source": {
+                  "url": "https://www.dna.ro/comunicat.xhtml?id=9861",
+                  "label": "DNA – soluția definitivă a ÎCCJ"
                 }
               }
             ]
