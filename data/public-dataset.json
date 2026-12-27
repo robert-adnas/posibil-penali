@@ -38869,6 +38869,104 @@
         "locality": "Lipnița",
         "note": null
       }
+    },
+    {
+      "name": "Gabriel-Constantin Șerban",
+      "party": "PNL",
+      "party_label": "PNL",
+      "party_context": null,
+      "position": "Fost primar al municipiului Câmpulung Moldovenesc, reales din partea PNL în 2008",
+      "position_type": "mayor",
+      "crime": "Acuzație de complicitate la folosirea de documente false pentru fonduri europene",
+      "status": "prescribed",
+      "verified_at": "2026-12-27",
+      "county": "Suceava",
+      "role_at_time": "Primar al municipiului Câmpulung Moldovenesc",
+      "case_name": "Dosarul subvențiilor APIA pentru pășuni din Câmpulung Moldovenesc",
+      "sources": [
+        {
+          "label": "Consiliul Local Câmpulung Moldovenesc – minuta ședinței din 27 ianuarie 2011",
+          "kind": "official",
+          "url": "https://www.campulungmoldovenesc.ro/files/infoSedinte/min_27_01_2011.pdf#page=1"
+        },
+        {
+          "label": "Curtea Constituțională – decizia 495/2025 în dosarul asociat",
+          "kind": "official",
+          "url": "https://legislatie.just.ro/Public/DetaliiDocument/307377"
+        },
+        {
+          "label": "DNA – trimiterea în judecată și soluția definitivă, punctul 2",
+          "kind": "official",
+          "url": "https://www.dna.ro/comunicat.xhtml?id=8476"
+        },
+        {
+          "label": "Monitorul de Suceava – excluderea din PNL în octombrie 2010",
+          "kind": "press",
+          "url": "https://m.monitorulsv.ro/Politic-local/2010-10-28/Primarul-municipiului-Campulung-Moldovenesc-Gabriel-Serban-a-fost-exclus-din-PNL-Suceava"
+        },
+        {
+          "label": "Monitorul de Suceava – rezultatele alegerilor locale din 2008",
+          "kind": "press",
+          "url": "https://m.monitorulsv.ro/Politic-local/2008-06-02/ALEGERILE-LOCALE-Gheorghe-Flutur-a-castigat-presedintia-Consiliului-Judetean-Suceava"
+        }
+      ],
+      "source_url": "https://www.campulungmoldovenesc.ro/files/infoSedinte/min_27_01_2011.pdf#page=1",
+      "details": "Curtea de Apel Suceava a dispus, prin decizia definitivă nr. 31 din 21 ianuarie 2025, încetarea procesului penal față de Gabriel-Constantin Șerban ca urmare a prescripției răspunderii penale. Dosarul privește o subvenție pentru pășuni solicitată în 2011. Instanța a stabilit în sarcina sa și a altor părți obligația solidară de plată către APIA pentru o parte din suma acordată în dosar. A fost reales primar din partea PNL în 2008 și exclus din partid în octombrie 2010.",
+      "geography": {
+        "county": "Suceava",
+        "basis": "political_base",
+        "locality": "Câmpulung Moldovenesc",
+        "note": null
+      }
+    },
+    {
+      "name": "Ioan Piticari",
+      "party": "PNL",
+      "party_label": "PNL",
+      "party_context": null,
+      "position": "Fost consilier local la Câmpulung Moldovenesc, ulterior consilier județean ales pe lista PNL în Suceava",
+      "position_type": "local_official",
+      "crime": "Două acuzații de folosire de documente false pentru obținerea de fonduri europene",
+      "status": "prescribed",
+      "verified_at": "2026-12-27",
+      "county": "Suceava",
+      "role_at_time": "Consilier local în Câmpulung Moldovenesc și reprezentant al Asociației Piatra Șoimului",
+      "case_name": "Dosarul subvențiilor APIA pentru pășuni din Câmpulung Moldovenesc",
+      "sources": [
+        {
+          "label": "Consiliul Local Câmpulung Moldovenesc – minuta ședinței din 27 ianuarie 2011",
+          "kind": "official",
+          "url": "https://www.campulungmoldovenesc.ro/files/infoSedinte/min_27_01_2011.pdf#page=1"
+        },
+        {
+          "label": "Curtea Constituțională – decizia 495/2025 în dosarul asociat",
+          "kind": "official",
+          "url": "https://legislatie.just.ro/Public/DetaliiDocument/307377"
+        },
+        {
+          "label": "DNA – trimiterea în judecată și soluția definitivă, punctul 2",
+          "kind": "official",
+          "url": "https://www.dna.ro/comunicat.xhtml?id=8476"
+        },
+        {
+          "label": "Crai nou – trecerea la statutul de independent în 2014",
+          "kind": "press",
+          "url": "https://www.crainou.ro/2014/10/04/s-au-schimbat-majoritatile/"
+        },
+        {
+          "label": "Monitorul de Suceava – mandatul județean PNL și rolul în asociație",
+          "kind": "press",
+          "url": "https://www.monitorulsv.ro/arest-la-domiciliu-pentru-directoarea-adjuncta-de-la-apia-suceava-si-seful-acesteia-directorul-general-al-apia-romania_d0bbb6/"
+        }
+      ],
+      "source_url": "https://www.campulungmoldovenesc.ro/files/infoSedinte/min_27_01_2011.pdf#page=1",
+      "details": "Curtea de Apel Suceava a dispus, prin decizia definitivă nr. 31 din 21 ianuarie 2025, încetarea procesului penal față de Ioan Piticari ca urmare a prescripției răspunderii penale. Dosarul privește subvenții pe suprafață solicitate pentru campaniile 2010–2012. Instanța a stabilit obligații civile de plată în solidar către APIA. În perioada vizată era consilier local la Câmpulung Moldovenesc. Ulterior a fost consilier județean ales pe lista PNL și s-a declarat independent în 2014.",
+      "geography": {
+        "county": "Suceava",
+        "basis": "political_base",
+        "locality": "Câmpulung Moldovenesc",
+        "note": null
+      }
     }
   ],
   "changeLog": [
@@ -38894,6 +38992,13 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=9583"
     },
     {
+      "id": "2026-12-27:entry_added:Gabriel-Constantin Șerban:858",
+      "date": "2026-12-27",
+      "kind": "entry_added",
+      "politician": "Gabriel-Constantin Șerban",
+      "source_url": "https://www.campulungmoldovenesc.ro/files/infoSedinte/min_27_01_2011.pdf#page=1"
+    },
+    {
       "id": "2026-12-27:entry_added:Gheorghe Costin:846",
       "date": "2026-12-27",
       "kind": "entry_added",
@@ -38913,6 +39018,13 @@
       "kind": "entry_added",
       "politician": "Gheorghe Tonghioiu",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=5737"
+    },
+    {
+      "id": "2026-12-27:entry_added:Ioan Piticari:859",
+      "date": "2026-12-27",
+      "kind": "entry_added",
+      "politician": "Ioan Piticari",
+      "source_url": "https://www.campulungmoldovenesc.ro/files/infoSedinte/min_27_01_2011.pdf#page=1"
     },
     {
       "id": "2026-12-27:entry_added:Michy Nioață:855",
@@ -38957,7 +39069,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=8171"
     },
     {
-      "id": "2026-12-26:status_change:Iosif Kiss:866",
+      "id": "2026-12-26:status_change:Iosif Kiss:868",
       "date": "2026-12-26",
       "kind": "status_change",
       "title": "Încetare definitivă a procesului penal",
@@ -38968,7 +39080,7 @@
       "source_url": "https://portal.just.ro/64/SitePages/dosare.aspx"
     },
     {
-      "id": "2026-12-26:status_change:Tănase Pelivan:867",
+      "id": "2026-12-26:status_change:Tănase Pelivan:869",
       "date": "2026-12-26",
       "kind": "status_change",
       "title": "Condamnare definitivă cu suspendare",
@@ -43568,7 +43680,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=12117"
     },
     {
-      "id": "2026-08-21:details_update:Constantin Dascălu:858",
+      "id": "2026-08-21:details_update:Constantin Dascălu:860",
       "date": "2026-08-21",
       "kind": "details_update",
       "title": "Profilul a fost separat de fostul deputat omonim din Dolj",
@@ -44940,7 +45052,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=4900"
     },
     {
-      "id": "2026-03-22:details_update:Daniel Tudorache:861",
+      "id": "2026-03-22:details_update:Daniel Tudorache:863",
       "date": "2026-03-22",
       "kind": "details_update",
       "title": "Cronologia dosarului a fost completată",
@@ -44963,7 +45075,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=10233"
     },
     {
-      "id": "2026-03-21:details_update:Marian-Daniel Vanghelie:862",
+      "id": "2026-03-21:details_update:Marian-Daniel Vanghelie:864",
       "date": "2026-03-21",
       "kind": "details_update",
       "title": "Soluția definitivă din 2025 este explicată mai clar",
@@ -47196,6 +47308,72 @@
                 "source": {
                   "url": "https://www.dna.ro/comunicat.xhtml?id=9583",
                   "label": "DNA – soluția definitivă a ÎCCJ"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "Gabriel-Constantin Șerban": {
+        "status": "prescribed",
+        "verifiedAt": "2026-12-27",
+        "reviewedAt": "2026-12-27",
+        "statusSource": {
+          "url": "https://www.dna.ro/comunicat.xhtml?id=8476",
+          "label": "DNA – trimiterea în judecată și soluția definitivă, punctul 2"
+        },
+        "chronologies": [
+          {
+            "title": "Dosarul subvențiilor APIA pentru pășuni din Câmpulung Moldovenesc",
+            "events": [
+              {
+                "date": "2017-11-08",
+                "label": "DNA anunță trimiterea în judecată",
+                "source": {
+                  "url": "https://www.dna.ro/comunicat.xhtml?id=8476",
+                  "label": "DNA – trimiterea în judecată și soluția definitivă, punctul 2"
+                }
+              },
+              {
+                "date": "2025-01-21",
+                "label": "Încetare definitivă prin prescripție",
+                "note": "Decizia nr. 31/21.01.2025, dosar 7497/86/2017.",
+                "source": {
+                  "url": "https://www.dna.ro/comunicat.xhtml?id=8476",
+                  "label": "DNA – trimiterea în judecată și soluția definitivă, punctul 2"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "Ioan Piticari": {
+        "status": "prescribed",
+        "verifiedAt": "2026-12-27",
+        "reviewedAt": "2026-12-27",
+        "statusSource": {
+          "url": "https://www.dna.ro/comunicat.xhtml?id=8476",
+          "label": "DNA – trimiterea în judecată și soluția definitivă, punctul 2"
+        },
+        "chronologies": [
+          {
+            "title": "Dosarul subvențiilor APIA pentru pășuni din Câmpulung Moldovenesc",
+            "events": [
+              {
+                "date": "2017-11-08",
+                "label": "DNA anunță trimiterea în judecată",
+                "source": {
+                  "url": "https://www.dna.ro/comunicat.xhtml?id=8476",
+                  "label": "DNA – trimiterea în judecată și soluția definitivă, punctul 2"
+                }
+              },
+              {
+                "date": "2025-01-21",
+                "label": "Încetare definitivă prin prescripție",
+                "note": "Decizia nr. 31/21.01.2025, dosar 7497/86/2017.",
+                "source": {
+                  "url": "https://www.dna.ro/comunicat.xhtml?id=8476",
+                  "label": "DNA – trimiterea în judecată și soluția definitivă, punctul 2"
                 }
               }
             ]
