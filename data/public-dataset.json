@@ -38574,9 +38574,122 @@
         "locality": "Robănești",
         "note": null
       }
+    },
+    {
+      "name": "Gheorghe Nicuț",
+      "party": "PNL",
+      "party_label": "PNL",
+      "party_context": null,
+      "position": "Fost primar al municipiului Curtea de Argeș, din partea PNL la data faptelor",
+      "position_type": "mayor",
+      "crime": "Folosirea de documente false sau inexacte pentru obținerea pe nedrept de fonduri europene",
+      "sentence": "3 ani de închisoare cu suspendare sub supraveghere",
+      "sentence_years": 3,
+      "conviction_year": 2015,
+      "status": "convicted",
+      "verified_at": "2026-12-27",
+      "county": "Argeș",
+      "execution_type": "Suspendare sub supraveghere",
+      "role_at_time": "Primar PNL al municipiului Curtea de Argeș",
+      "case_name": "Dosarul finanțării PHARE pentru școli din Argeș",
+      "sources": [
+        {
+          "label": "DNA – soluția definitivă a Curții de Apel București",
+          "kind": "official",
+          "url": "https://www.dna.ro/comunicat.xhtml?id=6000"
+        },
+        {
+          "label": "DNA – trimiterea în judecată în dosarul școlilor din Argeș",
+          "kind": "official",
+          "url": "https://www.dna.ro/comunicat.xhtml?id=2397"
+        },
+        {
+          "label": "Jurnalul de Argeș – încheierea perioadei de supraveghere",
+          "kind": "press",
+          "url": "https://jurnaluldearges.ro/gata-calin-andrei-gheorghe-nicut-scapat-condamnarea-dosarul-scolilor-69581/"
+        },
+        {
+          "label": "Mediafax – funcțiile și afilierea politică a primarilor",
+          "kind": "press",
+          "url": "https://www.mediafax.ro/social/fostul-primar-din-curtea-de-arges-gheorghe-nicut-pdl-audiat-la-dna-in-cazul-sefului-cj-arges-7935076/amp"
+        }
+      ],
+      "source_url": "https://www.dna.ro/comunicat.xhtml?id=6000",
+      "details": "Curtea de Apel București l-a condamnat definitiv prin decizia nr. 176 din 5 februarie 2015 la trei ani de închisoare cu suspendare sub supraveghere, pe un termen de patru ani. Dosarul privește folosirea de documente false sau inexacte pentru obținerea fondurilor PHARE destinate unor școli din județul Argeș. Termenul de supraveghere s-a încheiat în februarie 2019, potrivit relatărilor de la acel moment. Era primar PNL la data faptelor și a trecut ulterior la PDL.",
+      "geography": {
+        "county": "Argeș",
+        "basis": "political_base",
+        "locality": "Curtea de Argeș",
+        "note": null
+      }
+    },
+    {
+      "name": "Călin Ioan Andrei",
+      "party": "PNL",
+      "party_label": "PNL",
+      "party_context": null,
+      "position": "Fost primar PNL al municipiului Câmpulung",
+      "position_type": "mayor",
+      "crime": "Folosirea de documente false sau inexacte pentru obținerea pe nedrept de fonduri europene",
+      "sentence": "3 ani de închisoare cu suspendare sub supraveghere",
+      "sentence_years": 3,
+      "conviction_year": 2015,
+      "status": "convicted",
+      "verified_at": "2026-12-27",
+      "county": "Argeș",
+      "execution_type": "Suspendare sub supraveghere",
+      "role_at_time": "Primar PNL al municipiului Câmpulung",
+      "case_name": "Dosarul finanțării PHARE pentru școli din Argeș",
+      "sources": [
+        {
+          "label": "Consiliul Local Câmpulung – HCL nr. 182/2011 și documentul care identifică primarul",
+          "kind": "official",
+          "url": "https://www.primariacampulung.ro/file-zone/registre/HCL/2011/HCL%20nr.%20182%20din%2029.12.2011.pdf#page=2"
+        },
+        {
+          "label": "DNA – soluția definitivă a Curții de Apel București",
+          "kind": "official",
+          "url": "https://www.dna.ro/comunicat.xhtml?id=6000"
+        },
+        {
+          "label": "DNA – trimiterea în judecată în dosarul școlilor din Argeș",
+          "kind": "official",
+          "url": "https://www.dna.ro/comunicat.xhtml?id=2397"
+        },
+        {
+          "label": "Adevărul – încetarea mandatului de primar după condamnare",
+          "kind": "press",
+          "url": "https://adevarul.ro/stiri-locale/pitesti/primarii-calin-andrei-si-ion-stefan-isi-pierd-1599395.html"
+        },
+        {
+          "label": "Jurnalul de Argeș – încheierea perioadei de supraveghere",
+          "kind": "press",
+          "url": "https://jurnaluldearges.ro/gata-calin-andrei-gheorghe-nicut-scapat-condamnarea-dosarul-scolilor-69581/"
+        },
+        {
+          "label": "Mediafax – funcțiile și afilierea politică a primarilor",
+          "kind": "press",
+          "url": "https://www.mediafax.ro/social/fostul-primar-din-curtea-de-arges-gheorghe-nicut-pdl-audiat-la-dna-in-cazul-sefului-cj-arges-7935076/amp"
+        }
+      ],
+      "source_url": "https://www.primariacampulung.ro/file-zone/registre/HCL/2011/HCL%20nr.%20182%20din%2029.12.2011.pdf#page=2",
+      "details": "Curtea de Apel București l-a condamnat definitiv prin decizia nr. 176 din 5 februarie 2015 la trei ani de închisoare cu suspendare sub supraveghere, pe un termen de patru ani. Dosarul privește folosirea de documente false sau inexacte pentru obținerea fondurilor PHARE destinate unor școli din județul Argeș. Mandatul de primar s-a încheiat în 2015 după condamnare, iar perioada de supraveghere s-a încheiat în februarie 2019.",
+      "geography": {
+        "county": "Argeș",
+        "basis": "political_base",
+        "locality": "Câmpulung",
+        "note": null
+      }
     }
   ],
   "changeLog": [
+    {
+      "id": "2026-12-27:entry_added:Călin Ioan Andrei:853",
+      "date": "2026-12-27",
+      "kind": "entry_added",
+      "politician": "Călin Ioan Andrei",
+      "source_url": "https://www.primariacampulung.ro/file-zone/registre/HCL/2011/HCL%20nr.%20182%20din%2029.12.2011.pdf#page=2"
+    },
     {
       "id": "2026-12-27:entry_added:Daniel Răboj:850",
       "date": "2026-12-27",
@@ -38590,6 +38703,13 @@
       "kind": "entry_added",
       "politician": "Gheorghe Costin",
       "source_url": "https://www.cdep.ro/ords/pls/parlam/interpelari2015.detalii?idi=44134&idl=0"
+    },
+    {
+      "id": "2026-12-27:entry_added:Gheorghe Nicuț:852",
+      "date": "2026-12-27",
+      "kind": "entry_added",
+      "politician": "Gheorghe Nicuț",
+      "source_url": "https://www.dna.ro/comunicat.xhtml?id=6000"
     },
     {
       "id": "2026-12-27:entry_added:Gheorghe Tonghioiu:849",
@@ -38620,7 +38740,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=8171"
     },
     {
-      "id": "2026-12-26:status_change:Iosif Kiss:860",
+      "id": "2026-12-26:status_change:Iosif Kiss:862",
       "date": "2026-12-26",
       "kind": "status_change",
       "title": "Încetare definitivă a procesului penal",
@@ -38631,7 +38751,7 @@
       "source_url": "https://portal.just.ro/64/SitePages/dosare.aspx"
     },
     {
-      "id": "2026-12-26:status_change:Tănase Pelivan:861",
+      "id": "2026-12-26:status_change:Tănase Pelivan:863",
       "date": "2026-12-26",
       "kind": "status_change",
       "title": "Condamnare definitivă cu suspendare",
@@ -43231,7 +43351,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=12117"
     },
     {
-      "id": "2026-08-21:details_update:Constantin Dascălu:852",
+      "id": "2026-08-21:details_update:Constantin Dascălu:854",
       "date": "2026-08-21",
       "kind": "details_update",
       "title": "Profilul a fost separat de fostul deputat omonim din Dolj",
@@ -44603,7 +44723,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=4900"
     },
     {
-      "id": "2026-03-22:details_update:Daniel Tudorache:855",
+      "id": "2026-03-22:details_update:Daniel Tudorache:857",
       "date": "2026-03-22",
       "kind": "details_update",
       "title": "Cronologia dosarului a fost completată",
@@ -44626,7 +44746,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=10233"
     },
     {
-      "id": "2026-03-21:details_update:Marian-Daniel Vanghelie:856",
+      "id": "2026-03-21:details_update:Marian-Daniel Vanghelie:858",
       "date": "2026-03-21",
       "kind": "details_update",
       "title": "Soluția definitivă din 2025 este explicată mai clar",
@@ -46661,6 +46781,72 @@
                 "source": {
                   "url": "https://www.dna.ro/comunicat.xhtml?id=9908",
                   "label": "DNA – soluția definitivă a Curții de Apel Craiova"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "Gheorghe Nicuț": {
+        "status": "convicted",
+        "verifiedAt": "2026-12-27",
+        "reviewedAt": "2026-12-27",
+        "statusSource": {
+          "url": "https://www.dna.ro/comunicat.xhtml?id=6000",
+          "label": "DNA – soluția definitivă a Curții de Apel București"
+        },
+        "chronologies": [
+          {
+            "title": "Dosarul finanțării PHARE pentru școli din Argeș",
+            "events": [
+              {
+                "date": "2011-05-16",
+                "label": "Trimitere în judecată",
+                "source": {
+                  "url": "https://www.dna.ro/comunicat.xhtml?id=2397",
+                  "label": "DNA – trimiterea în judecată în dosarul școlilor din Argeș"
+                }
+              },
+              {
+                "date": "2015-02-05",
+                "label": "Condamnare definitivă",
+                "note": "Decizia nr. 176/05.02.2015.",
+                "source": {
+                  "url": "https://www.dna.ro/comunicat.xhtml?id=6000",
+                  "label": "DNA – soluția definitivă a Curții de Apel București"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "Călin Ioan Andrei": {
+        "status": "convicted",
+        "verifiedAt": "2026-12-27",
+        "reviewedAt": "2026-12-27",
+        "statusSource": {
+          "url": "https://www.dna.ro/comunicat.xhtml?id=6000",
+          "label": "DNA – soluția definitivă a Curții de Apel București"
+        },
+        "chronologies": [
+          {
+            "title": "Dosarul finanțării PHARE pentru școli din Argeș",
+            "events": [
+              {
+                "date": "2011-05-16",
+                "label": "Trimitere în judecată",
+                "source": {
+                  "url": "https://www.dna.ro/comunicat.xhtml?id=2397",
+                  "label": "DNA – trimiterea în judecată în dosarul școlilor din Argeș"
+                }
+              },
+              {
+                "date": "2015-02-05",
+                "label": "Condamnare definitivă",
+                "note": "Decizia nr. 176/05.02.2015.",
+                "source": {
+                  "url": "https://www.dna.ro/comunicat.xhtml?id=6000",
+                  "label": "DNA – soluția definitivă a Curții de Apel București"
                 }
               }
             ]
