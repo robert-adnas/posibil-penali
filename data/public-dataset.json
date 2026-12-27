@@ -38385,6 +38385,94 @@
         "locality": "Golăiești",
         "note": null
       }
+    },
+    {
+      "name": "Victor Chiriloaie",
+      "party": "PSD",
+      "party_label": "PSD",
+      "party_context": null,
+      "position": "Primar al comunei Oancea, ales din partea PSD în 2024",
+      "position_type": "mayor",
+      "crime": "Acuzație de complicitate la folosirea de documente false pentru fonduri europene",
+      "status": "acquitted",
+      "verified_at": "2026-12-27",
+      "county": "Galați",
+      "role_at_time": "Primar al comunei Oancea",
+      "case_name": "Dosarul subvențiilor pentru pășunile din Oancea",
+      "sources": [
+        {
+          "label": "DNA – trimiterea în judecată și actualizarea cu achitarea definitivă",
+          "kind": "official",
+          "url": "https://www.dna.ro/comunicat.xhtml?id=8171"
+        },
+        {
+          "label": "Primăria Oancea – dispoziție care indică validarea mandatului din 2024",
+          "kind": "official",
+          "url": "https://primariaoancea.ro/wp-content/uploads/2026/02/dispozitia-nr.14-din-30-ianuarie-2026-privind-convocarea-CL-in-sedinta-ordinara.pdf#page=1"
+        },
+        {
+          "label": "Primăria Oancea – statutul localității, primarii și mandatele",
+          "kind": "official",
+          "url": "https://primariaoancea.ro/wp-content/uploads/2026/05/Anexa-la-HCL-nr.2-din-08022026-STATUTUL-LOCALITATII-OANCEA.pdf#page=9"
+        },
+        {
+          "label": "Rezultatele alegerilor locale din Oancea, 2024",
+          "kind": "press",
+          "url": "https://alesii.ro/localitate/galati/oancea"
+        }
+      ],
+      "source_url": "https://www.dna.ro/comunicat.xhtml?id=8171",
+      "details": "Curtea de Apel Galați l-a achitat definitiv, prin decizia nr. 1355 din 25 noiembrie 2019, pentru toate cele patru acuzații de complicitate din dosarul subvențiilor pentru pășunile din Oancea. Potrivit actualizării publicate de DNA, instanța a reținut lipsa probelor și a lăsat nesoluționată latura civilă. Statutul comunei documentează mandatele din partea PNL, iar la alegerile locale din 2024 a fost ales din partea PSD.",
+      "geography": {
+        "county": "Galați",
+        "basis": "political_base",
+        "locality": "Oancea",
+        "note": null
+      }
+    },
+    {
+      "name": "Gheorghe Tonghioiu",
+      "party": "ALDE",
+      "party_label": "ALDE",
+      "party_context": null,
+      "position": "Fost primar PDL al comunei Lerești (2008–2012) și consilier local ales pe lista ALDE în 2016",
+      "position_type": "mayor",
+      "crime": "Acuzații de instigare la tentativă de fraudă cu fonduri europene și la tentativă de înșelăciune",
+      "status": "closed",
+      "verified_at": "2026-12-27",
+      "county": "Argeș",
+      "role_at_time": "Primar al comunei Lerești",
+      "case_name": "Dosarul cererilor de subvenții din Lerești",
+      "sources": [
+        {
+          "label": "DNA – anunțul trimiterii în judecată",
+          "kind": "official",
+          "url": "https://www.dna.ro/comunicat.xhtml?id=5737"
+        },
+        {
+          "label": "DNA – încetarea definitivă a procesului penal",
+          "kind": "official",
+          "url": "https://www.dna.ro/comunicat.xhtml?id=8137"
+        },
+        {
+          "label": "Atitudine în Argeș – primarul PDL din Lerești în 2011",
+          "kind": "press",
+          "url": "https://www.atitudineinarges.ro/constructia-unui-corp-de-scoala-din-leresti-mai-scump-decat-la-intercontinental/"
+        },
+        {
+          "label": "Evenimentul Muscelean – consiliul local Lerești după alegerile din 2016",
+          "kind": "press",
+          "url": "https://evenimentulmuscelean.ro/2016/06/25/viceprimarii-au-fost-alesi-in-16-din-cele-27-de-comune-din-muscel/"
+        }
+      ],
+      "source_url": "https://www.dna.ro/comunicat.xhtml?id=5737",
+      "details": "Prin decizia definitivă nr. 264 din 21 martie 2017, Curtea de Apel Pitești a dispus încetarea procesului penal față de Gheorghe Tonghioiu în dosarul cererilor de subvenții din Lerești. Comunicatul DNA consemnează încetarea fără să precizeze motivul ei. A fost primar în mandatul 2008–2012 din partea PDL, iar în 2016 a fost ales consilier local pe lista ALDE.",
+      "geography": {
+        "county": "Argeș",
+        "basis": "political_base",
+        "locality": "Lerești",
+        "note": null
+      }
     }
   ],
   "changeLog": [
@@ -38396,6 +38484,13 @@
       "source_url": "https://www.cdep.ro/ords/pls/parlam/interpelari2015.detalii?idi=44134&idl=0"
     },
     {
+      "id": "2026-12-27:entry_added:Gheorghe Tonghioiu:849",
+      "date": "2026-12-27",
+      "kind": "entry_added",
+      "politician": "Gheorghe Tonghioiu",
+      "source_url": "https://www.dna.ro/comunicat.xhtml?id=5737"
+    },
+    {
       "id": "2026-12-27:entry_added:Mihai Bîzdîgă:847",
       "date": "2026-12-27",
       "kind": "entry_added",
@@ -38403,7 +38498,14 @@
       "source_url": "https://www.arsacis.ro/docuri/ACTUL_ADITIONAL_NR_22.pdf#page=2"
     },
     {
-      "id": "2026-12-26:status_change:Iosif Kiss:856",
+      "id": "2026-12-27:entry_added:Victor Chiriloaie:848",
+      "date": "2026-12-27",
+      "kind": "entry_added",
+      "politician": "Victor Chiriloaie",
+      "source_url": "https://www.dna.ro/comunicat.xhtml?id=8171"
+    },
+    {
+      "id": "2026-12-26:status_change:Iosif Kiss:858",
       "date": "2026-12-26",
       "kind": "status_change",
       "title": "Încetare definitivă a procesului penal",
@@ -38414,7 +38516,7 @@
       "source_url": "https://portal.just.ro/64/SitePages/dosare.aspx"
     },
     {
-      "id": "2026-12-26:status_change:Tănase Pelivan:857",
+      "id": "2026-12-26:status_change:Tănase Pelivan:859",
       "date": "2026-12-26",
       "kind": "status_change",
       "title": "Condamnare definitivă cu suspendare",
@@ -43014,7 +43116,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=12117"
     },
     {
-      "id": "2026-08-21:details_update:Constantin Dascălu:848",
+      "id": "2026-08-21:details_update:Constantin Dascălu:850",
       "date": "2026-08-21",
       "kind": "details_update",
       "title": "Profilul a fost separat de fostul deputat omonim din Dolj",
@@ -44386,7 +44488,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=4900"
     },
     {
-      "id": "2026-03-22:details_update:Daniel Tudorache:851",
+      "id": "2026-03-22:details_update:Daniel Tudorache:853",
       "date": "2026-03-22",
       "kind": "details_update",
       "title": "Cronologia dosarului a fost completată",
@@ -44409,7 +44511,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=10233"
     },
     {
-      "id": "2026-03-21:details_update:Marian-Daniel Vanghelie:852",
+      "id": "2026-03-21:details_update:Marian-Daniel Vanghelie:854",
       "date": "2026-03-21",
       "kind": "details_update",
       "title": "Soluția definitivă din 2025 este explicată mai clar",
@@ -46312,6 +46414,72 @@
                 "source": {
                   "url": "https://www.dna.ro/comunicat.xhtml?id=9861",
                   "label": "DNA – soluția definitivă a ÎCCJ"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "Victor Chiriloaie": {
+        "status": "acquitted",
+        "verifiedAt": "2026-12-27",
+        "reviewedAt": "2026-12-27",
+        "statusSource": {
+          "url": "https://www.dna.ro/comunicat.xhtml?id=8171",
+          "label": "DNA – trimiterea în judecată și actualizarea cu achitarea definitivă"
+        },
+        "chronologies": [
+          {
+            "title": "Dosarul subvențiilor pentru pășunile din Oancea",
+            "events": [
+              {
+                "date": "2017-05-08",
+                "label": "DNA anunță trimiterea în judecată",
+                "source": {
+                  "url": "https://www.dna.ro/comunicat.xhtml?id=8171",
+                  "label": "DNA – trimiterea în judecată și actualizarea cu achitarea definitivă"
+                }
+              },
+              {
+                "date": "2019-11-25",
+                "label": "Achitare definitivă",
+                "note": "Decizia nr. 1355/25.11.2019.",
+                "source": {
+                  "url": "https://www.dna.ro/comunicat.xhtml?id=8171",
+                  "label": "DNA – trimiterea în judecată și actualizarea cu achitarea definitivă"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "Gheorghe Tonghioiu": {
+        "status": "closed",
+        "verifiedAt": "2026-12-27",
+        "reviewedAt": "2026-12-27",
+        "statusSource": {
+          "url": "https://www.dna.ro/comunicat.xhtml?id=8137",
+          "label": "DNA – încetarea definitivă a procesului penal"
+        },
+        "chronologies": [
+          {
+            "title": "Dosarul cererilor de subvenții din Lerești",
+            "events": [
+              {
+                "date": "2014-12-10",
+                "label": "Trimitere în judecată",
+                "source": {
+                  "url": "https://www.dna.ro/comunicat.xhtml?id=5737",
+                  "label": "DNA – anunțul trimiterii în judecată"
+                }
+              },
+              {
+                "date": "2017-03-21",
+                "label": "Încetare definitivă a procesului penal",
+                "note": "Decizia nr. 264/21.03.2017.",
+                "source": {
+                  "url": "https://www.dna.ro/comunicat.xhtml?id=8137",
+                  "label": "DNA – încetarea definitivă a procesului penal"
                 }
               }
             ]
