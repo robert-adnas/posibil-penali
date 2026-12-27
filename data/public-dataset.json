@@ -39166,6 +39166,94 @@
         "locality": "Marginea",
         "note": null
       }
+    },
+    {
+      "name": "Dănuț Petrică Radovei",
+      "party": "PSD",
+      "party_label": "PSD",
+      "party_context": null,
+      "position": "Fost viceprimar PSD al municipiului Tecuci (2012–2014)",
+      "position_type": "local_official",
+      "crime": "Acuzație de complicitate la folosirea de documente false pentru fonduri europene",
+      "status": "acquitted",
+      "verified_at": "2026-12-27",
+      "county": "Galați",
+      "role_at_time": "Viceprimar al municipiului Tecuci",
+      "case_name": "Dosarul subvenției APIA pentru municipiul Tecuci",
+      "sources": [
+        {
+          "label": "DNA – trimiterea în judecată și achitarea definitivă, punctul 1",
+          "kind": "official",
+          "url": "https://www.dna.ro/comunicat.xhtml?id=9271"
+        },
+        {
+          "label": "Primăria Tecuci – statutul municipiului, lista viceprimarilor",
+          "kind": "official",
+          "url": "https://primariatecuci.ro/wp-content/uploads/2025/09/Statutul-Municipiului-Tecuci.pdf#page=32"
+        },
+        {
+          "label": "Viața liberă – achitarea pronunțată în primă instanță",
+          "kind": "press",
+          "url": "https://www.viata-libera.ro/eveniment/156005-fost-primar-achitat-pentru-coruptie"
+        }
+      ],
+      "source_url": "https://www.dna.ro/comunicat.xhtml?id=9271",
+      "details": "Curtea de Apel Galați l-a achitat definitiv, prin decizia nr. 585 din 28 aprilie 2022, deoarece fapta imputată în dosarul subvenției APIA nu era prevăzută de legea penală. Instanța a stabilit că municipiul Tecuci a primit legal fondurile europene în anul 2013 și a lăsat nesoluționată acțiunea civilă formulată de APIA. Statutul municipiului confirmă mandatul de viceprimar PSD din 2012 până în 2014.",
+      "geography": {
+        "county": "Galați",
+        "basis": "political_base",
+        "locality": "Tecuci",
+        "note": null
+      }
+    },
+    {
+      "name": "Daniel Ciurea",
+      "party": "PNL",
+      "party_label": "PNL",
+      "party_context": null,
+      "position": "Fost consilier local PNL în municipiul Săcele",
+      "position_type": "local_official",
+      "crime": "Două acuzații de abuz în serviciu",
+      "status": "acquitted",
+      "verified_at": "2026-12-27",
+      "county": "Brașov",
+      "role_at_time": "Membru în comisia tehnică de repartizare a locuințelor pentru tineri din Săcele",
+      "case_name": "Dosarul locuințelor ANL din Săcele",
+      "sources": [
+        {
+          "label": "Consiliul Local Săcele – procesul-verbal al ședinței din 4 iulie 2024",
+          "kind": "official",
+          "url": "https://www.municipiulsacele.ro/documente/2024/consiliul-local/hcl-iul-2024/PV-extraordinara-04-07-2024.pdf#page=1"
+        },
+        {
+          "label": "DNA – achitarea definitivă și amenda administrativă",
+          "kind": "official",
+          "url": "https://www.dna.ro/comunicat.xhtml?id=8708"
+        },
+        {
+          "label": "DNA – trimiterea în judecată și componența comisiei",
+          "kind": "official",
+          "url": "https://www.dna.ro/comunicat.xhtml?id=6507"
+        },
+        {
+          "label": "Bună Ziua Brașov – mandatul la Consiliul Local Săcele și afilierea PNL",
+          "kind": "press",
+          "url": "https://bzb.ro/stire/unii-consilieri-locali-au-uitat-sa-aplice-legea-a55501"
+        },
+        {
+          "label": "NewsBV – soluția definitivă în dosarul ANL",
+          "kind": "press",
+          "url": "https://newsbv.ro/fostul-politiei-sacele-achitat-definitiv-dosarul-privind-atribuirea-ilegala-unor-locuinte/"
+        }
+      ],
+      "source_url": "https://www.municipiulsacele.ro/documente/2024/consiliul-local/hcl-iul-2024/PV-extraordinara-04-07-2024.pdf#page=1",
+      "details": "Curtea de Apel Brașov l-a achitat definitiv pe Daniel Ciurea prin decizia nr. 32 din 30 ianuarie 2018, pentru cele două acuzații de abuz în serviciu din dosarul locuințelor ANL. Prin aceeași hotărâre, instanța i-a aplicat o amendă administrativă de 1.000 de lei. Cauza privea activitatea comisiei de repartizare a locuințelor pentru tineri din Săcele, din care făcea parte.",
+      "geography": {
+        "county": "Brașov",
+        "basis": "political_base",
+        "locality": "Săcele",
+        "note": null
+      }
     }
   ],
   "changeLog": [
@@ -39184,6 +39272,13 @@
       "source_url": "https://www.primariacampulung.ro/file-zone/registre/HCL/2011/HCL%20nr.%20182%20din%2029.12.2011.pdf#page=2"
     },
     {
+      "id": "2026-12-27:entry_added:Daniel Ciurea:865",
+      "date": "2026-12-27",
+      "kind": "entry_added",
+      "politician": "Daniel Ciurea",
+      "source_url": "https://www.municipiulsacele.ro/documente/2024/consiliul-local/hcl-iul-2024/PV-extraordinara-04-07-2024.pdf#page=1"
+    },
+    {
       "id": "2026-12-27:entry_added:Daniel Răboj:850",
       "date": "2026-12-27",
       "kind": "entry_added",
@@ -39196,6 +39291,13 @@
       "kind": "entry_added",
       "politician": "Dávid Bölöni",
       "source_url": "https://www.cjcv.ro/ro/stiri_pagina17.html#:~:text=Prefectul%20Sebastian%20Cucu"
+    },
+    {
+      "id": "2026-12-27:entry_added:Dănuț Petrică Radovei:864",
+      "date": "2026-12-27",
+      "kind": "entry_added",
+      "politician": "Dănuț Petrică Radovei",
+      "source_url": "https://www.dna.ro/comunicat.xhtml?id=9271"
     },
     {
       "id": "2026-12-27:entry_added:Florin-Georgel Onescu:857",
@@ -39296,7 +39398,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=8171"
     },
     {
-      "id": "2026-12-26:status_change:Iosif Kiss:872",
+      "id": "2026-12-26:status_change:Iosif Kiss:874",
       "date": "2026-12-26",
       "kind": "status_change",
       "title": "Încetare definitivă a procesului penal",
@@ -39307,7 +39409,7 @@
       "source_url": "https://portal.just.ro/64/SitePages/dosare.aspx"
     },
     {
-      "id": "2026-12-26:status_change:Tănase Pelivan:873",
+      "id": "2026-12-26:status_change:Tănase Pelivan:875",
       "date": "2026-12-26",
       "kind": "status_change",
       "title": "Condamnare definitivă cu suspendare",
@@ -43907,7 +44009,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=12117"
     },
     {
-      "id": "2026-08-21:details_update:Constantin Dascălu:864",
+      "id": "2026-08-21:details_update:Constantin Dascălu:866",
       "date": "2026-08-21",
       "kind": "details_update",
       "title": "Profilul a fost separat de fostul deputat omonim din Dolj",
@@ -45279,7 +45381,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=4900"
     },
     {
-      "id": "2026-03-22:details_update:Daniel Tudorache:867",
+      "id": "2026-03-22:details_update:Daniel Tudorache:869",
       "date": "2026-03-22",
       "kind": "details_update",
       "title": "Cronologia dosarului a fost completată",
@@ -45302,7 +45404,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=10233"
     },
     {
-      "id": "2026-03-21:details_update:Marian-Daniel Vanghelie:868",
+      "id": "2026-03-21:details_update:Marian-Daniel Vanghelie:870",
       "date": "2026-03-21",
       "kind": "details_update",
       "title": "Soluția definitivă din 2025 este explicată mai clar",
@@ -47732,6 +47834,72 @@
                 "source": {
                   "url": "https://luju.ro/static/files/2024/iulie/21/Hotarare_Barbuta.pdf#page=326",
                   "label": "ÎCCJ – copia deciziei nr. 197/A, dispozitivul"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "Dănuț Petrică Radovei": {
+        "status": "acquitted",
+        "verifiedAt": "2026-12-27",
+        "reviewedAt": "2026-12-27",
+        "statusSource": {
+          "url": "https://www.dna.ro/comunicat.xhtml?id=9271",
+          "label": "DNA – trimiterea în judecată și achitarea definitivă, punctul 1"
+        },
+        "chronologies": [
+          {
+            "title": "Dosarul subvenției APIA pentru municipiul Tecuci",
+            "events": [
+              {
+                "date": "2019-02-11",
+                "label": "DNA anunță trimiterea în judecată",
+                "source": {
+                  "url": "https://www.dna.ro/comunicat.xhtml?id=9271",
+                  "label": "DNA – trimiterea în judecată și achitarea definitivă, punctul 1"
+                }
+              },
+              {
+                "date": "2022-04-28",
+                "label": "Achitare definitivă",
+                "note": "Decizia nr. 585/28.04.2022.",
+                "source": {
+                  "url": "https://www.dna.ro/comunicat.xhtml?id=9271",
+                  "label": "DNA – trimiterea în judecată și achitarea definitivă, punctul 1"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "Daniel Ciurea": {
+        "status": "acquitted",
+        "verifiedAt": "2026-12-27",
+        "reviewedAt": "2026-12-27",
+        "statusSource": {
+          "url": "https://www.dna.ro/comunicat.xhtml?id=8708",
+          "label": "DNA – achitarea definitivă și amenda administrativă"
+        },
+        "chronologies": [
+          {
+            "title": "Dosarul locuințelor ANL din Săcele",
+            "events": [
+              {
+                "date": "2015-06-29",
+                "label": "Trimitere în judecată",
+                "source": {
+                  "url": "https://www.dna.ro/comunicat.xhtml?id=6507",
+                  "label": "DNA – trimiterea în judecată și componența comisiei"
+                }
+              },
+              {
+                "date": "2018-01-30",
+                "label": "Achitare definitivă și amendă administrativă",
+                "note": "Decizia nr. 32/30.01.2018.",
+                "source": {
+                  "url": "https://www.dna.ro/comunicat.xhtml?id=8708",
+                  "label": "DNA – achitarea definitivă și amenda administrativă"
                 }
               }
             ]
