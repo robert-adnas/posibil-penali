@@ -12,7 +12,7 @@
       "https://www.g4media.ro",
       "https://www.hotnews.ro"
     ],
-    "last_updated": "2026-12-27",
+    "last_updated": "2026-12-28",
     "notes": "Statusuri: convicted (condamnare definitivă), first_instance (condamnat în primă instanță), indicted (trimis în judecată), investigated (cercetat penal), integrity (incident administrativ de integritate constatat de ANI), prescribed (proces închis prin prescripție), closed (cauză clasată sau închisă fără trimitere în judecată), acquitted (achitat). Fiecare persoană inclusă are cel puțin o sursă oficială verificabilă; unde contextul o cere, am adăugat și presă de referință pentru clarificarea evoluției procedurale. Lista rămâne deschisă și nu este exhaustivă."
   },
   "politicians": [
@@ -39404,9 +39404,130 @@
         "locality": "Ungheni",
         "note": null
       }
+    },
+    {
+      "name": "Szőke Domokos",
+      "party": "UDMR",
+      "party_label": "UDMR",
+      "party_context": null,
+      "position": "Fost viceprimar al municipiului Miercurea Ciuc",
+      "position_type": "local_official",
+      "crime": "Acuzații de abuz în serviciu și instigare la fals material în înscrisuri oficiale",
+      "status": "acquitted",
+      "verified_at": "2026-12-28",
+      "county": "Harghita",
+      "role_at_time": "Viceprimar al municipiului Miercurea Ciuc",
+      "case_name": "Dosarul privind contracte și plăți ale Primăriei Miercurea Ciuc (822/96/2015)",
+      "sources": [
+        {
+          "label": "Consiliul Local Miercurea Ciuc – hotărârea care identifică viceprimarul",
+          "kind": "official",
+          "url": "https://miercureaciuc.ro/files/documents/file_db0d00ec1d5357.pdf"
+        },
+        {
+          "label": "Consiliul Local Miercurea Ciuc – validarea mandatului de consilier UDMR",
+          "kind": "official",
+          "url": "https://miercureaciuc.ro/files/documents/file_041633bc129ecb.pdf#page=2"
+        },
+        {
+          "label": "Curtea de Apel Târgu Mureș – decizia penală 422/A, publicată de DNA",
+          "kind": "official",
+          "url": "https://www.dna.ro/comunicat.xhtml?id=10163"
+        },
+        {
+          "label": "Curtea de Apel Târgu Mureș – lista nominală de ședință, dosarul 822/96/2015",
+          "kind": "official",
+          "url": "https://portal.just.ro/43/Documents/ListaSedinta/2020/2020.06.17.PENALA.C2AP.pdf#page=5"
+        },
+        {
+          "label": "DNA – trimiterea în judecată și achitarea definitivă",
+          "kind": "official",
+          "url": "https://www.dna.ro/comunicat.xhtml?id=6420"
+        }
+      ],
+      "source_url": "https://miercureaciuc.ro/files/documents/file_db0d00ec1d5357.pdf",
+      "details": "Tribunalul Mureș l-a achitat pe Szőke Domokos prin sentința nr. 106 din 22 octombrie 2019. Curtea de Apel Târgu Mureș a respins apelul DNA prin decizia definitivă nr. 422/A din 21 octombrie 2020. Dosarul privea acuzații legate de plăți pentru cadastru și amenajarea unui spațiu verde, de modificarea unui contract de închiriere și de folosirea unui autoturism de serviciu.",
+      "geography": {
+        "county": "Harghita",
+        "basis": "political_base",
+        "locality": "Miercurea Ciuc",
+        "note": null
+      }
+    },
+    {
+      "name": "Cornel-Remus Ștețco",
+      "party": "PNL",
+      "party_label": "PNL",
+      "party_context": null,
+      "position": "Fost primar al orașului Borșa, județul Maramureș",
+      "position_type": "local_official",
+      "crime": "Folosirea sau prezentarea de documente ori declarații false, inexacte sau incomplete pentru obținerea pe nedrept de fonduri europene",
+      "sentence": "2 ani și 6 luni de închisoare cu suspendare, pe un termen de supraveghere de 4 ani și 6 luni",
+      "sentence_years": 2.5,
+      "conviction_year": 2015,
+      "status": "convicted",
+      "verified_at": "2026-12-28",
+      "county": "Maramureș",
+      "execution_type": "Cu suspendare",
+      "role_at_time": "Primar al orașului Borșa",
+      "case_name": "Dosarul finanțării PHARE pentru stația de epurare din Borșa",
+      "sources": [
+        {
+          "label": "Consiliul Județean Maramureș – hotărârea nr. 45 din 30 iunie 2006",
+          "kind": "official",
+          "url": "https://www.cjmaramures.ro/monitorul-oficial-local/alte-documente/declaratii-de-avere-si-interese/cabinet-demnitari/hotararea-nr-45-din-30-06-2006"
+        },
+        {
+          "label": "DNA – comunicatul privind trimiterea în judecată",
+          "kind": "official",
+          "url": "https://www.dna.ro/comunicat.xhtml?id=5694"
+        },
+        {
+          "label": "DNA – decizia definitivă a Curții de Apel Cluj",
+          "kind": "official",
+          "url": "https://www.dna.ro/comunicat.xhtml?id=6858"
+        },
+        {
+          "label": "DNA – soluția distinctă pentru coinculpați și confirmarea condamnării din 2015",
+          "kind": "official",
+          "url": "https://www.dna.ro/comunicat.xhtml?id=7903"
+        },
+        {
+          "label": "Bursa – afilierea PNL și mandatul de primar al orașului Borșa",
+          "kind": "press",
+          "url": "https://www.bursa.ro/borsa-maramures-dna-fostul-primar-remus-stetco-trimis-in-judecata-pentru-frauda-cu-fonduri-europene-09626520"
+        },
+        {
+          "label": "eMaramureș – primarii aleși la scrutinul local din 2008",
+          "kind": "press",
+          "url": "https://www.emaramures.ro/alegeri-locale-maramures-primarii-si-viceprimarii-din-maramures-lista-incompleta/"
+        }
+      ],
+      "source_url": "https://www.cjmaramures.ro/monitorul-oficial-local/alte-documente/declaratii-de-avere-si-interese/cabinet-demnitari/hotararea-nr-45-din-30-06-2006",
+      "details": "Curtea de Apel Cluj l-a condamnat definitiv pe Cornel-Remus Ștețco prin decizia nr. 1363 din 6 noiembrie 2015 la doi ani și șase luni de închisoare cu suspendarea executării pe durata unui termen de supraveghere de patru ani și șase luni. Instanța a dispus și interzicerea unor drepturi electorale și de exercitare a autorității de stat pentru doi ani. Cauza privea documente depuse în 2007 pentru obținerea tranșei finale de finanțare a unei stații de epurare din Borșa.",
+      "geography": {
+        "county": "Maramureș",
+        "basis": "political_base",
+        "locality": "Borșa",
+        "note": null
+      }
     }
   ],
   "changeLog": [
+    {
+      "id": "2026-12-28:entry_added:Cornel-Remus Ștețco:870",
+      "date": "2026-12-28",
+      "kind": "entry_added",
+      "politician": "Cornel-Remus Ștețco",
+      "source_url": "https://www.cjmaramures.ro/monitorul-oficial-local/alte-documente/declaratii-de-avere-si-interese/cabinet-demnitari/hotararea-nr-45-din-30-06-2006"
+    },
+    {
+      "id": "2026-12-28:entry_added:Szőke Domokos:869",
+      "date": "2026-12-28",
+      "kind": "entry_added",
+      "politician": "Szőke Domokos",
+      "source_url": "https://miercureaciuc.ro/files/documents/file_db0d00ec1d5357.pdf"
+    },
     {
       "id": "2026-12-27:entry_added:Alexandru-Iosif-Francisc Kiss:862",
       "date": "2026-12-27",
@@ -39569,7 +39690,7 @@
       "source_url": "https://portal.csm1909.ro/dosar/20010200119613"
     },
     {
-      "id": "2026-12-26:status_change:Iosif Kiss:877",
+      "id": "2026-12-26:status_change:Iosif Kiss:879",
       "date": "2026-12-26",
       "kind": "status_change",
       "title": "Încetare definitivă a procesului penal",
@@ -39580,7 +39701,7 @@
       "source_url": "https://portal.just.ro/64/SitePages/dosare.aspx"
     },
     {
-      "id": "2026-12-26:status_change:Tănase Pelivan:878",
+      "id": "2026-12-26:status_change:Tănase Pelivan:880",
       "date": "2026-12-26",
       "kind": "status_change",
       "title": "Condamnare definitivă cu suspendare",
@@ -44180,7 +44301,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=12117"
     },
     {
-      "id": "2026-08-21:details_update:Constantin Dascălu:869",
+      "id": "2026-08-21:details_update:Constantin Dascălu:871",
       "date": "2026-08-21",
       "kind": "details_update",
       "title": "Profilul a fost separat de fostul deputat omonim din Dolj",
@@ -45552,7 +45673,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=4900"
     },
     {
-      "id": "2026-03-22:details_update:Daniel Tudorache:872",
+      "id": "2026-03-22:details_update:Daniel Tudorache:874",
       "date": "2026-03-22",
       "kind": "details_update",
       "title": "Cronologia dosarului a fost completată",
@@ -45575,7 +45696,7 @@
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=10233"
     },
     {
-      "id": "2026-03-21:details_update:Marian-Daniel Vanghelie:873",
+      "id": "2026-03-21:details_update:Marian-Daniel Vanghelie:875",
       "date": "2026-03-21",
       "kind": "details_update",
       "title": "Soluția definitivă din 2025 este explicată mai clar",
@@ -48224,6 +48345,72 @@
                 "source": {
                   "url": "https://portal.csm1909.ro/dosar/708010200119538",
                   "label": "Tribunalul Mureș – acțiunea privind încetarea mandatului"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "Szőke Domokos": {
+        "status": "acquitted",
+        "verifiedAt": "2026-12-28",
+        "reviewedAt": "2026-12-28",
+        "statusSource": {
+          "url": "https://www.dna.ro/comunicat.xhtml?id=10163",
+          "label": "Curtea de Apel Târgu Mureș – decizia penală 422/A, publicată de DNA"
+        },
+        "chronologies": [
+          {
+            "title": "Dosarul privind contracte și plăți ale Primăriei Miercurea Ciuc (822/96/2015)",
+            "events": [
+              {
+                "date": "2015-06-17",
+                "label": "DNA anunță trimiterea în judecată",
+                "source": {
+                  "url": "https://www.dna.ro/comunicat.xhtml?id=6420",
+                  "label": "DNA – trimiterea în judecată și achitarea definitivă"
+                }
+              },
+              {
+                "date": "2020-10-21",
+                "label": "Achitare definitivă după respingerea apelului DNA",
+                "note": "Decizia nr. 422/A/21.10.2020.",
+                "source": {
+                  "url": "https://www.dna.ro/comunicat.xhtml?id=10163",
+                  "label": "Curtea de Apel Târgu Mureș – decizia penală 422/A, publicată de DNA"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "Cornel-Remus Ștețco": {
+        "status": "convicted",
+        "verifiedAt": "2026-12-28",
+        "reviewedAt": "2026-12-28",
+        "statusSource": {
+          "url": "https://www.dna.ro/comunicat.xhtml?id=6858",
+          "label": "DNA – decizia definitivă a Curții de Apel Cluj"
+        },
+        "chronologies": [
+          {
+            "title": "Dosarul finanțării PHARE pentru stația de epurare din Borșa",
+            "events": [
+              {
+                "date": "2014-12-08",
+                "label": "Trimitere în judecată",
+                "source": {
+                  "url": "https://www.dna.ro/comunicat.xhtml?id=5694",
+                  "label": "DNA – comunicatul privind trimiterea în judecată"
+                }
+              },
+              {
+                "date": "2015-11-06",
+                "label": "Condamnare definitivă cu suspendare",
+                "note": "Decizia nr. 1363/06.11.2015.",
+                "source": {
+                  "url": "https://www.dna.ro/comunicat.xhtml?id=6858",
+                  "label": "DNA – decizia definitivă a Curții de Apel Cluj"
                 }
               }
             ]
