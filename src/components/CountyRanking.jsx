@@ -1,12 +1,13 @@
 import { useMemo } from 'react';
 import { Link } from 'react-router-dom';
-import { getCounty, getCountySlug } from '../utils/geography';
+import { getCountySlug } from '../utils/geography';
+import { getRomaniaCountyNameBySlug } from '../utils/romaniaCountyMap';
 
 export function CountyRanking({ data, scopeSearch = '' }) {
   const counties = useMemo(() => {
     const counts = {};
     data.forEach((p) => {
-      const county = getCounty(p);
+      const county = getRomaniaCountyNameBySlug(getCountySlug(p));
       if (county) {
         counts[county] = (counts[county] || 0) + 1;
       }
