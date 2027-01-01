@@ -645,9 +645,9 @@ for (const [party, members] of Object.entries(partyGroups)) {
 }
 
 // ── Status pages ────────────────────────────────────────
+const politicalStatusGroups = Map.groupBy(politicians.filter(isPoliticalActor), (p) => p.status);
 for (const status of STATUS_ORDER) {
-  const statusMembers = byStatusThenName(politicians.filter((p) => p.status === status));
-  if (statusMembers.length === 0) continue;
+  const statusMembers = byStatusThenName(politicalStatusGroups.get(status) || []);
 
   const statusSlug = status;
   const label = STATUS_LABELS[status] || status;
@@ -678,7 +678,7 @@ for (const status of STATUS_ORDER) {
     },
   };
 
-  const otherStatuses = STATUS_ORDER.filter((s) => s !== status && politicians.some((p) => p.status === s));
+  const otherStatuses = STATUS_ORDER.filter((s) => s !== status && politicalStatusGroups.has(s));
 
   renderPage({
     path: `status/${statusSlug}`,
@@ -699,7 +699,7 @@ for (const status of STATUS_ORDER) {
             <h1 class="app-title">${escapeHtml(label)}</h1>
             <p class="app-intro">
               ${statusMembers.length} politicieni. ${escapeHtml(statusDescription)}
-              ${totalYears > 0 ? ` Total: ${Math.round(totalYears)} ani de \u00eenchisoare.` : ''}
+              ${totalYears > 0 ? ` Total: ${formatYears(totalYears)} de \u00eenchisoare.` : ''}
             </p>
             ${renderSiteNav()}
             ${statusParties.length > 1 ? renderSection(
@@ -715,7 +715,7 @@ for (const status of STATUS_ORDER) {
             ${otherStatuses.length > 0 ? renderSection(
               'Alte statusuri juridice',
               renderBulletList(otherStatuses.map((s) => {
-                const cnt = politicians.filter((p) => p.status === s).length;
+                const cnt = politicalStatusGroups.get(s).length;
                 return `<li><a href="/status/${s}">${escapeHtml(STATUS_LABELS[s] || s)} (${cnt})</a></li>`;
               }))
             ) : ''}
