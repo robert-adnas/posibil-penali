@@ -1,6 +1,8 @@
 import { normalizeGeography } from '../src/utils/geography.js';
 import { normalizePartyAffiliation } from '../src/utils/parties.js';
 
+import { PROFILE_ALIASES } from '../src/utils/profileAliases.js';
+
 const HOST_LABELS = {
   'agerpres.ro': 'AGERPRES',
   'cdep.ro': 'Camera Deputaților',
@@ -239,8 +241,22 @@ export function buildDataset(baseData, { editorial, includeUnpublished = false }
 
   const allPoliticians = [...basePoliticians, ...additions];
   const publicPoliticians = allPoliticians.filter((politician) => !isOnHold(politician.name));
-  const politicians = includeUnpublished ? allPoliticians : publicPoliticians;
-  const changeLog = buildChangeLog(baseData, politicians, manualChangeEntries);
+  const records = includeUnpublished ? allPoliticians : publicPoliticians;
+  const byName = new Map(records.map(person => [person.name, person]));
+  for (const [alias, name] of PROFILE_ALIASES) {
+    const duplicate = byName.get(alias);
+    const canonical = byName.get(name);
+    if (duplicate && canonical) {
+      canonical.sources = mergeSources(canonical.sources, duplicate.sources);
+    }
+  }
+  const politicians = records.filter(person => !PROFILE_ALIASES.has(person.name));
+  const changeLog = buildChangeLog(baseData, records, manualChangeEntries)
+    .map(entry => ({
+      ...entry,
+      politician: byName.get(PROFILE_ALIASES.get(entry.politician.name)) || entry.politician,
+    }))
+    .filter(entry => !PROFILE_ALIASES.has(entry.politician.name));
   const lastUpdated = getLatestArchiveDate([
     baseData.metadata?.last_updated,
     metadataOverrides.last_updated,

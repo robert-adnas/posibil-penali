@@ -12,6 +12,7 @@ import { fileURLToPath, pathToFileURL } from 'url';
 import { dirname, join } from 'path';
 import { politicians, metadata, changeLog } from '../data/public-dataset.js';
 import { formatYears } from '../src/utils/constants.js';
+import { PROFILE_ALIASES } from '../src/utils/profileAliases.js';
 import { isPoliticalActor } from '../src/utils/politicalScope.js';
 import { getProfileDescription } from '../src/utils/profileDescription.js';
 
@@ -829,6 +830,18 @@ for (const [alias, party] of legacyPartyRoutes) {
     description: `Vezi toate profilurile grupate la ${party}.`,
     canonical: `${BASE_URL}${canonicalPath}`,
     rootContent: `<main class="app-section"><div class="app-inner" style="padding-block:4rem;"><h1 class="app-title">${escapeHtml(party)}</h1><p><a href="${canonicalPath}">Vezi toate profilurile ${escapeHtml(party)} →</a></p></div></main>`,
+  });
+  count += 1;
+}
+
+for (const [alias, name] of PROFILE_ALIASES) {
+  const path = `/politician/${nameToSlug(name)}`;
+  renderPage({
+    path: `politician/${nameToSlug(alias)}`,
+    title: name,
+    description: `Profilul ${name} din arhivă.`,
+    canonical: `${BASE_URL}${path}`,
+    rootContent: `<main><a href="${path}">Profilul ${escapeHtml(name)}</a></main>`,
   });
   count += 1;
 }

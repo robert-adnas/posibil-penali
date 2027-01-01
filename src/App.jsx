@@ -1,5 +1,7 @@
 import { lazy, Suspense } from 'react';
-import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
+import { PROFILE_ALIASES } from './utils/profileAliases';
+import { nameToSlug } from './utils/slug';
 import { ScrollToTop } from './components/ScrollToTop';
 import { ErrorBoundary } from './components/ErrorBoundary';
 
@@ -38,6 +40,10 @@ function App() {
           <Routes>
             <Route path="/" element={<HomePage />} />
             <Route path="/actualizari" element={<RecentUpdates />} />
+            {Array.from(PROFILE_ALIASES, ([alias, name]) => (
+              <Route key={alias} path={`/politician/${nameToSlug(alias)}`}
+                element={<Navigate to={`/politician/${nameToSlug(name)}`} replace />} />
+            ))}
             <Route path="/politician/:slug" element={<PoliticianPage />} />
             <Route path="/glosar" element={<GlosarPage />} />
             <Route path="/lista" element={<ListaPage />} />

@@ -17283,7 +17283,7 @@
       "party": "Independent",
       "party_label": "Independent",
       "party_context": null,
-      "position": "Fost primar PNL al municipiului Baia Mare (1993-2010); fost candidat Forța Dreptei",
+      "position": "Fost primar PNL al municipiului Baia Mare (1993-2010); candidat PNȚCD la CJ Maramureș în 2020; ulterior candidat Forța Dreptei",
       "position_type": "mayor",
       "crime": "Abuz în serviciu cu consecințe deosebit de grave",
       "sentence": "2 ani și 6 luni închisoare",
@@ -17294,6 +17294,11 @@
       "county": "Maramureș",
       "execution_type": "Cu executare",
       "sources": [
+        {
+          "label": "BEC – candidaturi locale Maramureș 2020",
+          "kind": "official",
+          "url": "https://locale2020.bec.ro/wp-content/uploads/2020/08/MM.xls"
+        },
         {
           "label": "DNA",
           "kind": "official",
@@ -17310,7 +17315,7 @@
           "url": "https://www.romania-actualitati.ro/stiri/romania/primarul-din-baia-mare-condamnat-la-inchisoare-id8684.html"
         }
       ],
-      "source_url": "https://www.dna.ro/comunicat.xhtml?id=1915",
+      "source_url": "https://locale2020.bec.ro/wp-content/uploads/2020/08/MM.xls",
       "details": "Curtea de Apel Cluj l-a condamnat definitiv la 17 martie 2010 la 2 ani și 6 luni de închisoare cu executare pentru abuz în serviciu cu consecințe deosebit de grave, într-un caz privind cumpărarea de către municipiu a unui imobil supraevaluat.",
       "geography": {
         "county": "Maramureș",
@@ -17324,7 +17329,7 @@
       "party": "PSD",
       "party_label": "PSD",
       "party_context": null,
-      "position": "Fost primar al comunei Frâncești",
+      "position": "Fost primar al comunei Frâncești; candidat PSD la consiliul local în 2020",
       "position_type": "mayor",
       "crime": "Luare de mită, fals intelectual, uz de fals și tentativă de abuz în serviciu",
       "sentence": "3 ani închisoare",
@@ -17335,6 +17340,11 @@
       "county": "Vâlcea",
       "execution_type": "Cu executare",
       "sources": [
+        {
+          "label": "BEC – candidaturi locale Vâlcea 2020",
+          "kind": "official",
+          "url": "https://locale2020.bec.ro/wp-content/uploads/2020/08/VL.xls"
+        },
         {
           "label": "Consiliul Județean Vâlcea - componența autorităților locale în 2008",
           "kind": "official",
@@ -17351,7 +17361,7 @@
           "url": "https://ziaruldevalcea.ro/2011/04/daniel-nicolaescu-condamnat-la/"
         }
       ],
-      "source_url": "https://cjvalcea.ro/images/sedinte/2008/03-28/ordinea/Pct_20.pdf",
+      "source_url": "https://locale2020.bec.ro/wp-content/uploads/2020/08/VL.xls",
       "details": "Înalta Curte de Casație și Justiție a menținut definitiv, la 20 aprilie 2011, condamnarea la 3 ani de închisoare cu executare. Dosarul a vizat primirea unei mite de 8.000 de dolari pentru favorizarea unei firme la atribuirea lucrărilor de reconstrucție a unui pod, precum și falsificarea documentelor aferente.",
       "geography": {
         "county": "Vâlcea",
@@ -17402,7 +17412,7 @@
       "party_label": "PNL",
       "party_context": null,
       "position": "Președinte al Consiliului Județean Ilfov și președinte PNL Ilfov",
-      "position_type": "local_official",
+      "position_type": "county_council_president",
       "crime": "Folosirea influenței sau autorității funcției de conducere într-un partid pentru obținerea de foloase necuvenite",
       "sentence": "6 luni închisoare cu suspendare",
       "sentence_years": 0.5,
@@ -17457,6 +17467,11 @@
           "label": "DNA",
           "kind": "official",
           "url": "https://www.dna.ro/comunicat.xhtml?id=3688"
+        },
+        {
+          "label": "Primăria Negrești – istoricul aleșilor locali",
+          "kind": "official",
+          "url": "https://negresti.ro/alesii-locali/"
         },
         {
           "label": "Mediafax - candidatura PDL din 2012",
@@ -23110,7 +23125,7 @@
       "party_label": "PSD",
       "party_context": null,
       "position": "Consilier local în Techirghiol; fost primar al orașului",
-      "position_type": "local_official",
+      "position_type": "mayor",
       "crime": "Luare de mită",
       "sentence": "2 ani și 8 luni închisoare",
       "sentence_years": 2.67,
@@ -24323,7 +24338,7 @@
       "party_label": "PSD",
       "party_context": null,
       "position": "Fost primar al comunei Drăgușeni, județul Galați (mandat încetat în mai 2026)",
-      "position_type": "local_official",
+      "position_type": "mayor",
       "crime": "Incompatibilitate; conflict de interese administrativ; folosirea funcției pentru favorizarea unor persoane",
       "status": "integrity",
       "verified_at": "2026-08-26",
@@ -33993,7 +34008,7 @@
       "party_label": "PNL",
       "party_context": null,
       "position": "Consilier local în cadrul Consiliului Local Oltina, județul Constanța, și fost primar",
-      "position_type": "local_official",
+      "position_type": "mayor",
       "crime": "Conflict de interese administrativ",
       "status": "integrity",
       "verified_at": "2026-09-30",
@@ -34293,7 +34308,7 @@
       "party_label": "PSD",
       "party_context": null,
       "position": "Fost primar al comunei Văcărești, județul Dâmbovița",
-      "position_type": "local_official",
+      "position_type": "mayor",
       "crime": "Luare de mită",
       "sentence": "3 ani închisoare",
       "sentence_years": 3,
@@ -34362,114 +34377,6 @@
         "basis": "political_base",
         "locality": null,
         "note": "Documentele oficiale ale comunei îl identifică drept consilier local și președinte de ședință în 2019; a candidat din nou din partea UDMR în 2020."
-      }
-    },
-    {
-      "name": "Anghel Cristian",
-      "party": "PNȚCD",
-      "party_label": "PNȚCD",
-      "party_context": null,
-      "position": "Candidat PNȚCD la Consiliul Județean Maramureș (2020)",
-      "position_type": "local_official",
-      "crime": "Abuz în serviciu contra intereselor publice cu consecințe deosebit de grave",
-      "sentence": "2 ani și 6 luni închisoare",
-      "sentence_years": 2.5,
-      "conviction_year": 2010,
-      "status": "convicted",
-      "verified_at": "2026-06-28",
-      "county": "Maramureș",
-      "execution_type": "Cu executare",
-      "sources": [
-        {
-          "label": "BEC – candidaturi locale Maramureș 2020",
-          "kind": "official",
-          "url": "https://locale2020.bec.ro/wp-content/uploads/2020/08/MM.xls"
-        },
-        {
-          "label": "DNA",
-          "kind": "official",
-          "url": "https://www.dna.ro/comunicat.xhtml?id=1915"
-        }
-      ],
-      "source_url": "https://locale2020.bec.ro/wp-content/uploads/2020/08/MM.xls",
-      "details": "DNA a comunicat condamnarea definitivă din 17 martie 2010: Anghel Cristian, primar al municipiului Baia Mare, a primit 2 ani și 6 luni de închisoare pentru abuz în serviciu contra intereselor publice.",
-      "geography": {
-        "county": "Maramureș",
-        "basis": "political_base",
-        "locality": null,
-        "note": "Candidatura PNȚCD din 2020, prin Alianța Electorală Coaliția pentru Maramureș, era pentru Consiliul Județean Maramureș."
-      }
-    },
-    {
-      "name": "Nicolaescu Daniel",
-      "party": "PSD",
-      "party_label": "PSD",
-      "party_context": null,
-      "position": "Candidat PSD la Consiliul Local Frâncești (2020)",
-      "position_type": "local_official",
-      "crime": "Luare de mită; fals intelectual; uz de fals; tentativă la abuz în serviciu",
-      "sentence": "3 ani închisoare",
-      "sentence_years": 3,
-      "conviction_year": 2011,
-      "status": "convicted",
-      "verified_at": "2026-06-28",
-      "county": "Vâlcea",
-      "execution_type": "Cu executare",
-      "sources": [
-        {
-          "label": "BEC – candidaturi locale Vâlcea 2020",
-          "kind": "official",
-          "url": "https://locale2020.bec.ro/wp-content/uploads/2020/08/VL.xls"
-        },
-        {
-          "label": "DNA",
-          "kind": "official",
-          "url": "https://www.dna.ro/comunicat.xhtml?id=2356"
-        }
-      ],
-      "source_url": "https://locale2020.bec.ro/wp-content/uploads/2020/08/VL.xls",
-      "details": "DNA a comunicat condamnarea definitivă din 20 aprilie 2011: Nicolaescu Daniel, primar al comunei Frâncești, a primit 3 ani de închisoare.",
-      "geography": {
-        "county": "Vâlcea",
-        "basis": "political_base",
-        "locality": null,
-        "note": "Candidatura PSD din 2020 era pentru Consiliul Local Frâncești, județul Vâlcea."
-      }
-    },
-    {
-      "name": "Cozma Ioan",
-      "party": "PDL",
-      "party_label": "PDL",
-      "party_context": null,
-      "position": "Fost primar al orașului Negrești, județul Vaslui",
-      "position_type": "local_official",
-      "crime": "Folosire de documente false pentru fonduri europene; abuz în serviciu; fals intelectual",
-      "sentence": "2 ani închisoare cu suspendare condiționată",
-      "sentence_years": 2,
-      "conviction_year": 2012,
-      "status": "convicted",
-      "verified_at": "2026-08-11",
-      "county": "Vaslui",
-      "execution_type": "Cu suspendare",
-      "sources": [
-        {
-          "label": "DNA",
-          "kind": "official",
-          "url": "https://www.dna.ro/comunicat.xhtml?id=3688"
-        },
-        {
-          "label": "Primăria Negrești – istoricul aleșilor locali",
-          "kind": "official",
-          "url": "https://negresti.ro/alesii-locali/"
-        }
-      ],
-      "source_url": "https://www.dna.ro/comunicat.xhtml?id=3688",
-      "details": "DNA a comunicat condamnarea definitivă din 12 noiembrie 2012: Cozma Ioan, primarul orașului Negrești, a primit 2 ani de închisoare cu suspendare condiționată.",
-      "geography": {
-        "county": "Vaslui",
-        "basis": "office",
-        "locality": "Negrești",
-        "note": "DNA și Primăria Negrești îl identifică drept primar PDL al orașului; candidatul PSD omonim din Crețești este o persoană distinctă."
       }
     },
     {
@@ -39352,7 +39259,7 @@
       "party_label": "PNL",
       "party_context": null,
       "position": "Fost primar al orașului Ungheni, județul Mureș",
-      "position_type": "local_official",
+      "position_type": "mayor",
       "crime": "Acuzații de abuz în serviciu, spălare de bani și conflict de interese",
       "status": "prescribed",
       "verified_at": "2026-12-27",
@@ -39460,7 +39367,7 @@
       "party_label": "PNL",
       "party_context": null,
       "position": "Fost primar al orașului Borșa, județul Maramureș",
-      "position_type": "local_official",
+      "position_type": "mayor",
       "crime": "Folosirea sau prezentarea de documente ori declarații false, inexacte sau incomplete pentru obținerea pe nedrept de fonduri europene",
       "sentence": "2 ani și 6 luni de închisoare cu suspendare, pe un termen de supraveghere de 4 ani și 6 luni",
       "sentence_years": 2.5,
@@ -44822,7 +44729,7 @@
       "id": "2026-08-11:entry_added:Cozma Ioan:756",
       "date": "2026-08-11",
       "kind": "entry_added",
-      "politician": "Cozma Ioan",
+      "politician": "Ioan Cozma",
       "source_url": "https://www.dna.ro/comunicat.xhtml?id=3688"
     },
     {
@@ -44830,14 +44737,14 @@
       "date": "2026-08-11",
       "kind": "entry_added",
       "politician": "Cristian Anghel",
-      "source_url": "https://www.dna.ro/comunicat.xhtml?id=1915"
+      "source_url": "https://locale2020.bec.ro/wp-content/uploads/2020/08/MM.xls"
     },
     {
       "id": "2026-08-11:entry_added:Daniel Nicolaescu:346",
       "date": "2026-08-11",
       "kind": "entry_added",
       "politician": "Daniel Nicolaescu",
-      "source_url": "https://cjvalcea.ro/images/sedinte/2008/03-28/ordinea/Pct_20.pdf"
+      "source_url": "https://locale2020.bec.ro/wp-content/uploads/2020/08/VL.xls"
     },
     {
       "id": "2026-08-11:entry_added:Gabriel Florin Boriga:347",
@@ -45604,14 +45511,14 @@
       "id": "2026-06-28:entry_added:Anghel Cristian:754",
       "date": "2026-06-28",
       "kind": "entry_added",
-      "politician": "Anghel Cristian",
+      "politician": "Cristian Anghel",
       "source_url": "https://locale2020.bec.ro/wp-content/uploads/2020/08/MM.xls"
     },
     {
       "id": "2026-06-28:entry_added:Nicolaescu Daniel:755",
       "date": "2026-06-28",
       "kind": "entry_added",
-      "politician": "Nicolaescu Daniel",
+      "politician": "Daniel Nicolaescu",
       "source_url": "https://locale2020.bec.ro/wp-content/uploads/2020/08/VL.xls"
     },
     {
@@ -49148,15 +49055,6 @@
         "sourceUrl": "https://www.dna.ro/comunicat.xhtml?id=11415",
         "referralDate": "2020-10-12"
       },
-      "Cozma Ioan": {
-        "verifiedAt": "2026-08-11",
-        "reviewedAt": "2026-08-11",
-        "status": "convicted",
-        "decisionNumber": "1.197",
-        "date": "2012-11-12",
-        "sourceUrl": "https://www.dna.ro/comunicat.xhtml?id=3688",
-        "confirmsStatus": true
-      },
       "Cristian Adomniței": {
         "verifiedAt": "2026-08-03",
         "reviewedAt": "2026-08-03",
@@ -50562,15 +50460,6 @@
         "decisionNumber": "232",
         "date": "2013-12-10",
         "sourceUrl": "https://www.dna.ro/comunicat.xhtml?id=4509",
-        "confirmsStatus": true
-      },
-      "Nicolaescu Daniel": {
-        "verifiedAt": "2026-06-28",
-        "reviewedAt": "2026-08-11",
-        "status": "convicted",
-        "decisionNumber": "1596",
-        "date": "2011-04-20",
-        "sourceUrl": "https://www.dna.ro/comunicat.xhtml?id=2356",
         "confirmsStatus": true
       },
       "Nicolaie-Dan Tăbăcaru": {
