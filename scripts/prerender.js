@@ -251,7 +251,7 @@ const lastUpdatedText = formatDateRo(metadata.last_updated) || metadata.last_upd
 const convictedCount = politicians.filter((politician) => politician.status === 'convicted').length;
 const activeCount = politicians.filter((politician) => ACTIVE_STATUSES.has(politician.status)).length;
 const topParties = Object.entries(
-  politicians.reduce((acc, politician) => {
+  politicians.filter(isPoliticalActor).reduce((acc, politician) => {
     acc[politician.party] = (acc[politician.party] || 0) + 1;
     return acc;
   }, {})
@@ -565,7 +565,7 @@ for (const page of staticPages) {
 const partyGroups = {};
 politicians.forEach((politician) => {
   if (!partyGroups[politician.party]) partyGroups[politician.party] = [];
-  partyGroups[politician.party].push(politician);
+  if (isPoliticalActor(politician)) partyGroups[politician.party].push(politician);
 });
 
 const STATUS_DESCRIPTIONS = {
@@ -585,7 +585,7 @@ for (const [party, members] of Object.entries(partyGroups)) {
   const convictedMembers = members.filter((p) => p.status === 'convicted');
   const totalYears = convictedMembers.reduce((s, p) => s + (p.sentence_years || 0), 0);
   const otherParties = Object.entries(partyGroups)
-    .filter(([name]) => name !== party)
+    .filter(([name, list]) => name !== party && list.length > 0)
     .sort((a, b) => b[1].length - a[1].length);
 
   const partyJsonLd = {
@@ -609,7 +609,7 @@ for (const [party, members] of Object.entries(partyGroups)) {
   renderPage({
     path: `partid/${partySlug}`,
     title: `${escapeHtml(party)} \u2014 Politicieni cu dosare penale | Politicieni Corup\u021bi`,
-    description: `${members.length} politicieni ${party} cu dosare penale: ${convictedMembers.length} condamna\u021bi definitiv, ${Math.round(totalYears)} ani de \u00eenchisoare.`,
+    description: `${members.length} politicieni ${party} cu dosare penale: ${convictedMembers.length} condamna\u021bi definitiv, ${formatYears(totalYears) || "0 ani"} de \u00eenchisoare.`,
     canonical: `${BASE_URL}/partid/${partySlug}`,
     jsonLd: partyJsonLd,
     rootContent: `
@@ -624,7 +624,7 @@ for (const [party, members] of Object.entries(partyGroups)) {
             <p class="app-kicker">Partid</p>
             <h1 class="app-title">${escapeHtml(party)}</h1>
             <p class="party-affiliation-note">Gruparea folosește afilierea documentată în fiecare profil. Perioada și schimbările de afiliere sunt precizate acolo.</p>
-            <p class="app-intro">${members.length} politicieni cu dosare penale: ${convictedMembers.length} condamna\u021bi definitiv, ${Math.round(totalYears)} ani de \u00eenchisoare.</p>
+            <p class="app-intro">${members.length} politicieni cu dosare penale: ${convictedMembers.length} condamna\u021bi definitiv, ${formatYears(totalYears) || "0 ani"} de \u00eenchisoare.</p>
             ${renderSiteNav()}
             ${renderSection(
               `Politicieni ${escapeHtml(party)} documenta\u021bi (${members.length})`,
@@ -889,7 +889,7 @@ for (const politician of politicians) {
             </nav>
             <p class="app-kicker">${escapeHtml(statusLabel)}</p>
             <h1 class="app-title">${escapeHtml(politician.name)}</h1>
-            <p class="app-intro">${escapeHtml(politician.party)} - ${escapeHtml(positionLabel)}</p>
+            <p class="app-intro">${escapeHtml(politician.party_context ? politician.party : politician.party_label || politician.party)} - ${escapeHtml(positionLabel)}</p>
             ${politician.party_context ? renderSection('Contextul afilierii', `<p>${escapeHtml(politician.party_context)}</p>`) : ''}
             ${facts.length > 0 ? renderSection('Repere rapide', renderBulletList(facts)) : ''}
             ${renderSection('Fapta documentat\u0103', `<p style="margin:0;line-height:1.7;">${escapeHtml(politician.crime)}</p>`)}

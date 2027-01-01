@@ -22,12 +22,14 @@ test('separates the documented context without inferring a different affiliation
 });
 
 test('unifies spelling aliases and colors while keeping historical parties and alliances distinct', () => {
+  assert.equal(getPartyName('PNG'), 'PNG-CD');
+  assert.equal(getPartyName('FD'), 'Forța Dreptei');
   assert.equal(getPartyName('Pro Romania'), 'Pro România');
   assert.equal(getPartyName('SOS Romania'), 'S.O.S. România');
   assert.equal(getPartyName('S.O.S. România'), 'S.O.S. România');
   assert.equal(getPartyColor('PSD (în 2016)'), getPartyColor('PSD'));
   assert.equal(getPartyToken('SOS Romania'), getPartyToken('S.O.S. România'));
-  for (const name of ['PD', 'PDL', 'PDSR', 'PSD', 'PNG', 'PNG-CD', 'PC', 'ALDE', 'USL', 'FD', 'Forța Democrată']) {
+  for (const name of ['PD', 'PDL', 'PDSR', 'PSD', 'PNG-CD', 'PC', 'ALDE', 'USL', 'Forța Dreptei', 'Forța Democrată']) {
     assert.equal(getPartyName(name), name);
   }
   assert.deepEqual(splitPartyAffiliation('Formațiune necunoscută (aripa locală)'), {

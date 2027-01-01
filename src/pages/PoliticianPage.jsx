@@ -294,7 +294,7 @@ function getRoleFacts(politician) {
       ? { label: 'Rol la data faptelor', value: politician.role_at_time }
       : null,
     politician.position ? { label: 'Funcția relevantă', value: politician.position } : null,
-    politician.party ? { label: 'Partid', value: politician.party } : null,
+    politician.party ? { label: 'Partid', value: politician.party_context ? politician.party : politician.party_label || politician.party } : null,
     politician.party_context ? { label: 'Contextul afilierii', value: politician.party_context } : null,
     county ? { label: 'Județ', value: county } : null,
     {

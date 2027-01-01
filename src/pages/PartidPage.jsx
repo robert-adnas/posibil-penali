@@ -52,9 +52,7 @@ export function PartidPage() {
   }, [searchParams, setSearchParams]);
 
   const { party, politicians } = useMemo(() => {
-    const match = scopeData.find((p) => p.party === requestedParty);
-    if (!match) return { party: null, politicians: [] };
-    const partyName = match.party;
+    const partyName = requestedParty;
     const list = scopeData
       .filter((p) => p.party === partyName)
       .sort((a, b) => {

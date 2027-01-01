@@ -22,6 +22,8 @@ const PARTY_ALIASES = new Map(PARTY_NAMES.map((name) => [nameToSlug(name), name]
 PARTY_ALIASES.set('sos-romania', 'S.O.S. România');
 PARTY_ALIASES.set('sos', 'S.O.S. România');
 PARTY_ALIASES.set('pd-l', 'PDL');
+PARTY_ALIASES.set('fd', 'Forța Dreptei');
+PARTY_ALIASES.set('png', 'PNG-CD');
 
 export function splitPartyAffiliation(value) {
   const label = String(value || '').trim();
