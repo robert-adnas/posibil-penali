@@ -288,6 +288,7 @@ function getSummaryRows(politician) {
 }
 
 function getRoleFacts(politician) {
+  const county = getCounty(politician);
   const facts = [
     politician.role_at_time
       ? { label: 'Rol la data faptelor', value: politician.role_at_time }
@@ -295,7 +296,7 @@ function getRoleFacts(politician) {
     politician.position ? { label: 'Funcția relevantă', value: politician.position } : null,
     politician.party ? { label: 'Partid', value: politician.party } : null,
     politician.party_context ? { label: 'Contextul afilierii', value: politician.party_context } : null,
-    politician.county ? { label: 'Județ', value: politician.county } : null,
+    county ? { label: 'Județ', value: county } : null,
     {
       label: 'Categorie de funcție',
       value: POSITION_LABELS[politician.position_type] || politician.position_type,
@@ -788,16 +789,16 @@ export function PoliticianPage() {
                 />
 
                 <RelatedGroup
-                  title={politician.county ? `Același județ · ${politician.county}` : 'Același județ'}
+                  title={county ? `Același județ · ${county}` : 'Același județ'}
                   items={sameCounty}
                   moreHref={
-                    politician.county && sameCountyMatches.length > sameCounty.length
-                      ? `/judet/${nameToSlug(politician.county)}`
+                    county && sameCountyMatches.length > sameCounty.length
+                      ? `/judet/${countySlug}`
                       : null
                   }
                   moreLabel={
-                    politician.county && sameCountyMatches.length > sameCounty.length
-                      ? `Toți din ${politician.county} →`
+                    county && sameCountyMatches.length > sameCounty.length
+                      ? `Toți din ${county} →`
                       : null
                   }
                 />

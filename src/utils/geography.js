@@ -1,3 +1,4 @@
+import { getRomaniaCountyNameBySlug } from './romaniaCountyMap.js';
 import { nameToSlug } from './slug.js';
 
 export const GEOGRAPHY_BASES = [
@@ -41,7 +42,8 @@ function pickFirstString(...values) {
 }
 
 export function getCounty(politician) {
-  return pickFirstString(politician?.geography?.county, politician?.county);
+  const county = pickFirstString(politician?.geography?.county, politician?.county);
+  return county ? getRomaniaCountyNameBySlug(nameToSlug(county)) || county : null;
 }
 
 export function getCountySlug(politician) {
