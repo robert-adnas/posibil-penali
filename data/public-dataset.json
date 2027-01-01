@@ -9476,7 +9476,7 @@
       "party_label": "ALDE",
       "party_context": null,
       "position": "Fostă președintă a Organizației Femeilor Liberale Bistrița-Năsăud și candidată PNL/USL la Consiliul Județean în 2012; ulterior membră ALDE; fost director AJOFM Bistrița-Năsăud",
-      "position_type": "local_official",
+      "position_type": "other",
       "crime": "Luare de mită",
       "status": "indicted",
       "verified_at": "2026-12-18",
@@ -21320,7 +21320,7 @@
       "party_label": "PSD",
       "party_context": null,
       "position": "Candidat PSD la Consiliul Local Popricani (2024)",
-      "position_type": "local_official",
+      "position_type": "other",
       "crime": "Fals în înscrisuri sub semnătură privată; complicitate la obținerea pe nedrept de fonduri europene; complicitate la înșelăciune, toate în formă continuată",
       "sentence": "2 ani și 5 luni închisoare cu suspendare sub supraveghere",
       "sentence_years": 2.42,
@@ -21344,6 +21344,11 @@
           "label": "DNA – trimitere în judecată",
           "kind": "official",
           "url": "https://www.dna.ro/comunicat.xhtml?id=4184"
+        },
+        {
+          "label": "Primăria Popricani — componența consiliului 2024–2028",
+          "kind": "official",
+          "url": "https://primariapopricani.ro/consiliul-local/"
         }
       ],
       "source_url": "https://locale2024.bec.ro/wp-content/uploads/2024/06/Candidaturi_locale_2024.xlsx",
@@ -21407,7 +21412,7 @@
       "party_label": "PSD",
       "party_context": null,
       "position": "Candidat PSD la Consiliul Local Popricani (2024)",
-      "position_type": "local_official",
+      "position_type": "other",
       "crime": "Fals în înscrisuri sub semnătură privată; complicitate la obținerea pe nedrept de fonduri europene; complicitate la înșelăciune, toate în formă continuată",
       "sentence": "2 ani și 6 luni închisoare cu suspendare sub supraveghere",
       "sentence_years": 2.5,
@@ -21431,6 +21436,11 @@
           "label": "DNA – trimitere în judecată",
           "kind": "official",
           "url": "https://www.dna.ro/comunicat.xhtml?id=4184"
+        },
+        {
+          "label": "Primăria Popricani — componența consiliului 2024–2028",
+          "kind": "official",
+          "url": "https://primariapopricani.ro/consiliul-local/"
         }
       ],
       "source_url": "https://locale2024.bec.ro/wp-content/uploads/2024/06/Candidaturi_locale_2024.xlsx",
@@ -21494,7 +21504,7 @@
       "party": "PSD",
       "party_label": "PSD",
       "party_context": null,
-      "position": "Candidat PSD la Consiliul Local orașul Piatra-Olt (2024)",
+      "position": "Consilier local PSD al orașului Piatra-Olt, ales în 2024",
       "position_type": "local_official",
       "crime": "Falsificarea documentelor electorale și introducerea de buletine de vot suplimentare",
       "sentence": "1 an și 4 luni închisoare cu suspendare",
@@ -21520,6 +21530,11 @@
           "kind": "official",
           "url": "https://www.romaniacurata.ro/wp-content/uploads/2017/02/C5-decizia-penal%C3%84%C6%92-nr.-114-2795-Dragnea-PDF.pdf",
           "description": "Decizia reproduce condamnarea definitivă separată și descrie falsificarea listei pentru urna mobilă și cele opt voturi."
+        },
+        {
+          "label": "Primăria Piatra-Olt — componența consiliului local",
+          "kind": "official",
+          "url": "https://primariapiatraolt.ro/componenta-consiliului-local/"
         }
       ],
       "source_url": "https://locale2024.bec.ro/wp-content/uploads/2024/06/Candidaturi_locale_2024.xlsx",
@@ -21861,7 +21876,7 @@
       "party": "PSD",
       "party_label": "PSD",
       "party_context": null,
-      "position": "Candidat PSD la Consiliul Local Motoşeni (2024)",
+      "position": "Consilier local al comunei Motoșeni; candidat pe lista PSD în 2024",
       "position_type": "local_official",
       "crime": "Fapte de corupție / infracțiuni asimilate corupției",
       "sentence": "8 luni închisoare cu suspendare",
@@ -21876,6 +21891,11 @@
           "label": "BEC - candidaturi locale 2024",
           "kind": "official",
           "url": "https://locale2024.bec.ro/wp-content/uploads/2024/06/Candidaturi_locale_2024.xlsx"
+        },
+        {
+          "label": "Comuna Motoșeni — componența consiliului local",
+          "kind": "official",
+          "url": "https://www.comunamotoseni.ro/autoritatile-publice-locale/consiliul-local/"
         },
         {
           "label": "DNA",
@@ -21904,7 +21924,7 @@
       "party_label": "PSD",
       "party_context": null,
       "position": "Candidat PSD la Consiliul Local Motoşeni (2024)",
-      "position_type": "local_official",
+      "position_type": "other",
       "crime": "Fapte de corupție / infracțiuni asimilate corupției",
       "sentence": "8 luni închisoare cu suspendare",
       "sentence_years": 0.67,
@@ -21918,6 +21938,11 @@
           "label": "BEC - candidaturi locale 2024",
           "kind": "official",
           "url": "https://locale2024.bec.ro/wp-content/uploads/2024/06/Candidaturi_locale_2024.xlsx"
+        },
+        {
+          "label": "Comuna Motoșeni — componența consiliului local",
+          "kind": "official",
+          "url": "https://www.comunamotoseni.ro/autoritatile-publice-locale/consiliul-local/"
         },
         {
           "label": "DNA",
@@ -21987,7 +22012,7 @@
       "party_label": "Forța Dreptei",
       "party_context": null,
       "position": "Candidat Forța Dreptei la Consiliul Local Popricani (2024); candidat Împreună pentru Moldova în aceeași comună (2020)",
-      "position_type": "local_official",
+      "position_type": "other",
       "crime": "Obținere frauduloasă de fonduri europene; înșelăciune; complicitate la fals intelectual",
       "sentence": "4 ani închisoare cu executare",
       "sentence_years": 4,
@@ -22011,6 +22036,11 @@
           "label": "DNA — trimiterea în judecată și descrierea faptelor",
           "kind": "official",
           "url": "https://www.dna.ro/comunicat.xhtml?id=2997"
+        },
+        {
+          "label": "Primăria Popricani — componența consiliului 2024–2028",
+          "kind": "official",
+          "url": "https://primariapopricani.ro/consiliul-local/"
         },
         {
           "label": "Lista candidaților locali Popricani 2020",
@@ -26432,7 +26462,7 @@
       "party_label": "AUR",
       "party_context": null,
       "position": "Fost candidat AUR declarat ales pentru Consiliul Local Giarmata; mandat invalidat definitiv",
-      "position_type": "local_official",
+      "position_type": "other",
       "crime": "Viol; perversiuni sexuale; lipsire de libertate",
       "sentence": "6 ani închisoare",
       "sentence_years": 6,

@@ -40,8 +40,9 @@ const PARTY_AFFILIATION_PATTERN = [
 const LOCAL_POLITICAL_PATTERNS = [
   /\bprimar\b/,
   /\bviceprimar\b/,
-  /\bconsilier(?:\w*)\s+(?:local|judetean)\b/,
-  /\bconsilier\s+in\s+consiliul\s+(?:local|judetean)\b/,
+  /\bconsilier(?:\w*)\s+(?:local|municipal|judetean)\b/,
+  /\bconsilier(?:a)? general(?:a)?\b.*\b(?:consiliul general|c g m b|cgmb|municipiului bucuresti)\b/,
+  /\bconsilier\s+in\s+consiliul\s+(?:local|municipal|judetean)\b/,
   /\bpresedinte\s+(?:al\s+)?consiliului\s+judetean\b/,
   /\bvicepresedinte\s+(?:al\s+)?consiliului\s+judetean\b/,
 ];
