@@ -11,7 +11,7 @@ import {
   readScopeFromSearchParams,
 } from '../utils/filterParams';
 import { countDataScopes, DATA_SCOPE } from '../utils/politicalScope';
-import { getCounty, getCountySlug, matchesCountySlug } from '../utils/geography';
+import { getCountySlug, matchesCountySlug } from '../utils/geography';
 import { getRomaniaCountyNameBySlug } from '../utils/romaniaCountyMap';
 import { ThemeToggle } from '../components/ThemeToggle';
 import { ArchiveScopeToggle } from '../components/ArchiveScopeToggle';
@@ -53,15 +53,8 @@ export function JudetPage() {
   }, [searchParams, setSearchParams]);
 
   const { county, politicians } = useMemo(() => {
-    const match = scopeData.find((politician) => matchesCountySlug(politician, slug));
+    if (!fallbackCounty) return { county: null, politicians: [] };
 
-    if (!match) {
-      return fallbackCounty
-        ? { county: fallbackCounty, politicians: [] }
-        : { county: null, politicians: [] };
-    }
-
-    const countyName = fallbackCounty || getCounty(match);
     const list = scopeData
       .filter((politician) => matchesCountySlug(politician, slug))
       .sort((left, right) => {
@@ -71,7 +64,7 @@ export function JudetPage() {
         return left.name.localeCompare(right.name, 'ro');
       });
 
-    return { county: countyName, politicians: list };
+    return { county: fallbackCounty, politicians: list };
   }, [scopeData, fallbackCounty, slug]);
 
   const isKnownCounty = Boolean(county);
@@ -109,10 +102,9 @@ export function JudetPage() {
     const counts = {};
 
     scopeData.forEach((politician) => {
-      const countyName = getCounty(politician);
       const countySlug = getCountySlug(politician);
-      if (countyName && countySlug && countySlug !== slug) {
-        const displayName = getRomaniaCountyNameBySlug(countySlug) || countyName;
+      const displayName = getRomaniaCountyNameBySlug(countySlug);
+      if (displayName && countySlug !== slug) {
         counts[displayName] = (counts[displayName] || 0) + 1;
       }
     });

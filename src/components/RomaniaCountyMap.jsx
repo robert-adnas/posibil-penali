@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { getCounty, getCountySlug } from '../utils/geography';
+import { getRomaniaCounty, getCountySlug } from '../utils/geography';
 import {
   ROMANIA_COUNTY_MARKERS,
   ROMANIA_COUNTY_PATHS,
@@ -106,7 +106,7 @@ function buildCountMap(items) {
   const counts = new Map();
 
   items.forEach((politician) => {
-    const county = getCounty(politician);
+    const county = getRomaniaCounty(politician);
     const slug = getCountySlug(politician);
     if (!county || !slug) return;
 

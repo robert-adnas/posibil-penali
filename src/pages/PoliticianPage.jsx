@@ -6,7 +6,7 @@ import { getPartyToken } from '../utils/partyColors';
 import { POSITION_LABELS, STATUS_LABELS, formatYears } from '../utils/constants';
 import { ThemeToggle } from '../components/ThemeToggle';
 import {
-  getCounty,
+  getRomaniaCounty,
   getCountySlug,
 } from '../utils/geography';
 import { nameToSlug } from '../utils/slug';
@@ -288,7 +288,7 @@ function getSummaryRows(politician) {
 }
 
 function getRoleFacts(politician) {
-  const county = getCounty(politician);
+  const county = getRomaniaCounty(politician);
   const facts = [
     politician.role_at_time
       ? { label: 'Rol la data faptelor', value: politician.role_at_time }
@@ -501,7 +501,7 @@ export function PoliticianPage() {
   const backLabel = location.state?.fromLabel || 'Lista politicienilor';
 
   const [copied, setCopied] = useState(false);
-  const county = getCounty(politician);
+  const county = getRomaniaCounty(politician);
   const countySlug = getCountySlug(politician);
 
   function handleShare() {
@@ -558,7 +558,7 @@ export function PoliticianPage() {
   const sameCountyMatches = useMemo(() => {
     if (!county) return [];
     return allData
-      .filter((entry) => getCounty(entry) === county && entry.name !== politician.name)
+      .filter((entry) => getRomaniaCounty(entry) === county && entry.name !== politician.name)
       .sort(sortRelatedPoliticians);
   }, [county, politician, allData]);
 

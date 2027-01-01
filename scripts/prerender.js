@@ -11,6 +11,8 @@ import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'fs';
 import { fileURLToPath, pathToFileURL } from 'url';
 import { dirname, join } from 'path';
 import { politicians, metadata, changeLog } from '../data/public-dataset.js';
+import { formatYears } from '../src/utils/constants.js';
+import { isPoliticalActor } from '../src/utils/politicalScope.js';
 import { getProfileDescription } from '../src/utils/profileDescription.js';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
@@ -18,7 +20,7 @@ const root = join(__dirname, '..');
 const distDir = join(root, 'dist');
 const publicDir = join(root, 'public');
 
-const { getCounty } = await import(pathToFileURL(join(root, 'src/utils/geography.js')).href);
+const { getRomaniaCounty } = await import(pathToFileURL(join(root, 'src/utils/geography.js')).href);
 const { getPartySlugAliases } = await import(pathToFileURL(join(root, 'src/utils/parties.js')).href);
 const { formatUpdateDate } = await import(pathToFileURL(join(root, 'src/utils/recentUpdates.js')).href);
 const template = readFileSync(join(distDir, 'index.html'), 'utf8');
@@ -728,10 +730,10 @@ for (const status of STATUS_ORDER) {
 // ── County pages ────────────────────────────────────────
 const countyGroups = {};
 politicians.forEach((politician) => {
-  const county = getCounty(politician);
+  const county = getRomaniaCounty(politician);
   if (!county) return;
   if (!countyGroups[county]) countyGroups[county] = [];
-  countyGroups[county].push(politician);
+  if (isPoliticalActor(politician)) countyGroups[county].push(politician);
 });
 
 for (const [county, members] of Object.entries(countyGroups).sort((a, b) => a[0].localeCompare(b[0], 'ro'))) {
@@ -747,7 +749,7 @@ for (const [county, members] of Object.entries(countyGroups).sort((a, b) => a[0]
   const countyParties = Object.entries(countyPartyCounts).sort((a, b) => b[1] - a[1]);
 
   const otherCounties = Object.entries(countyGroups)
-    .filter(([name]) => name !== county)
+    .filter(([name, list]) => name !== county && list.length > 0)
     .sort((a, b) => b[1].length - a[1].length);
 
   const countyJsonLd = {
@@ -771,7 +773,7 @@ for (const [county, members] of Object.entries(countyGroups).sort((a, b) => a[0]
   renderPage({
     path: `judet/${countySlug}`,
     title: `Politicieni cu dosare penale din ${escapeHtml(county)} | Politicieni Corup\u021bi`,
-    description: `${members.length} politicieni cu dosare penale din jude\u021bul ${county}: ${convictedMembers.length} condamna\u021bi definitiv, ${Math.round(totalYears)} ani de \u00eenchisoare.`,
+    description: `${members.length} politicieni cu dosare penale din jude\u021bul ${county}: ${convictedMembers.length} condamna\u021bi definitiv, ${formatYears(totalYears) || "0 ani"} de \u00eenchisoare.`,
     canonical: `${BASE_URL}/judet/${countySlug}`,
     jsonLd: countyJsonLd,
     rootContent: `
@@ -785,7 +787,7 @@ for (const [county, members] of Object.entries(countyGroups).sort((a, b) => a[0]
             </nav>
             <p class="app-kicker">Jude\u021b</p>
             <h1 class="app-title">Jude\u021bul ${escapeHtml(county)}</h1>
-            <p class="app-intro">${members.length} politicieni cu dosare penale: ${convictedMembers.length} condamna\u021bi definitiv, ${Math.round(totalYears)} ani de \u00eenchisoare.</p>
+            <p class="app-intro">${members.length} politicieni cu dosare penale: ${convictedMembers.length} condamna\u021bi definitiv, ${formatYears(totalYears) || "0 ani"} de \u00eenchisoare.</p>
             ${renderSiteNav()}
             ${countyParties.length > 1 ? renderSection(
               'Distribu\u021bie pe partide',

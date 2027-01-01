@@ -6,7 +6,7 @@ import { politicians, metadata } from '../data/public-dataset.js';
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const root = join(__dirname, '..');
 
-const { getCounty } = await import(pathToFileURL(join(root, 'src/utils/geography.js')).href);
+const { getRomaniaCounty } = await import(pathToFileURL(join(root, 'src/utils/geography.js')).href);
 
 function nameToSlug(name) {
   return name
@@ -82,7 +82,7 @@ const statusEntries = STATUS_ORDER
 // Build county pages
 const countyGroups = {};
 politicians.forEach((p) => {
-  const county = getCounty(p);
+  const county = getRomaniaCounty(p);
   if (county) countyGroups[county] = (countyGroups[county] || 0) + 1;
 });
 const countyEntries = Object.entries(countyGroups)

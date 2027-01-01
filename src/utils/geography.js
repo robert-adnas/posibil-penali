@@ -46,6 +46,10 @@ export function getCounty(politician) {
   return county ? getRomaniaCountyNameBySlug(nameToSlug(county)) || county : null;
 }
 
+export function getRomaniaCounty(politician) {
+  return getRomaniaCountyNameBySlug(getCountySlug(politician));
+}
+
 export function getCountySlug(politician) {
   const county = getCounty(politician);
   return county ? nameToSlug(county) : null;
